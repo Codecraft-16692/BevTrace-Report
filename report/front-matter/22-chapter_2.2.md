@@ -116,6 +116,112 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
     </tbody>
 </table>
 
+<table>
+    <colgroup></colgroup>
+    <thead>
+        <tr>
+            <th colspan="2">Entrevista #2<br></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Nombre</td>
+            <td>Cristopher</td>
+        </tr>
+        <tr>
+            <td>Apellidos</td>
+            <td>Vilchez</td>
+        </tr>
+        <tr>
+            <td>Edad</td>
+            <td>21 años</td>
+        </tr>
+        <tr>
+            <td>Distrito</td>
+            <td>Callao</td>
+        </tr>
+        <tr>
+            <td>Evidencia</td>
+            <td><div align="center"><img src="../assets/Chapter2/christopher.png" alt="Entrevista"></div></td>
+        </tr>
+        <tr>
+            <td>Link</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Timing donde inicia la entrevista<br></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Duración de la entrevista<br></td>
+            <td>7:08 min</td>
+</tr>
+        <tr>
+            <td>Resumen</td>
+            <td>
+            El Sr. Christopher, de 21 años, es Jefe de logística en una empresa distribuidora de bebidas. Es licenciado en Administración de Empresas con especialización en gestión logística. Está a cargo del almacén, el control de inventarios y el despacho y distribución de los productos. Hace el seguimiento de la distribución con guías de remisión, reportes de los conductores y comunicación constante por teléfono y WhatsApp. Algunas unidades tienen GPS, pero no cuenta con información detallada sobre las condiciones en que se transportan los productos. Registra entradas y salidas en un sistema digital y en hojas de Excel. Las variables físicas como peso y humedad todavía requieren revisiones y registros manuales del personal.
+            <br> <br>
+            <b>Comportamiento y Necesidades:</b> Es un profesional orientado a la trazabilidad y a reducir mermas. Sus principales problemas son la falta de información en tiempo real (no siempre sabe dónde está un despacho ni si hubo incidencias), las diferencias de inventario, los retrasos en las entregas y los errores de registro. La trazabilidad hacia los distribuidores finales depende de guías de remisión y registros de salida descentralizados, así que tiene que consultar varias fuentes para reconstruir un recorrido. Tiene discrepancias por mermas o registros incompletos unas 2 o 3 veces al mes, y muchas veces las detecta en el inventario físico, cuando la pérdida ya ocurrió. Consolidar los datos y preparar los reportes de eficiencia le toma 2 o 3 días hábiles. Necesita monitoreo en tiempo real de vehículos y despachos, control de inventario, sensores IoT de peso y humedad, alertas ante anomalías, trazabilidad desde el almacén hasta el destino final, reportes automáticos (mermas, tiempos de entrega, cumplimiento de despachos) y un panel de control unificado para tomar decisiones.
+            <br> <br>
+            <b>Tecnología, Marcas y Canales:</b> Usa computadora, celular y tablets. Trabaja con Excel, un sistema de gestión de inventarios, correo electrónico y WhatsApp para coordinar con conductores y distribuidores. Está muy dispuesto a reemplazar sus registros manuales por una plataforma con sensores IoT y la ve como una buena inversión si le permite monitorear el producto, recibir alertas y reducir mermas, siempre que sea fácil de usar. Las barreras que identifica son el costo de implementación, la falta de capacitación del personal, la resistencia al cambio y la integración con los sistemas que ya usa.
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <colgroup></colgroup>
+    <thead>
+        <tr>
+            <th colspan="2">Entrevista #3<br></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Nombre</td>
+            <td>Franco</td>
+        </tr>
+        <tr>
+            <td>Apellidos</td>
+            <td>Huang</td>
+        </tr>
+        <tr>
+            <td>Edad</td>
+            <td>24 años</td>
+        </tr>
+        <tr>
+            <td>Distrito</td>
+            <td>Magdalena</td>
+        </tr>
+        <tr>
+            <td>Evidencia</td>
+            <td><div align="center"><img src="../assets/Chapter2/franco.png" alt="Entrevista"></div></td>
+        </tr>
+        <tr>
+            <td>Link</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Timing donde inicia la entrevista<br></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Duración de la entrevista<br></td>
+            <td>12:55 min</td>
+</tr>
+        <tr>
+            <td>Resumen</td>
+            <td>
+            El Sr. Franco Gabriel Wang Liu, de 24 años, es Subgerente de Operaciones y Logística de Distribución. Es egresado de Ingeniería Industrial, con especialización en gestión de la cadena de suministro y sistemas de información. Hace el seguimiento de la distribución combinando el GPS de las unidades con reportes manuales de conductores y auxiliares por WhatsApp. Las entregas se confirman con guías de remisión físicas o fotos de los cargos firmados. El inventario se registra en el ERP con conteos cíclicos y escaneo de códigos en el ingreso y la salida, y luego se pasa a Excel. El peso y la humedad solo se verifican al cargar los camiones o en las balanzas, sin medición continua durante el trayecto.
+            <br> <br>
+            <b>Comportamiento y Necesidades:</b> Es un profesional analítico con visión de gestión. Su principal problema es no tener visibilidad en tiempo real desde que la carga sale de planta: depende de lo que reporte el transportista, y eso retrasa la detección de desvíos de ruta, tiempos muertos en la descarga o condiciones ambientales que dañan el empaque o el producto. La trazabilidad se apoya en el lote impreso, la orden de despacho y la guía de remisión. Ante un reclamo, tiene que cruzar hojas de ruta, tickets de pesaje y cargos de recepción, lo que puede tomar horas o días. En cada cierre de mes encuentra discrepancias por mermas o registros incompletos en un 15–20% de la ruta crítica, por daños de traslado, humedad o guías mal llenadas, y eso afecta su imagen ante el cliente. Los reportes semanales le toman entre 4 y 6 horas de digitación manual en Excel. El cierre mensual le toma al menos dos días completos, y en temporada de campaña casi una semana. Necesita un historial digital automático de la carga desde la salida hasta la entrega, con firma y foto digital; exportación directa de reportes; monitoreo de peso y humedad en tiempo real dentro del camión; y notificaciones inmediatas ante cualquier incidencia.
+            <br> <br>
+            <b>Tecnología, Marcas y Canales:</b> Usa una laptop corporativa con Excel, ERP y reportes, y el celular para coordinar con trabajadores, proveedores y transportistas por WhatsApp y llamadas, además de revisar el GPS. Tanto él como la dirección estarían muy dispuestos a adoptar una plataforma con sensores IoT, siempre que sea estable, fácil de usar para los operarios y se integre a su flujo de trabajo actual. Identifica tres barreras: la resistencia al cambio del personal (con alta rotación) y de los transportistas acostumbrados al papel, la falta de señal en zonas alejadas (riesgo de datos erróneos o falsas alarmas) y el costo de implementación y configuración, que considera el factor más importante.
+            </td>
+        </tr>
+    </tbody>
+</table>
+
 **Segmento objetivo: Operarios y Supervisores de Almacén**
 
 <table>
@@ -148,7 +254,7 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Link</td>
-            <td>https://l1nq.com/k758tyw</td>
+            <td></td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
@@ -167,6 +273,111 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
             <br> <br>
             <b>Tecnología, Marcas y Canales:</b> Está habituada al uso de celulares y computadoras de manera cotidiana, y emplea lectores de códigos de barras de forma ocasional cuando están disponibles. Valora las interfaces sencillas que no exigen conocimientos técnicos avanzados, priorizando herramientas en tiempo real que se puedan usar desde los dispositivos móviles que ya maneja en el almacén para registrar automáticamente entradas y salidas, eliminando definitivamente la dependencia del papel y la transcripción manual de datos.
             </td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <colgroup></colgroup>
+    <thead>
+        <tr>
+            <th colspan="2">Entrevista #2<br></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Nombre</td>
+            <td>Katerina</td>
+        </tr>
+        <tr>
+            <td>Apellidos</td>
+            <td>Sanchez</td>
+        </tr>
+        <tr>
+            <td>Edad</td>
+            <td>27 años</td>
+        </tr>
+        <tr>
+            <td>Distrito</td>
+            <td>San miguel</td>
+        </tr>
+        <tr>
+            <td>Evidencia</td>
+            <td><div align="center"><img src="../assets/Chapter2/katerina.png" alt="Entrevista"></div></td>
+        </tr>
+        <tr>
+            <td>Link</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Timing donde inicia la entrevista<br></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Duración de la entrevista<br></td>
+            <td>5:07 min</td>
+</tr>
+        <tr>
+            <td>Resumen</td>
+            <td>
+            La Sra. Katerina Sánchez, de 27 años, es Supervisora de almacén y tiene estudios universitarios. Se encarga de la verificación de la mercadería. Hoy gestiona el inventario y los despachos con Excel, apoyándose en anotaciones físicas en libreta que luego se contrastan con lo registrado. El conteo de productos, la verificación de pedidos, el registro de incidencias y la validación de mercadería todavía dependen del papel o de sistemas no integrados. Para validar los pallets de envases PET antes de su salida, revisa etiquetas, cuenta los pallets físicamente y compara con la documentación del pedido, sin ningún sistema automático. Registrar la salida de cada unidad de transporte le toma entre 10 y 20 minutos, según la mercadería.
+            <br> <br>
+            <b>Comportamiento y Necesidades:</b> Es una profesional práctica que busca simplicidad y visibilidad. Ve el error humano como su principal problema: registros duplicados, información que se omite y diferencias entre las cantidades físicas y las registradas. No tiene alertas tempranas. Los daños o discrepancias se detectan cuando un operario los reporta o en la verificación previa al despacho, y se comunican de forma verbal o por WhatsApp. Le gustaría un panel general que muestre el estado del almacén y las cantidades en tiempo real. La información que más consulta es el stock disponible, la ubicación de los pallets, los pedidos pendientes, los horarios de despacho, el estado de las unidades de transporte y las incidencias registradas.
+            <br> <br>
+            <b>Tecnología, Marcas y Canales:</b> Usa principalmente computadora y celular para revisar información y actualizar registros, y WhatsApp como canal informal de comunicación. Para adoptar una plataforma SaaS, pide que tenga pocos pasos, que funcione desde computadora o laptop y que dé información y alertas en tiempo real. Para pasar a la lectura masiva con IoT, considera necesaria una capacitación práctica y progresiva, con interacción directa con la plataforma, porque no todo el personal se adaptará al mismo ritmo.
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <colgroup></colgroup>
+    <thead>
+        <tr>
+            <th colspan="2">Entrevista #3<br></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Nombre</td>
+            <td>Carmen</td>
+        </tr>
+        <tr>
+            <td>Apellidos</td>
+            <td>Rosa</td>
+        </tr>
+        <tr>
+            <td>Edad</td>
+            <td>23 años</td>
+        </tr>
+        <tr>
+            <td>Distrito</td>
+            <td>San Isidro</td>
+        </tr>
+        <tr>
+            <td>Evidencia</td>
+            <td><div align="center"><img src="../assets/Chapter2/carme.png" alt="Entrevista"></div></td>
+        </tr>
+        <tr>
+            <td>Link</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Timing donde inicia la entrevista<br></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Duración de la entrevista<br></td>
+            <td>7:10 min</td>
+</tr>
+        <tr>
+            <td>Resumen</td>
+            <td>
+           La Sra. Carmen Rosa, de 23 años, es Supervisora de almacén y tiene estudios técnicos completos en administración logística, con experiencia en gestión de almacenes. Se encarga de coordinar al personal, supervisar el ingreso diario de mercadería, controlar los inventarios y verificar que los pedidos se preparen y despachen correctamente. Hoy gestiona el inventario con un sistema de registro y hojas de Excel. Los principales cuellos de botella están en el picking, la verificación de cantidades y el registro de salidas, que todavía dependen de formatos impresos que luego se pasan a Excel o al sistema. Esto duplica el trabajo y genera errores. La validación de pallets de envases PET antes de su salida se hace con conteos manuales y lectura individual de códigos de barras, lo que genera demoras cuando hay varios vehículos esperando para cargar. Además, el registro de salida de cada unidad de transporte le toma entre 20 y 30 minutos.
+            <br> <br>
+            <b>Comportamiento y Necesidades:</b> Es una profesional operativa, enfocada en el control físico y la precisión de los despachos. Ha tenido diferencias entre el stock físico y el registrado en el sistema, errores al contar grandes volúmenes y registros duplicados o incompletos. Reconoce que el proceso depende mucho de la atención del personal, así que un solo error de conteo puede afectar todo el despacho. No cuenta con alertas tempranas: los daños o discrepancias se detectan solo en la inspección física o cuando un trabajador los reporta. Necesita una herramienta que controle el inventario en tiempo real, haga lectura masiva de productos, registre automáticamente entradas y salidas, verifique pedidos y genere alertas ante diferencias de cantidad o mercadería dañada. También quiere reportes de inventario y despachos. La información que más consulta es el stock disponible, la ubicación de productos, los pedidos pendientes, los movimientos de mercadería, el estado de los despachos y las unidades de transporte programadas.
+            <br> <br>
+            <b>Tecnología, Marcas y Canales:</b> Usa principalmente una computadora con Excel para el inventario, el celular para comunicarse con el personal y lectores de código de barras para verificar productos. Su entorno tecnológico es básico y poco integrado, por eso su disposición a adoptar una plataforma SaaS depende de que tenga una interfaz sencilla e intuitiva. También tiene que funcionar en computadora, celular y dispositivos de lectura, dar información en tiempo real y reducir el registro manual sin agregar pasos complicados. Para migrar del conteo manual a la lectura masiva con IoT, su equipo necesitaría capacitaciones prácticas sobre los dispositivos y la plataforma, y soporte técnico cercano durante las primeras semanas para adaptarse poco a poco.
         </tr>
     </tbody>
 </table>
