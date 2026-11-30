@@ -142,7 +142,7 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Evidencia</td>
-            <td><div align="center"><img src="../assets/Chapter2/christopher.png" alt="Entrevista"></div></td>
+            <td><div align="center"><img src="../assets/Chapter2/cristopher.png" alt="Entrevista"></div></td>
         </tr>
         <tr>
             <td>Link</td>
@@ -356,7 +356,7 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Evidencia</td>
-            <td><div align="center"><img src="../assets/Chapter2/carme.png" alt="Entrevista"></div></td>
+            <td><div align="center"><img src="../assets/Chapter2/carmen.png" alt="Entrevista"></div></td>
         </tr>
         <tr>
             <td>Link</td>
