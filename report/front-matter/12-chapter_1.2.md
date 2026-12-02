@@ -45,47 +45,44 @@ Consideraremos exitosa la propuesta cuando, durante las pruebas de validación, 
 
 #### 1.2.2.2. Lean UX Assumptions
 
-Los siguientes supuestos representan las creencias iniciales del equipo respecto al negocio, los resultados esperados, los usuarios, los beneficios y las funcionalidades que conformarán la solución BevTrace.
+Los siguientes supuestos representan las creencias iniciales del equipo sobre el modelo de negocio, sus resultados esperados, los segmentos objetivo, los beneficios para los usuarios y las funcionalidades de BevTrace. Se distinguen de los resultados de validación porque todavía requieren ser contrastados con evidencia.
 
 <b>Business Assumptions</b>
 
-- Creemos que las empresas embotelladoras y distribuidoras de bebidas están dispuestas a adoptar soluciones SaaS para digitalizar y optimizar sus procesos logísticos.
-- Creemos que reducir las mermas y mejorar el control de los despachos representa un beneficio económico relevante para las empresas del sector.
-- Creemos que un modelo SaaS puede resultar viable para empresas que buscan digitalizar sus operaciones sin asumir el desarrollo y mantenimiento de una solución tecnológica propia.
-- Creemos que la integración de tecnologías IoT puede representar un elemento diferenciador frente a soluciones que únicamente permiten administrar inventarios y operaciones de manera tradicional.
+- Creemos que las empresas embotelladoras y distribuidoras de bebidas valoran una plataforma que centralice la información de sus operaciones logísticas.
+- Creemos que estas empresas considerarían contratar un servicio por suscripción si perciben beneficios operativos frente a las herramientas que utilizan actualmente.
+- Creemos que el modelo SaaS puede facilitar el acceso al producto sin exigir a cada cliente desarrollar y mantener una solución propia.
+- Creemos que la adaptación al flujo de trabajo de cada empresa, la capacitación y el costo de adopción son factores relevantes para la decisión de contratación.
 
 <b>Business Outcome Assumptions</b>
-- Creemos que BevTrace permitirá reducir las discrepancias entre el inventario registrado y el inventario real.
-- Creemos que BevTrace permitirá reducir las pérdidas de productos asociadas a mermas durante el proceso de distribución.
-- Creemos que BevTrace permitirá mejorar la eficiencia de la gestión de despachos.
-- Creemos que disponer de información actualizada permitirá mejorar la toma de decisiones relacionadas con las operaciones logísticas.
+
+- Creemos que una experiencia de inventario y despacho útil aumentará la activación de empresas que prueben la plataforma; se medirá por el porcentaje de cuentas de prueba que completen sus primeras operaciones.
+- Creemos que la disponibilidad de información de trazabilidad y telemetría favorecerá el uso recurrente; se medirá por la proporción de cuentas activas que consulten sus despachos en periodos sucesivos.
+- Creemos que una gestión de incidencias comprensible contribuirá a la retención de clientes; se medirá por la proporción de cuentas que mantengan su suscripción al finalizar el periodo contratado.
+- Creemos que los indicadores operativos contribuirán a la conversión de interesados en clientes; se medirá por la proporción de cuentas de prueba que contraten un plan.
 
 <b>User Assumptions</b>
-- Creemos que los responsables de almacén necesitan consultar y actualizar información relacionada con el inventario de productos.
-- Creemos que los responsables de logística necesitan registrar, gestionar y supervisar los despachos realizados por la empresa.
-- Creemos que los responsables de distribución necesitan conocer el estado y recorrido de los productos durante su traslado.
-- Creemos que los responsables de operaciones necesitan consultar información consolidada sobre el desempeño de las operaciones logísticas.
+
+- Creemos que los operarios y supervisores de almacén registran movimientos de productos, verifican existencias y participan en la preparación y validación de cargas.
+- Creemos que los jefes y gerentes de logística coordinan los despachos, supervisan los recorridos y necesitan información sobre incidencias y entregas.
+- Creemos que ambos segmentos utilizan herramientas digitales, pero pueden depender también de registros manuales y reportes de otros trabajadores.
+- Creemos que la facilidad de aprendizaje, la claridad de los datos y la adaptación a las actividades cotidianas condicionan la adopción de una nueva herramienta.
 
 <b>User Outcome and Benefit Assumptions</b>
-- Creemos que los responsables de almacén podrán identificar con mayor rapidez las diferencias entre el inventario registrado y el inventario disponible.
-- Creemos que los responsables de logística podrán gestionar y supervisar los despachos de manera más eficiente al disponer de información centralizada y actualizada.
-- Creemos que los responsables de distribución podrán conocer el estado y recorrido de los productos durante el proceso de traslado.
-- Creemos que los responsables de operaciones podrán tomar decisiones más oportunas al disponer de información confiable sobre inventarios, despachos y distribución.
+
+- Creemos que los operarios y supervisores podrán identificar discrepancias entre las cantidades registradas y físicas con menor esfuerzo.
+- Creemos que los jefes y gerentes podrán consultar y supervisar los despachos sin reconstruir su estado a partir de fuentes dispersas.
+- Creemos que los responsables de logística podrán reconocer anomalías y consultar las lecturas asociadas a una operación con mayor facilidad.
+- Creemos que los responsables de logística podrán interpretar los indicadores disponibles para evaluar el estado de sus operaciones.
 
 <b>Feature Assumptions</b>
 
-1. <b>Gestión de inventarios</b>
-<br>Creemos que un módulo digital para registrar, consultar y actualizar el inventario permitirá a los responsables de almacén mantener un control más preciso de los productos disponibles.</br>
-2. <b>Gestión de despachos</b>
-<br>Creemos que un módulo centralizado para registrar, asignar y supervisar los despachos permitirá a los responsables de logística mejorar el control de las operaciones de distribución.</br>
-3. <b>Trazabilidad de productos</b>
-<br>Creemos que una funcionalidad de trazabilidad permitirá a los responsables de distribución consultar el recorrido y estado de los productos desde el almacén hasta su destino.</br>
-4. <b>Monitoreo mediante IoT</b>
-<br>Creemos que la integración con dispositivos IoT permitirá obtener información de telemetría en tiempo real sobre los productos durante su distribución.</br>
-5. <b>Alertas de incidencias</b>
-<br>Creemos que un sistema automatizado de alertas permitirá identificar oportunamente eventos o inconsistencias que puedan afectar el inventario o la distribución de los productos.</br>
-6. <b>Dashboard de indicadores</b>
-<br>Creemos que un dashboard con indicadores logísticos permitirá a los responsables de operaciones visualizar información consolidada sobre inventarios, despachos y trazabilidad para apoyar la toma de decisiones.</br>
+1. **Gestión de inventarios:** Creemos que registrar lotes, mermas y conciliaciones en un módulo centralizado facilitará el control de existencias.
+2. **Gestión de despachos:** Creemos que programar, asignar y validar despachos en un mismo módulo facilitará su seguimiento y reducirá consultas dispersas.
+3. **Trazabilidad de productos:** Creemos que un historial de recorridos, checkpoints y entregas permitirá consultar el estado de los despachos.
+4. **Monitoreo mediante telemetría:** Creemos que la presentación de lecturas y estados de conectividad, utilizando datos simulados en el alcance académico, facilitará la identificación de eventos durante la distribución.
+5. **Alertas e incidencias:** Creemos que la visualización de alertas, incidencias y acciones correctivas facilitará la identificación y atención de anomalías operativas.
+6. **Dashboard de indicadores:** Creemos que un panel de indicadores de inventario, despachos y trazabilidad facilitará la interpretación del desempeño logístico.
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 - <b>Hipótesis 1:</b> Creemos que lograremos reducir las discrepancias de inventario si los responsables de almacén obtienen mayor precisión y visibilidad sobre los productos disponibles mediante un módulo centralizado de gestión de inventarios. Sabremos que esto es cierto cuando al menos el 70% de los responsables de almacén que utilicen la solución reporten una reducción de las diferencias entre el inventario registrado y el inventario real durante el periodo de validación.
