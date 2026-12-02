@@ -1881,3 +1881,11 @@ En el Sprint 4 no se crearon servicios nuevos: los Web Services siguen desplegad
   <img src="../assets/Chapter5/sprint4/vercel-landing.png" alt="Landing Page production deployment" width="90%">
   <p><em>Figura: Despliegue de producción de la Landing Page en Vercel desde la rama main</em></p>
 </div>
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+<p align="justify">
+Durante el Sprint 4, el equipo trabajó con cinco integrantes y repartió las tareas en la planificación del 26/11/2026. <strong>Giuseppe Villanueva</strong> (<code>Giuseppe152004</code>) lideró el refinamiento de los Web Services con las rutas semánticas, la documentación en Swagger, las facades ACL y la compilación con Maven Wrapper, además del ordenamiento del catálogo y los cambios de la Landing Page. <strong>Enrique Ochoa</strong> (<code>EnriqueO-18</code>) se encargó del registro con <code>POST /api/v1/users</code>, las respuestas de permisos, el footer de la aplicación, los README, los datos de demostración y la mayor parte del informe. <strong>Mauricio Castillo</strong> (<code>M4uricioCastillo</code>) actualizó el framework del backend y del frontend, la sección de equipo de la aplicación y los diagramas C4. <strong>Alvar Lucas</strong> redactó la propuesta del Sprint Goal y <strong>Diego Rojas</strong> apoyó en las entrevistas.
+</p>
+
+<!-- Completar: capturas de GitHub Insights > Contributors de los cuatro repositorios, tomadas después del último release -->
