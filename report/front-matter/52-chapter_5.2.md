@@ -1,5 +1,46 @@
 ## 5.2. Landing Page, Services & Applications Implementation.
 
+### 5.2.1. Sprint 1
+
+El primer sprint se orientó a la presencia pública de BevTrace mediante el desarrollo de la Landing Page. Su finalidad fue comunicar la problemática de la distribución de bebidas, los beneficios esperados y las funcionalidades propuestas para los dos segmentos de investigación. La reconstrucción de este apartado utiliza el historial de GitHub de la Landing Page y el resumen de la revisión y retrospectiva del Sprint 1 registrado en la planificación del Sprint 2.
+
+#### 5.2.1.1. Sprint Planning 1
+
+Las historias relacionadas con la presencia pública del producto son US19 (conocer la propuesta de valor) y US20 (suscripción a información comercial), identificadas también en el resumen del Sprint 1 de la sección 5.2.2.1. El objetivo recuperable es comunicar el valor de BevTrace a visitantes interesados y facilitar el acceso a la experiencia web. La fecha, hora, participantes, estimaciones y meta original de la reunión no constan en los registros consultados; se requiere recuperar la planificación del equipo para completar el cuadro oficial sin reconstruir datos de memoria.
+
+#### 5.2.1.2. Aspect Leaders and Collaborators
+
+El resumen de la retrospectiva del Sprint 1 señala que el trabajo se concentró en pocos integrantes y ramas. Para el siguiente sprint se acordó redistribuir responsabilidades y fortalecer la aplicación de GitFlow. La matriz LACX de este sprint debe recuperarse de los registros contemporáneos del equipo; el historial de Git no basta para asignar retrospectivamente responsabilidades de liderazgo.
+
+#### 5.2.1.3. Sprint Backlog 1
+
+| Historia | Alcance recuperado | Evidencia disponible |
+|---|---|---|
+| US19 | Presentación de la propuesta de valor, segmentos y funcionalidades de BevTrace | Versión inicial del sitio en GitHub. |
+| US20 | Información comercial y contacto con visitantes | Historia mencionada en la revisión del Sprint 1; se requiere verificar el criterio de aceptación de la versión histórica. |
+
+El Sprint Backlog original, las tareas descompuestas y sus estados deben recuperarse del tablero de ese periodo. La relación anterior no constituye una reconstrucción de las estimaciones originales.
+
+#### 5.2.1.4. Development Evidence for Sprint Review
+
+El historial del repositorio [BevTrace-LandingPage](https://github.com/Codecraft-16692/BevTrace-LandingPage) contiene la primera versión publicada en el commit [356c0d6a](https://github.com/Codecraft-16692/BevTrace-LandingPage/commit/356c0d6a), registrado el 23 de septiembre de 2026 (UTC). El archivo [index.html de esa revisión](https://github.com/Codecraft-16692/BevTrace-LandingPage/blob/356c0d6a/index.html) presenta secciones de propuesta de valor, problema, solución, seis funcionalidades, segmentos, equipo y llamado a la acción. La fecha del commit acredita la publicación de esa versión en el historial consultado, no la fecha exacta de inicio o cierre del sprint.
+
+#### 5.2.1.5. Execution Evidence for Sprint Review
+
+La revisión registrada en el Sprint 2 describe una Landing Page que comunica los beneficios del producto y orienta al visitante hacia la aplicación web. El código histórico permite consultar su estructura, pero las capturas o videos de ejecución de aquella versión deben recuperarse como evidencia adicional. La versión vigente no se presenta como una captura del Sprint 1.
+
+#### 5.2.1.6. Services Documentation Evidence for Sprint Review
+
+El alcance recuperado corresponde al sitio web estático. La implementación de los Web Services y su documentación se aborda en sprints posteriores; no se atribuyen endpoints a este primer sprint sin evidencia.
+
+#### 5.2.1.7. Software Deployment Evidence for Sprint Review
+
+La Landing Page cuenta actualmente con una publicación en [Vercel](https://bev-trace-landing-page.vercel.app). La fecha, configuración y URL del despliegue histórico del Sprint 1 deben contrastarse con los registros originales de publicación antes de presentar una evidencia específica de ese periodo.
+
+#### 5.2.1.8. Team Collaboration Insights during Sprint
+
+La retrospectiva del Sprint 1, documentada en la planificación del Sprint 2, identifica como oportunidad de mejora la distribución del trabajo, el uso de ramas por feature y la integración mediante Pull Requests. El [historial de commits de la Landing Page](https://github.com/Codecraft-16692/BevTrace-LandingPage/commits/main/) permite revisar los cambios registrados. Para completar la evidencia se requiere el registro de colaboración correspondiente al periodo del Sprint 1.
+
 ### 5.2.2. Sprint 2
 
 <p align="justify">
