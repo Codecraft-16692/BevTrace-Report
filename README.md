@@ -35,17 +35,80 @@
 
 ## Registro de Versiones del Informe
 
-Consultar el [Registro de Versiones del Informe](report/front-matter/02-version-control.md) para el historial completo de cambios.
+| Versión | Fecha | Autor | Descripción de modificación |
+| :--- | :--- | :--- | :--- |
+| 0.1.0 | 28/08/26 | Castillo Yataco, Mauricio Sebastian | Creación del repositorio y estructura inicial del informe |
+| 0.2.0 | 29/08/26 | Ochoa Prado, Enrique Augusto | Capítulo II: análisis competitivo, diseño de entrevistas y Ubiquitous Language |
+| 0.3.0 | 30/08/26 | Heredia Hoyos, Danitza Ivonne | Needfinding: entrevistas, user personas, empathy maps y journey maps |
+| 0.4.0 | 02/09/26 | Castillo Yataco, Mauricio Sebastian | Capítulo III: product backlog, user stories, épicas e impact map |
+| 0.5.0 | 05/09/26 | Heredia Hoyos, Danitza Ivonne | Big Picture EventStorming con capturas del tablero colaborativo |
+| 0.6.0 | 08/09/26 | Ochoa Prado, Enrique Augusto | Registro del Student Outcome con códigos de estudiante |
+| 1.0.0 | 09/09/26 | Castillo Yataco, Mauricio Sebastian | Primer release de la versión del informe (AV1) |
+| 1.1.0 | 05/10/26 | Ochoa Prado, Enrique Augusto | Sección 4.4: wireflows y user flows por user goal, alineados a las rutas del frontend Angular |
+| 1.2.0 | 05/10/26 | Heredia Hoyos, Danitza Ivonne | Sección 4.3: Landing Page UI Design y wireframes de la landing de BevTrace |
+| 1.3.0 | 06/10/26 | Ochoa Prado, Enrique Augusto | Capítulo V: integración del contenido del Sprint 2 en la estructura de front-matter del informe |
+| 1.4.0 | 06/10/26 | Castillo Yataco, Mauricio Sebastian | Sección 5.1: Software Configuration Management actualizado (entornos, repositorios, Jira y convenciones de código) |
+| 1.5.0 | 07/10/26 | Heredia Hoyos, Danitza Ivonne | Sección 5.2.1: registro del Sprint 1 (Landing Page de BevTrace) y actualización del control de versiones |
+| 1.6.0 | 07/10/26 | Ochoa Prado, Enrique Augusto | Student Outcome: entradas TB1 de cada integrante por bounded context y conclusiones del parcial, en ambos criterios |
+| 1.7.0 | 08/10/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.2.8: Team Collaboration Insights con las métricas de colaboración del repositorio del Sprint 2 |
+| 1.8.0 | 08/10/26 | Castillo Yataco, Mauricio Sebastian | Sección 5.2.2: Sprint 2 completa (planning, LACX, sprint backlog con Jira, evidencias de desarrollo, ejecución, servicios y despliegue) |
+| 1.9.0 | 08/10/26 | Ochoa Prado, Enrique Augusto | Conclusiones y recomendaciones correspondientes a la entrega TB1 |
+| 2.0.0 | 08/10/26 | Ochoa Prado, Enrique Augusto | Entrega de la segunda versión del informe (TB1) |
+| 2.0.1 | 04/11/26 | Castillo Yataco, Mauricio Sebastian | Capítulo IV: actualización de las imágenes de los diagramas de contenedores y componentes |
+| 2.1.0 | 10/11/26 | Ochoa Prado, Enrique Augusto | Corrección de los datos del curso 1ASI0729 en la carátula y los anexos, y sincronización del Student Outcome 3 con el contenido del README |
+| 2.2.0 | 10/11/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.3 Sprint 3: Sprint Planning 3, Aspect Leaders and Collaborators, Sprint Backlog 3 y evidencias de desarrollo, ejecución, documentación de servicios, despliegue y colaboración |
+| 2.3.0 | 14/11/26 | Ochoa Prado, Enrique Augusto | Evidencias de despliegue en Vercel (5.2.3.7), sección 5.1.4, estructura de 5.4 y Video About-the-Team, bibliografía del Sprint 3, índice completo y corrección de enlaces a los repositorios |
+| 2.4.0 | 14/11/26 | Castillo Yataco, Mauricio Sebastian | Sección 5.3: diseño de entrevistas de validación, registro de entrevistas y evaluación según heurísticas de BevTrace Web |
+| 2.5.0 | 14/11/26 | Ochoa Prado, Enrique Augusto | Títulos alineados a la plantilla del informe, entradas AV2 del Student Outcome y registro de la entrega AV2 en el README |
+| 2.6.0 | 14/11/26 | Ochoa Prado, Enrique Augusto | Sección 5.4 Video About-the-Product con descripción, captura y enlaces, y tablero del Sprint 3 en Jira en la sección 5.2.3.3 |
+| 2.7.0 | 14/11/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.3: endpoints con nombres de recurso en plural en la documentación de servicios (88 endpoints), nuevas capturas de registrations y tokens, y commits de la rama feat/rest-resource-naming en las evidencias de desarrollo |
+| 2.7.1 | 14/11/26 | Ochoa Prado, Enrique Augusto | Carátula: facultad y fecha de la entrega AV2 |
+| 2.7.2 | 14/11/26 | Ochoa Prado, Enrique Augusto | Carátula, perfiles del equipo y Sprint 3 actualizados con los integrantes actuales |
+| 2.8.0 | 15/11/26 | Ochoa Prado, Enrique Augusto | Sección Video About-the-Team con resumen, secuencia de contenido, cuadro representativo y enlaces |
+| 2.9.0 | 15/11/26 | Ochoa Prado, Enrique Augusto | Student Outcome: entradas AV2 de Castillo Yataco, Mauricio Sebastian y conclusiones AV2 del equipo en ambos criterios |
+| 2.10.0 | 15/11/26 | Ochoa Prado, Enrique Augusto | Anexo A: enlace al video de exposición del AV2 |
+| 2.11.0 | 15/11/26 | Ochoa Prado, Enrique Augusto | Capítulo 5.3.2: datos, fechas y resúmenes de las entrevistas de validación E1 |
+| 2.11.1 | 15/11/26 | Ochoa Prado, Enrique Augusto | Capítulo 5.3.2: se retiran las filas de entrevistas E2 no realizadas |
+| 2.12.0 | 15/11/26 | Ochoa Prado, Enrique Augusto | Conclusiones y recomendaciones actualizadas con los resultados del Sprint 3, las entrevistas de validación y la evaluación heurística |
+| 3.0.0 | 15/11/26 | Ochoa Prado, Enrique Augusto | Entrega de la tercera versión del informe (AV2) |
+| 3.0.1 | 15/11/26 | Ochoa Prado, Enrique Augusto | Student Outcome: cierre de la tabla y párrafo introductorio según el Anexo A del enunciado |
+| 3.1.0 | 26/11/26 | Ochoa Prado, Enrique Augusto | Sección 4.8.1: diagramas de base de datos sin llaves foráneas entre Bounded Contexts |
+| 3.1.1 | 26/11/26 | Ochoa Prado, Enrique Augusto | Sección 4.8.1: diagramas de base de datos separados para los Bounded Contexts IAM y Subscription |
+| 3.2.0 | 27/11/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.3.3: Sprint Backlog 3 con tareas de ingeniería estimadas entre 4 y 8 horas |
+| 3.3.0 | 27/11/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.2.3: Sprint Backlog 2 con tareas de ingeniería estimadas entre 4 y 8 horas |
+| 3.3.1 | 01/12/26 | Ochoa Prado, Enrique Augusto | Sección 4.6.3: la Landing Page muestra un correo de contacto y no se comunica con la API Application |
+| 3.4.0 | 01/12/26 | Ochoa Prado, Enrique Augusto | Sección 4.6.3: contenedores y tecnologías alineados con el container diagram (Web Service, Angular 22, Java 27 con Spring Boot 4.1.2 y Spring Data JPA) |
+| 3.5.0 | 01/12/26 | Ochoa Prado, Enrique Augusto | Sección 4.6.4: descripción de los componentes de la BevTrace API y del BevTrace Web Client según los component diagrams |
+| 3.6.0 | 01/12/26 | Ochoa Prado, Enrique Augusto | Portada, README y sección 1.1.2: incorporación de Alvar Lucas Córdova, Giuseppe Adrián Villanueva Rodríguez y Diego Rances Rojas Huaranga al equipo |
+| 3.6.1 | 01/12/26 | Ochoa Prado, Enrique Augusto | Sección 2.2: corrección de los nombres de los entrevistados Cristopher Vilchez y Franco Gabriel Huang Liu y del distrito San Miguel |
+| 3.7.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4.1: Sprint Planning 4 con el Sprint Goal del Sprint 4 |
+| 3.8.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4: introducción, Aspect Leaders and Collaborators, Sprint Backlog 4, evidencias de desarrollo, ejecución, documentación de servicios y despliegue, y Team Collaboration Insights del Sprint 4 |
+| 3.8.1 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.2.5: enlace del video de navegación del Sprint 2 |
+| 3.9.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4.2: usuarios de GitHub de Alvar Lucas Córdova y Diego Rances Rojas Huaranga; Student Outcome: filas del TB2 para los cinco integrantes |
+| 3.10.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4: tareas T420 y T421 finalizadas, commits del 02/12/2026 y evidencias actualizadas de la Landing Page |
+| 3.11.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Introducciones de las secciones 2.3, 2.3.1, 2.3.3, 2.3.4, Capítulo III, 3.1, 4.6, 4.7 y 4.8; tabla única de Epics y Stories en 3.1; Business Goals en 3.2; enlace y captura de Jira en 3.3; SEO Tags y Meta Tags del Landing Page y la Web Application en 4.2.3; tabla de contenido en el README y registro de versiones en orden cronológico |
+
+<div style="page-break-after: always;"></div>
 
 ## Project Report Collaboration Insights
 
-Consultar [Project Report Collaboration Insights](report/front-matter/03-project-report-collaboration-insights.md) para las evidencias de colaboración del equipo.
+**URL del repositorio del informe:** https://github.com/Codecraft-16692/BevTrace-Report
+
+<div align="center">
+  <img src="report/assets/Collab_insight_av1.png" width="700">
+</div>
+
+<p align="center"><i>Insights de colaboración del equipo CodeCraft en el repositorio del informe para la entrega AV1.</i></p>
+
+<div align="center">
+  <img src="report/assets/Collab_insight_av2.png" width="700">
+</div>
+
+<p align="center"><i>Insights de colaboración del equipo CodeCraft en el repositorio del informe para la entrega AV2.</i></p>
 
 <div style="page-break-after: always;"></div>
 
 ## Contenido
-
-El informe se organiza en archivos Markdown. El [índice del informe](report/front-matter/04-index.md) contiene los enlaces a los capítulos y sus secciones.
 
 ---
 
@@ -177,6 +240,71 @@ El informe se organiza en archivos Markdown. El [índice del informe](report/fro
 - [Bibliografía](report/front-matter/98-bibliographic_references.md)
 - [Anexos](report/front-matter/99-annexes.md)
 
-## Student Outcome
+<div style="page-break-after: always;"></div>
 
-Consultar la [sección Student Outcome](report/front-matter/05-StudentOutcome.md) para las acciones y conclusiones acumuladas por entrega.
+## Contenido Student Outcome
+
+El curso contribuye al cumplimiento del Student Outcome ABET: ABET – EAC - Student Outcome 3
+
+**Criterio:** *Capacidad de comunicarse efectivamente con un rango de audiencias*. En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 3.
+
+<table>
+  <tr>
+    <th>Criterio Específico</th>
+    <th>Nombre del Integrante</th>
+    <th>Acciones Realizadas</th>
+    <th>Conclusión</th>
+  </tr>
+  <tr>
+    <td rowspan="6">Comunica oralmente con efectividad a diferentes rangos de audiencia</td>
+    <td>Castillo Yataco, Mauricio Sebastian</td>
+    <td><b>AV1:</b> Desarrollo del Capitulo 1 y 2 y Diagramas de clase y base de datos<br><br><b>TB1:</b> Lideré el diseño UX/UI de BevTrace y la implementación del bounded context de Inventory Management (registro de lotes, mermas y conciliación de inventario), además de la elaboración de wireframes y mockups.<br><br><b>AV2:</b> Elaboré el video About-the-Product de BevTrace, presentando con un tono promocional el problema del segmento, el modelo de negocio por suscripción y las principales funciones de la plataforma para clientes potenciales. En mi testimonio del video About-the-Team expliqué el concepto de BevTrace, mis aportes en la Frontend Web Application y en los Web Services, y lo aprendido durante su desarrollo. Grabé las lecciones 3, 4 y 5 del curso de Fundamentos de Java, explicando estructuras de control, métodos e introducción a la programación orientada a objetos a estudiantes de secundaria.<br><br><b>TB2:</b> <!-- Completar: acciones realizadas en el TB2 --></td>
+    <td rowspan="6"><b>AV1:</b> El equipo evidenció una comunicación oral efectiva al sustentar los capítulos que cada integrante desarrolló, logrando explicar con claridad tanto los fundamentos del negocio (Startup Profile, análisis de requisitos) como las decisiones técnicas derivadas de ellos (diagramas de clases, base de datos, diseño de producto). La distribución de capítulos entre los integrantes permitió que cada uno dominara su segmento y lo comunicara de forma coherente ante la audiencia, evidenciando comprensión real del contenido más allá de una simple lectura del informe.<br><br><b>TB1:</b> Durante la exposición del TB1, cada integrante explicó de forma oral el bounded context a su cargo (inventario, despachos, trazabilidad, telemetría, incidencias, analítica, IAM y suscripción), sus decisiones de diseño y la arquitectura por contextos del frontend Angular, comunicando con claridad el flujo de atención completo de BevTrace ante la audiencia.<br><br><b>AV2:</b> En el AV2 el equipo comunicó de forma oral sus resultados a audiencias distintas: a clientes potenciales mediante el video About-the-Product, a la comunidad académica mediante los testimonios del video About-the-Team, y a estudiantes de secundaria sin experiencia en programación mediante las lecciones en video del curso de Fundamentos de Java, adaptando el lenguaje y los ejemplos a cada audiencia.<br><br><b>TB2:</b> <!-- Completar: conclusión del equipo para el TB2 --></td>
+  </tr>
+  <tr>
+    <td>Danitza Ivonne Heredia Hoyos</td>
+    <td><b>AV1:</b> Desarrollo del Capitulo 1 y revisión de preguntas de las entrevistas y capitulo 4<br><br><b>TB1:</b> Lideré el Event Storming a nivel de diseño y la implementación del bounded context de Incident & Alert Management, y participé en la recolección de requerimientos mediante entrevistas.</td>
+  </tr>
+  <tr>
+    <td>Lucas Córdova, Alvar</td>
+    <td><b>TB2:</b> <!-- Completar: acciones realizadas en el TB2 --></td>
+  </tr>
+  <tr>
+    <td>Enrique Augusto Ochoa Prado </td>
+    <td><b>AV1:</b> Desarrollo del capitulo 4<br><br><b>TB1:</b> Lideré la implementación del frontend Angular por bounded contexts, la elaboración de los wireflows y user flows por objetivo de usuario y la coordinación del equipo.<br><br><b>AV2:</b> Coordiné con Mauricio el despliegue de los Web Services en Railway y la conexión de la aplicación web con la API real, incluyendo las variables de entorno y los orígenes permitidos para el frontend. Comuniqué al equipo el ajuste de permisos por rol en la salida de despachos y en el registro de mermas detectado durante las pruebas en producción. Grabé las lecciones 1, 2 y 6 del curso de Fundamentos de Java, explicando conceptos de programación, errores comunes y buenas prácticas con ejemplos simples para estudiantes de secundaria sin experiencia previa.<br><br><b>TB2:</b> <!-- Completar: acciones realizadas en el TB2 --></td>
+  </tr>
+  <tr>
+    <td>Rojas Huaranga, Diego Rances</td>
+    <td><b>TB2:</b> <!-- Completar: acciones realizadas en el TB2 --></td>
+  </tr>
+  <tr>
+    <td>Villanueva Rodríguez, Giuseppe Adrián</td>
+    <td><b>TB2:</b> <!-- Completar: acciones realizadas en el TB2 --></td>
+  </tr>
+  <tr>
+    <td rowspan="6">Comunica por escrito con efectividad a diferentes rangos de audiencia</td>
+    <td>Castillo Yataco, Mauricio Sebastian</td>
+    <td><b>AV1:</b> Desarrollo del Capitulo 1 y 2 y Diagramas de clase y base de datos<br><br><b>TB1:</b> Lideré el diseño UX/UI de BevTrace y la implementación del bounded context de Inventory Management (registro de lotes, mermas y conciliación de inventario), además de la elaboración de wireframes y mockups.<br><br><b>AV2:</b> Documenté los Web Services en el repositorio con el README, la arquitectura, la especificación de la API, el context map y los diagramas de clases y de base de datos de los contextos a mi cargo. Redacté en el informe la sección 5.3 Validation Interviews, con el diseño de las entrevistas, su registro y la evaluación según heurísticas de BevTrace Web, y actualicé los diagramas de contenedores y componentes del Capítulo IV. Redacté los textos bilingües de la nueva Landing Page junto con sus páginas de términos y condiciones y de política de privacidad, y el README del curso de Java con el resumen y la secuencia de lecciones. Revisé e integré mediante Pull Requests las ramas feature de cada bounded context de los Web Services y los releases de la Web Application, y registré con Conventional Commits la integración del frontend Angular con los Web Services.<br><br><b>TB2:</b> <!-- Completar: acciones realizadas en el TB2 --></td>
+    <td rowspan="6"><b>AV1:</b> El equipo demostró capacidad de comunicación escrita efectiva mediante la redacción estructurada y consistente de los cinco capítulos del informe. La revisión cruzada de capítulos y preguntas de entrevista contribuyó a mantener coherencia terminológica y de formato en todo el documento, mientras que el uso de recursos complementarios (diagramas de clases, base de datos y prototipos en Figma) reforzó la claridad y comprensión del contenido escrito para distintos tipos de lector.<br><br><b>TB1:</b> En el TB1 la comunicación escrita se mantuvo mediante la documentación por bounded contexts (wireflows, user flows y reportes de evidencia), la redacción de issues y pull requests bajo Conventional Commits, y la actualización del informe, manteniendo consistencia terminológica y de formato en todo el documento.<br><br><b>AV2:</b> En el AV2 la comunicación escrita se dirigió a desarrolladores, mediante la documentación de los Web Services con OpenAPI, los diagramas y los README de los repositorios; a la audiencia académica, mediante las secciones del Sprint 3, la validación con usuarios y los videos del informe; y a clientes potenciales, mediante los textos bilingües de la Landing Page y sus páginas legales, manteniendo Conventional Commits y Pull Requests como registro escrito del trabajo del equipo.<br><br><b>TB2:</b> <!-- Completar: conclusión del equipo para el TB2 --></td>
+  </tr>
+  <tr>
+    <td>Danitza Ivonne Heredia Hoyos</td>
+    <td><b>AV1:</b> Desarrollo del Capitulo 1 y revisión de preguntas de las entrevistas y capitulo 4<br><br><b>TB1:</b> Lideré el Event Storming a nivel de diseño y la implementación del bounded context de Incident & Alert Management, y participé en la recolección de requerimientos mediante entrevistas.</td>
+  </tr>
+  <tr>
+    <td>Lucas Córdova, Alvar</td>
+    <td><b>TB2:</b> <!-- Completar: acciones realizadas en el TB2 --></td>
+  </tr>
+  <tr>
+    <td>Enrique Augusto Ochoa Prado </td>
+    <td><b>AV1:</b> Desarrollo del capitulo 4 y figma<br><br><b>TB1:</b> Lideré la implementación del frontend Angular por bounded contexts, la elaboración de los wireflows y user flows por objetivo de usuario y la coordinación del equipo.<br><br><b>AV2:</b> Implementé y documenté los bounded contexts de Telemetry y Traceability en los Web Services, con sus diagramas de clases y de base de datos en el repositorio. Documenté en el informe la sección 5.2.3 del Sprint 3 (planificación, backlog y evidencias de desarrollo, ejecución, servicios con Swagger y despliegue en Railway y Vercel) y la configuración de despliegue de la sección 5.1.4. Describí en los Pull Requests del frontend las correcciones de permisos por rol y la integración con la API desplegada. Corregí el informe en base a la revisión de entregas anteriores: datos del curso en la carátula y los anexos, índice completo, bibliografía y títulos alineados a la plantilla. Redacté en el README del curso de Java la secuencia de lecciones con sus videos y prácticas para estudiantes de secundaria.<br><br><b>TB2:</b> <!-- Completar: acciones realizadas en el TB2 --></td>
+  </tr>
+  <tr>
+    <td>Rojas Huaranga, Diego Rances</td>
+    <td><b>TB2:</b> <!-- Completar: acciones realizadas en el TB2 --></td>
+  </tr>
+  <tr>
+    <td>Villanueva Rodríguez, Giuseppe Adrián</td>
+    <td><b>TB2:</b> <!-- Completar: acciones realizadas en el TB2 --></td>
+  </tr>
+</table>

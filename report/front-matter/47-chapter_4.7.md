@@ -1,4 +1,6 @@
-# 4.7. Software Object-Oriented Design
+## 4.7. Software Object-Oriented Design
+
+En esta sección se presenta el diseño orientado a objetos de BevTrace mediante diagramas de clases. Primero se muestra el diagrama general que integra los siete Bounded Contexts y luego un diagrama por cada uno, donde se identifican sus Aggregate Roots, sus clases y las relaciones entre ellas.
 
 ### 4.7.1. Class Diagrams
 
