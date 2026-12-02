@@ -1526,7 +1526,7 @@ Durante el Sprint 4, el equipo CodeCraft, ya conformado por cinco integrantes, s
 </p>
 
 <p align="justify">
-En la Frontend Web Application se incorporó el ordenamiento del catálogo de inventario por columna, el mismo footer de la Landing Page con los enlaces a los términos de servicio y la política de privacidad, y los cinco integrantes en la sección de equipo. En la Landing Page se agregó un llamado a la acción al final de la página y se actualizó la sección de equipo.
+En la Frontend Web Application se incorporó el ordenamiento del catálogo de inventario por columna, el mismo footer de la Landing Page con los enlaces a los términos de servicio y la política de privacidad, y los cinco integrantes en la sección de equipo. En la Landing Page se agregó un llamado a la acción al final de la página, el botón principal pasó a "Get started", se incorporó a los Administradores de la plataforma como tercer perfil y se actualizó la sección de equipo.
 </p>
 
 <p><strong>Repositorio Web Services:</strong> <a href="https://github.com/Codecraft-16692/BevTrace-BackEnd" target="_blank">https://github.com/Codecraft-16692/BevTrace-BackEnd</a></p>
@@ -1677,8 +1677,8 @@ El Sprint Backlog 4 reúne las User Stories del Product Backlog definido en el C
     <tr><td>T413</td><td>Actualizar los integrantes del equipo en la home de la app</td><td>Fotos y nombres de los cinco integrantes en la home pública.</td><td>4h</td><td>Castillo, Mauricio</td><td>Done</td></tr>
     <tr><td>T414</td><td>Usar el mismo footer de la landing en la home de la app</td><td>Columnas de producto, proyecto, contacto y legal, en inglés y español.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
     <tr><td>T419</td><td>Cargar datos de demostración para el video</td><td>Regla de alerta, discrepancia de inventario, despacho e incidencia para la navegación del producto.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
-    <tr><td rowspan="2">-</td><td rowspan="2">Ajustes de la Landing Page</td><td>T420</td><td>Ajustar la landing con los 3 perfiles de persona</td><td>Presentar en la Landing Page los perfiles de los segmentos objetivo.</td><td>4h</td><td>-</td><td>To-do</td></tr>
-    <tr><td>T421</td><td>Cambiar el texto del botón Try BevTrace</td><td>Texto del botón principal según la observación del profesor.</td><td>4h</td><td>-</td><td>To-do</td></tr>
+    <tr><td rowspan="2">-</td><td rowspan="2">Ajustes de la Landing Page</td><td>T420</td><td>Ajustar la landing con los 3 perfiles de persona</td><td>Agregar a los Administradores de la plataforma como tercer perfil, junto a los Jefes de Logística y los Operarios de Almacén.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td>T421</td><td>Cambiar el texto del botón Try BevTrace</td><td>El botón principal pasa a "Get started / Comenzar" y la sección final deja un solo botón "Go to the application / Ir a la aplicación".</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
   </tbody>
 </table>
 
@@ -1688,11 +1688,12 @@ El Sprint Backlog 4 reúne las User Stories del Product Backlog definido en el C
 En el Sprint 4 se trabajó en los tres repositorios de software siguiendo GitFlow: cada cambio se desarrolló en una rama <code>feature/*</code>, <code>fix/*</code> o <code>docs/*</code>, se integró a <code>develop</code> mediante Pull Requests y luego se publicó en <code>main</code> con un Pull Request de release. La siguiente tabla presenta los commits del sprint, del 26/11/2026 al 02/12/2026.
 </p>
 
-<p><strong>Repositorios:</strong> <a href="https://github.com/Codecraft-16692/BevTrace-BackEnd" target="_blank">Codecraft-16692/BevTrace-BackEnd</a> (180 commits), <a href="https://github.com/Codecraft-16692/BevTrace-FrontEnd" target="_blank">Codecraft-16692/BevTrace-FrontEnd</a> (240 commits) y <a href="https://github.com/Codecraft-16692/BevTrace-LandingPage" target="_blank">Codecraft-16692/BevTrace-LandingPage</a> (32 commits)</p>
+<p><strong>Repositorios:</strong> <a href="https://github.com/Codecraft-16692/BevTrace-BackEnd" target="_blank">Codecraft-16692/BevTrace-BackEnd</a> (180 commits), <a href="https://github.com/Codecraft-16692/BevTrace-FrontEnd" target="_blank">Codecraft-16692/BevTrace-FrontEnd</a> (240 commits) y <a href="https://github.com/Codecraft-16692/BevTrace-LandingPage" target="_blank">Codecraft-16692/BevTrace-LandingPage</a> (44 commits)</p>
 
 <table border="1" cellpadding="4" cellspacing="0">
   <thead><tr><th>Repository</th><th>Branch</th><th>Commit Id</th><th>Commit Message</th><th>Commit Message Body</th><th>Committed on (Date)</th></tr></thead>
   <tbody>
+    <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>docs/readme-badges</td><td>0e765fa</td><td>docs(readme): add technology badges</td><td>-</td><td>02/12/2026</td></tr>
     <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>fix/swagger-usage-guide</td><td>16b0cd0</td><td>docs(api): space out the usage guide shown in Swagger</td><td>Each item of the guide is a separate paragraph so the inline code of one line no longer overlaps the next one, and the POST and PATCH conventions are split into two items.</td><td>01/12/2026</td></tr>
     <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>feature/user-registration</td><td>d528e08</td><td>docs: update the route references to the semantic routes</td><td>The frontend guide and the architecture notes still used the previous routes and listed the newsletter and contact endpoints, which no longer exist.</td><td>01/12/2026</td></tr>
     <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>feature/user-registration</td><td>f7810fd</td><td>fix(api): return 200 on permission changes and correct the Swagger texts</td><td>Granting a permission and revoking access update an existing user, so they answer 200 instead of 201 (Swagger no longer lists a 409 for them). Also fixes the sign-in response description, the article of four summaries and the convention about PATCH actions in the usage guide.</td><td>01/12/2026</td></tr>
@@ -1704,6 +1705,7 @@ En el Sprint 4 se trabajó en los tres repositorios de software siguiendo GitFlo
     <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>fix/maven-build</td><td>d7ea53f</td><td>build: add Maven Wrapper</td><td>-</td><td>29/11/2026</td></tr>
     <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>fix/maven-build</td><td>fc5fbd1</td><td>fix(build): configure Lombok annotation processing and use an existing Maven image</td><td>-</td><td>29/11/2026</td></tr>
     <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>develop</td><td>5f720b6</td><td>build: update runtime and build configuration</td><td>-</td><td>26/11/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>docs/readme-badges</td><td>f98b05c</td><td>docs(readme): add technology badges</td><td>-</td><td>02/12/2026</td></tr>
     <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>feature/web-app-footer</td><td>d830b30</td><td>feat(home): use the same footer as the landing page</td><td>The footer now has the product, project, contact and legal columns of the landing page, with the same texts in English and Spanish and links to its sections, terms of service and privacy policy.</td><td>01/12/2026</td></tr>
     <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>docs/readme-overview</td><td>0108641</td><td>docs(readme): add the deployed links, related repositories and team</td><td>Also lists the technologies, the deployment and the branching model, and drops the generic Angular CLI sections.</td><td>01/12/2026</td></tr>
     <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>docs/readme-accounts</td><td>86babf3</td><td>docs(readme): list the working accounts of the deployed application</td><td>The previous accounts depended on a seed option the backend does not have. The subscription context no longer has newsletter or contact.</td><td>01/12/2026</td></tr>
@@ -1716,6 +1718,13 @@ En el Sprint 4 se trabajó en los tres repositorios de software siguiendo GitFlo
     <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>feature/inventory-sort-device-button</td><td>ec94fa3</td><td>feat(inventory): sort the catalog table by column</td><td>-</td><td>29/11/2026</td></tr>
     <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>develop</td><td>27c2f23</td><td>build: modernize frontend framework and tooling</td><td>-</td><td>26/11/2026</td></tr>
     <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>develop</td><td>1c55be1</td><td>build: update framework core and tooling</td><td>-</td><td>26/11/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>docs/readme-landing</td><td>faf102d</td><td>docs(readme): add the legal pages, local run and repository structure</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>docs/readme-landing</td><td>55af642</td><td>docs(readme): list the interactions and icons the page really uses</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>docs/readme-landing</td><td>5102f5e</td><td>docs(readme): add the platform administrators to the target roles</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>docs/readme-badges</td><td>b9c7c6b</td><td>docs(readme): add technology badges</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>feature/admin-profile</td><td>cbf759b</td><td>feat(segments): add the platform administrator as a third profile</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>feature/cta-wording</td><td>2a5bce6</td><td>feat(landing): leave a single go to the application button in the final call to action</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>feature/cta-wording</td><td>ceb99b3</td><td>feat(landing): rename the main call to action to get started</td><td>-</td><td>02/12/2026</td></tr>
     <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>docs/readme-plans</td><td>54944c7</td><td>docs(readme): fill in the subscription plans, team codes and live links</td><td>The plans table kept template placeholders; it now shows the three plans of the page. Also adds the codes of Alvar and Diego and the links of the deployed site.</td><td>01/12/2026</td></tr>
     <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>feature/team-members</td><td>ca0b813</td><td>feat(team): add Alvar, Giuseppe and Diego to the team section</td><td>-</td><td>29/11/2026</td></tr>
     <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>feature/final-cta-mobile-menu</td><td>5e280ef</td><td>feat(landing): add final CTA and adaptive transparent mobile menu</td><td>- Final section (#cierre): add &quot;Probar BevTrace&quot; and &quot;Ver planes&quot; buttons reusing the hero CTA styles, reveal and magnetic effects (ES/EN). - Mobile menu: move the drawer out of the header. The header&#x27;s backdrop-filter (when scrolled) clipped the fixed drawer to the header height, so the links spilled over the page. - Mobile menu is now transparent; each link, the close button and the language switch turn dark over light backgrounds and white over dark ones, updating on open and while scrolling. - Menu &quot;Probar BevTrace&quot; button sits under the links, hidden at the top of the page (the hero already shows it) and shown after scrolling.</td><td>27/11/2026</td></tr>
@@ -1730,7 +1739,12 @@ Al cierre del Sprint 4, BevTrace cuenta con la Landing Page, la Frontend Web App
 
 <div align="center">
   <img src="../assets/Chapter5/sprint4/landing-final-cta.png" alt="Landing final call to action" width="90%">
-  <p><em>Figura: Llamado a la acción al final de la Landing Page con los botones Try BevTrace y See plans</em></p>
+  <p><em>Figura: Llamado a la acción al final de la Landing Page con un solo botón Go to the application</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/landing-admin-profile.png" alt="Landing administrator profile" width="90%">
+  <p><em>Figura: Administradores de la plataforma como tercer perfil en la sección Who it's for de la Landing Page</em></p>
 </div>
 
 <div align="center">
