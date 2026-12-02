@@ -93,11 +93,11 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Link</td>
-            <td>https://sl1nk.com/qgqi6qh</td>
+            <td>https://sl1nk.com/yqqogbz</td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td></td>
+            <td>0:00 min/td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
@@ -146,11 +146,11 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Link</td>
-            <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQDDKXBPZ-BvRLZmqksWy_uTAWNGpkbyLtKrEQmAZBLH5q0?e=jDpKE9&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver entrevista</a></td>
+            <td>https://sl1nk.com/yqqogbz</td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td></td>
+            <td>8:31 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
@@ -199,11 +199,11 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Link</td>
-            <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQD1HyAvTECWT4lPN7TS2_yvAVgib_FZ39UEtxS_i8I2vCA?e=d33bQB&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver entrevista</a></td>
+            <td>https://sl1nk.com/yqqogbz</td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td></td>
+            <td>15:39 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
@@ -254,11 +254,11 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Link</td>
-            <td></td>
+            <td>https://sl1nk.com/yqqogbz</td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td></td>
+            <td>28:34 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
@@ -307,11 +307,11 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Link</td>
-            <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQDQL3FH7Lv8QJPniCpuDNy0AWfSSRQ38vOY7CSuBuYLJp0?e=hDhcBn&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver entrevista</a></td>
+            <td>https://sl1nk.com/yqqogbz</td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td></td>
+            <td>38:01 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
@@ -360,11 +360,11 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Link</td>
-            <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQB-uiDeIdinSJuxO03rtXNAATwxFCQZxTNthtmnd36GLYI?e=EcPELT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver entrevista</a></td>
+            <td>https://sl1nk.com/yqqogbz</td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td></td>
+            <td>43:08 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
