@@ -1,5 +1,7 @@
 ## Project Report Collaboration Insights
 
+**URL del repositorio del informe:** https://github.com/Codecraft-16692/BevTrace-Report
+
 <div align="center">
   <img src="../assets/Collab_insight_av1.png" width="700">
 </div>
