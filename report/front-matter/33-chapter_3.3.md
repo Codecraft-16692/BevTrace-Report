@@ -2,6 +2,14 @@
 
 <p>El Product Backlog se encuentra organizado por valor de negocio dentro de lo que constituye el producto: primero el panel operativo que constituye la vista de entrada de la aplicación, seguido del flujo logístico central en su orden de proceso (gestión y conciliación de inventario, programación y validación de despachos, trazabilidad en ruta, telemetría de dispositivos, gestión de incidencias y reportería de indicadores), y finalmente los elementos de soporte comercial y transversal (Landing Page, gestión de suscripciones y pagos, seguridad y gestión de accesos, y preferencias de la plataforma). Dentro de cada bounded context, las technical stories de la API anteceden a las user stories de negocio que dependen de ellas, y ninguna funcionalidad aparece antes que la que la hace posible (por ejemplo, el endpoint de stock por lote antecede a la consulta del catálogo, y el endpoint de autenticación antecede al acceso al panel operativo). Los story points siguen la escala de Fibonacci (1 / 2 / 3 / 5 / 8).</p>
 
+<p><strong>Product Backlog en Jira:</strong> <a href="https://acortar.link/3wP02w" target="_blank">https://acortar.link/3wP02w</a></p>
+
+<!-- Completar: captura del Product Backlog completo en Jira, guardar como report/assets/Chapter3/jira-product-backlog.png -->
+<p align="center">
+  <img src="../assets/Chapter3/jira-product-backlog.png" alt="Product Backlog de BevTrace en Jira" width="100%">
+</p>
+<p align="center"><i>Product Backlog de BevTrace en Jira</i></p>
+
 <table border="1" style="border-collapse:collapse; width:100%; table-layout:fixed;">
 <tr>
   <th style="width:8%; word-wrap:break-word; white-space:normal;"># Orden</th>
