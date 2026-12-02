@@ -1782,7 +1782,16 @@ Al cierre del Sprint 4, BevTrace cuenta con la Landing Page, la Frontend Web App
   <p><em>Figura: Conectividad de dispositivos IoT con los íconos alineados en los botones de acción</em></p>
 </div>
 
-<!-- Completar: introducción del video de navegación del Sprint 4, captura del video y enlace de Microsoft Stream con su duración -->
+<p align="justify">
+El video de navegación del Sprint 4, con una duración de 3:31 minutos, presenta el recorrido previsto para las mejoras de BevTrace: actualización de la Landing Page (US19), registro de usuarios y administración de permisos (US22), consulta y ordenamiento del catálogo de inventario (US31), enlaces a las páginas legales y documentación de los Web Services en Swagger.
+</p>
+
+<div align="center">
+  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQAwMqJkrUSvS6uXH1tltK0tAYq58Cl742JWm86reT5QJj0?e=8hmBR8&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D"><img src="../assets/Chapter5/sprint4/navigation-video.png" alt="Video de navegación del Sprint 4" width="90%"></a>
+  <p><em>Figura: Reproductor del video de navegación del Sprint 4 en Microsoft Stream (captura de duración).</em></p>
+</div>
+
+<p><strong>Video de navegación del Sprint 4:</strong> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQAwMqJkrUSvS6uXH1tltK0tAYq58Cl742JWm86reT5QJj0?e=8hmBR8&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver video en Microsoft Stream</a> (3:31 min).</p>
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
