@@ -1521,9 +1521,27 @@ Durante el Sprint 3, el esfuerzo del equipo CodeCraft se centró en la implement
 
 ### 5.2.4. Sprint 4
 
-<!-- Completar: introducción del Sprint 4 con lo alcanzado, siguiendo el formato de 5.2.3 -->
+<p align="justify">
+Durante el Sprint 4, el equipo CodeCraft, ya conformado por cinco integrantes, se enfocó en consolidar BevTrace a partir de las observaciones del profesor sobre el AV2 y de la revisión de avance del 27/11/2026. Se actualizaron las tecnologías a <strong>Angular 22</strong>, <strong>Java 27</strong> y <strong>Spring Boot 4.1.2</strong>, se renombraron las rutas de los Web Services con sustantivos semánticos y se completó su documentación en <strong>Swagger</strong>, se agregaron facades ACL entre bounded contexts y el registro de usuarios pasó a <code>POST /api/v1/users</code>.
+</p>
+
+<p align="justify">
+En la Frontend Web Application se incorporó el ordenamiento del catálogo de inventario por columna, el mismo footer de la Landing Page con los enlaces a los términos de servicio y la política de privacidad, y los cinco integrantes en la sección de equipo. En la Landing Page se agregó un llamado a la acción al final de la página y se actualizó la sección de equipo.
+</p>
+
+<p><strong>Repositorio Web Services:</strong> <a href="https://github.com/Codecraft-16692/BevTrace-BackEnd" target="_blank">https://github.com/Codecraft-16692/BevTrace-BackEnd</a></p>
+<p><strong>Repositorio Frontend:</strong> <a href="https://github.com/Codecraft-16692/BevTrace-FrontEnd" target="_blank">https://github.com/Codecraft-16692/BevTrace-FrontEnd</a></p>
+<p><strong>Repositorio Landing Page:</strong> <a href="https://github.com/Codecraft-16692/BevTrace-LandingPage" target="_blank">https://github.com/Codecraft-16692/BevTrace-LandingPage</a></p>
+<p><strong>Web Services desplegados en Railway:</strong> <a href="https://bevtrace-backend-production-fcb0f88f.up.railway.app/api/v1" target="_blank">https://bevtrace-backend-production-fcb0f88f.up.railway.app/api/v1</a></p>
+<p><strong>Documentación OpenAPI en Swagger UI:</strong> <a href="https://bevtrace-backend-production-fcb0f88f.up.railway.app/swagger-ui/index.html" target="_blank">https://bevtrace-backend-production-fcb0f88f.up.railway.app/swagger-ui/index.html</a></p>
+<p><strong>Frontend Web Application en Vercel:</strong> <a href="https://bev-trace-front-end.vercel.app" target="_blank">https://bev-trace-front-end.vercel.app</a></p>
+<p><strong>Landing Page en Vercel:</strong> <a href="https://bev-trace-landing-page.vercel.app" target="_blank">https://bev-trace-landing-page.vercel.app</a></p>
 
 #### 5.2.4.1. Sprint Planning 4
+
+<p align="justify">
+La reunión de planificación del Sprint 4 se realizó por WhatsApp el 26/11/2026, luego de recibir la calificación del AV2. En ella se repartió el trabajo entre los cinco integrantes y se definió el Sprint Goal a partir de las observaciones del profesor. A continuación se presenta el resumen de la reunión.
+</p>
 
 <table border="1" cellpadding="4" cellspacing="0">
   <thead>
@@ -1574,3 +1592,45 @@ Durante el Sprint 3, el esfuerzo del equipo CodeCraft se centró en la implement
     </tr>
   </tbody>
 </table>
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+<p align="justify">
+En esta sección se presenta la matriz <strong>Leadership-and-Collaboration (LACX)</strong> del Sprint 4. Los aspectos se derivan del Sprint 4 Goal y de la división del trabajo acordada en la planificación:
+</p>
+
+<ul>
+  <li><strong>Web Services: rutas semánticas, Swagger y ACL:</strong> renombrado de rutas, guía de uso de la API, respuestas documentadas, facades entre bounded contexts y compilación con Maven Wrapper.</li>
+  <li><strong>Web Services: IAM:</strong> registro de usuarios con <code>POST /api/v1/users</code> y respuestas de los permisos y revocaciones.</li>
+  <li><strong>Web Application:</strong> ordenamiento del catálogo, footer, sección de equipo y consumo de las rutas semánticas.</li>
+  <li><strong>Landing Page:</strong> llamado a la acción final, menú móvil y sección de equipo.</li>
+  <li><strong>Framework Update &amp; Deployment:</strong> actualización a Angular 22, Java 27 y Spring Boot 4.1.2, y despliegue en Railway y Vercel.</li>
+  <li><strong>Project Report:</strong> secciones del informe, diagramas C4, Sprint Goal y entrevistas.</li>
+</ul>
+
+<table border="1" cellpadding="4" cellspacing="0" align="center">
+  <thead>
+    <tr>
+      <th>Team Member (Last Name, First Name)</th>
+      <th>GitHub Username</th>
+      <th>Web Services: rutas semánticas, Swagger y ACL</th>
+      <th>Web Services: IAM</th>
+      <th>Web Application</th>
+      <th>Landing Page</th>
+      <th>Framework Update &amp; Deployment</th>
+      <th>Project Report</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Castillo Yataco, Mauricio Sebastian</td><td>M4uricioCastillo</td><td>-</td><td>-</td><td>C</td><td>-</td><td>L</td><td>C</td></tr>
+    <tr><td>Lucas Córdova, Alvar</td><td><!-- Completar: usuario de GitHub --></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td></tr>
+    <tr><td>Ochoa Prado, Enrique Augusto</td><td>EnriqueO-18</td><td>C</td><td>L</td><td>L</td><td>C</td><td>C</td><td>L</td></tr>
+    <tr><td>Rojas Huaranga, Diego Rances</td><td><!-- Completar: usuario de GitHub --></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td></tr>
+    <tr><td>Villanueva Rodríguez, Giuseppe Adrián</td><td>Giuseppe152004</td><td>L</td><td>-</td><td>C</td><td>L</td><td>C</td><td>C</td></tr>
+  </tbody>
+</table>
+
+<ul>
+  <li><strong>L</strong> = Líder del aspecto</li>
+  <li><strong>C</strong> = Colaborador en el aspecto</li>
+</ul>
