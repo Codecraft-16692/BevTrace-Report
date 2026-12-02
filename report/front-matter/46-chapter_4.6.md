@@ -161,24 +161,24 @@ En el nivel de contenedores, la atención se desplaza desde "quién usa el siste
 
 La arquitectura lógica de BevTrace se estructura en los siguientes contenedores:
 
-- **Landing Page:** aplicación web estática desplegada en Vercel que presenta la propuesta de valor de BevTrace, los planes de suscripción y un formulario de contacto. Está desarrollada con tecnologías web estándar (HTML, CSS y JavaScript). Envía las solicitudes de contacto a la API Application y, cuando el usuario desea acceder a la aplicación, lo redirige al servidor web.
+- **Web Service:** hosting estático (Nginx o un servicio de hosting estático; en el despliegue actual, Vercel) que sirve los archivos HTML, JavaScript y CSS de la aplicación Angular. El navegador del usuario los descarga y los ejecuta en su propia máquina. Este contenedor separa la responsabilidad de servir el contenido estático de la lógica de negocio del backend.
 
-- **Web Application:** servidor web implementado con **Nginx** que actúa como servidor de archivos estáticos. Recibe al usuario redirigido desde la Landing Page y entrega el bundle compilado de la SPA Angular al navegador. Este contenedor separa la responsabilidad de servir el contenido estático de la lógica de negocio del backend.
+- **BevTrace Web Client:** aplicación web principal (SPA) implementada en **Angular 22** que corre directamente en el navegador del usuario. Una vez entregado el bundle por el Web Service, el Logistics Manager, el Warehouse Operator y el Administrador interactúan con esta SPA, que está disponible en inglés y español (ngx-translate 17) y controla el acceso según el rol del usuario. Se organiza en nueve contextos: IAM, Subscription, Inventory, Dispatch, Traceability, Telemetry, Incident, Analytics y Shared, e incorpora Angular Material 22 para la interfaz y ng2-charts 10 para los gráficos de KPIs.
 
-- **BevTrace Web Client Application (SPA):** aplicación web principal implementada en **Angular 21** que corre directamente en el navegador del usuario. Una vez entregado el bundle por el Web Application, el Logistics Manager, el Warehouse Operator y el Administrador interactúan con esta SPA, que está disponible en inglés y español (ngx-translate) y controla el acceso según el rol del usuario. Se organiza en nueve contextos: IAM, Subscription, Inventory, Dispatch, Traceability, Telemetry, Incident, Analytics y Shared, e incorpora Angular Material para la interfaz y ng2-charts para los gráficos de KPIs.
+- **BevTrace API:** backend implementado con **Java 27** y **Spring Boot 4.1.2**, con Spring Data JPA y Spring Security, que expone una API REST y encapsula la lógica de negocio, la seguridad, las reglas de validación logística y la orquestación de trazabilidad. Este contenedor agrupa los componentes backend por contexto (IAM & Subscriptions, Inventory Management, Dispatch Management, Product Traceability, IoT Telemetry, Incident & Alert, Operations Analytics y Shared).
 
-- **API Application:** backend implementado con **C# y .NET Core**, que expone una API REST y encapsula la lógica de negocio, la seguridad, las reglas de validación logística y la orquestación de trazabilidad. Este contenedor agrupa los componentes backend por contexto (IAM & Subscriptions, Inventory Management, Dispatch Management, Product Traceability, IoT Telemetry, Incident & Alert, Operations Analytics y Shared).
-
-- **Database:** base de datos relacional **MySQL**, donde se persiste la información estructurada del sistema: usuarios y suscripciones, catálogos de productos, disponibilidad de stock, órdenes de despacho, asignación de carga, logs de trazabilidad en ruta, telemetría, registro de incidencias y métricas operativas.
+- **Database:** base de datos relacional **MySQL 8.4**, donde se persiste la información estructurada del sistema: usuarios y suscripciones, catálogos de productos, disponibilidad de stock, órdenes de despacho, asignación de carga, logs de trazabilidad en ruta, telemetría, registro de incidencias y métricas operativas.
 
 En el diagrama se observa que:
 
-- El **Visitante** accede a la **Landing Page**, que envía las solicitudes de contacto a la **API Application** y redirige al **Web Application (Nginx)** para el inicio de sesión y el registro. Los demás usuarios acceden directamente al **Web Application**, que sirve el bundle compilado al navegador como la **SPA Angular**.
-- La **SPA** se comunica con la **API Application** mediante peticiones **HTTP/HTTPS** con mensajes **JSON**, siguiendo un estilo REST bajo el prefijo `/api/v1`.
-- La **API Application** persiste y consulta datos en la **Database** mediante **Entity Framework Core** y mapeo objeto–relacional.
-- La **API Application** interactúa con los sistemas externos: la **Telemetry Mock API** para obtener lecturas de sensores, el **Maps API** para obtener rutas y validar direcciones, el **Notification Gateway** para el envío de alertas críticas, el **Cloud Storage Service** para el resguardo de comprobantes y evidencias, y el **Payment Gateway** para procesar los pagos de suscripción.
+- El **Visitante**, el **Logistics Manager**, el **Warehouse Operator** y el **Administrador** visitan el sitio por **HTTPS** y el **Web Service** les entrega el bundle de la aplicación Angular, que se descarga y se ejecuta en el navegador como el **BevTrace Web Client**. Desde allí, el Visitante revisa los planes y solicita contacto, y los demás usuarios trabajan según su rol.
+- El **BevTrace Web Client** consume la **BevTrace API** mediante peticiones **HTTP/HTTPS** con mensajes **JSON**, siguiendo un estilo REST bajo el prefijo `/api/v1`.
+- La **BevTrace API** lee y escribe datos en la **Database** mediante **Spring Data JPA** y mapeo objeto–relacional.
+- La **Telemetry Mock API** envía las lecturas de los sensores a la **BevTrace API** mediante `POST /api/v1/location-streams`.
+- La **BevTrace API** envía correos y SMS de alertas por el **Notification Gateway**, guarda y recupera documentos y evidencias en el **Cloud Storage Service** y procesa los pagos de suscripción con el **Payment Gateway**, que le notifica el resultado del pago mediante un webhook.
+- El **BevTrace Web Client** obtiene del **Maps API** los mapas para dibujar las rutas.
 
-Esta vista permite apreciar cómo se distribuyen las responsabilidades entre la capa de presentación (Landing Page, Web Application y SPA), la capa de lógica de negocio (API Application) y la capa de persistencia (Database).
+Esta vista permite apreciar cómo se distribuyen las responsabilidades entre la capa de presentación (Web Service y BevTrace Web Client), la capa de lógica de negocio (BevTrace API) y la capa de persistencia (Database).
 
 <img src="../assets/Chapter4/ContainerDiagram-dark.png" alt="Container Diagram" width="100%"/>
 
@@ -186,36 +186,58 @@ Esta vista permite apreciar cómo se distribuyen las responsabilidades entre la 
 
 ## 4.6.4. Software Architecture Components Diagrams
 
-En el nivel de componentes se detalla la descomposición interna de los contenedores, mostrando los bloques estructurales que conforman cada uno y las relaciones entre ellos. Dado que la **Database** se aborda en su respectivo diseño, en esta sección se pone especial énfasis en el contenedor **API Application** (C# / .NET Core), donde reside la mayor parte de la lógica de negocio y las reglas logísticas, y en la organización por bounded contexts de la **SPA**.
+En el nivel de componentes se detalla la descomposición interna de los contenedores **BevTrace API** y **BevTrace Web Client**, mostrando los bloques estructurales que conforman cada uno y las relaciones entre ellos. Dado que la **Database** se aborda en su respectivo diseño, ambos diagramas se organizan por capa técnica; la división por bounded contexts se mantiene dentro de cada capa, ya que cada módulo (iam, subscription, inventory, dispatch, traceability, telemetry, incident y analytics) tiene sus propios controladores, servicios, modelo de dominio y repositorios.
 
-El component diagram de la **SPA** refleja sus nueve bounded contexts: **IAM**, **Subscription**, **Inventory**, **Dispatch**, **Traceability**, **Telemetry**, **Incident**, **Analytics** y **Shared**. Todos los contextos utilizan el **Shared** (BaseApiEndpoint, BaseStore, layout, internacionalización y notificaciones). Además, el contexto Dispatch consulta a Inventory para validar stock y capacidad, Traceability valida la carga por pallet con Dispatch, Incident genera incidentes a partir de las alertas de Telemetry y Analytics lee los despachos para calcular los KPIs. Cada contexto consume su componente homólogo en la API Application.
+El component diagram de la **BevTrace API** (Java 27 y Spring Boot 4.1.2) muestra los siguientes componentes:
 
-El component diagram de la **API Application** agrupa la arquitectura interna siguiendo los bounded contexts definidos en el dominio de BevTrace. Cada módulo backend representa un componente principal dentro del contenedor:
+- **Security Filter Chain:** construido con Spring Security y JWT, valida el token en cada petición y autoriza por rol mediante `@PreAuthorize`. Recibe las peticiones del BevTrace Web Client y de los sistemas externos y reenvía la petición autenticada a los controladores.
 
-- **IAM & Subscriptions Component:** gestiona la autenticación, los roles (administrador, Logistics Manager y Warehouse Operator), los usuarios, los planes de suscripción y los pagos. Se integra con el **Payment Gateway** para procesar los pagos con tarjeta.
+- **REST Controllers:** controladores de Spring MVC con Bean Validation que exponen los endpoints bajo `/api/v1`. Reciben los recursos, validan la entrada y delegan en los servicios de comandos y de consultas.
 
-- **Inventory Management Component:** se encarga de gestionar la entrada de lotes de bebidas, el registro de mermas (waste), la reconciliación física y la actualización del stock disponible. Interactúa estrechamente con la base de datos para garantizar la consistencia del inventario en el almacén.
+- **Resource Assemblers:** clases Java que convierten los recursos REST en comandos y las entidades de dominio en recursos de respuesta.
 
-- **Dispatch Management Component:** orquesta la programación de salidas. Gestiona la creación de la orden de despacho, la asignación de carga y vehículos con validación de capacidad y la autorización final de salida. Consulta al Inventory Management Component para validar el stock disponible y se integra con la **Maps API** para calcular rutas y validar las direcciones de destino.
+- **Command Services:** servicios de Spring con los casos de uso que modifican el estado; ejecutan comandos sobre el dominio.
 
-- **Product Traceability Component:** registra el avance de la ruta una vez que el vehículo abandona el almacén. Gestiona el registro de puntos de control (checkpoints), la validación de la carga por pallet con el Dispatch Management Component y el cambio de estado hasta la confirmación de entrega. Se integra con el **Cloud Storage Service** para guardar las evidencias y el Proof of Delivery (PoD).
+- **Query Services:** servicios de Spring con los casos de uso de solo lectura.
 
-- **IoT Telemetry Component:** obtiene las lecturas de la **Telemetry Mock API** (ubicación, temperatura, humedad y conectividad), las almacena y las traduce a eventos de dominio internos. Identifica además las unidades con conectividad crítica.
+- **ACL Facades:** puntos de acceso entre los módulos del monolito. Exponen comandos y consultas de un módulo a los demás sin que estos dependan de su código interno.
 
-- **Incident & Alert Component:** constituye el motor de control de excepciones. Evalúa los datos del IoT Telemetry Component para detectar anomalías operativas (desvíos de ruta, retrasos o variaciones fuera de umbral) y registra y da seguimiento a los incidentes. Al detectar una incidencia crítica, se integra con el **Notification Gateway** para despachar alertas automáticas a los responsables.
+- **Domain Model:** agregados, value objects, comandos, consultas, eventos y reglas de negocio, escritos en Java sin dependencias de framework.
 
-- **Operations Analytics Component:** consolida la información de inventarios, despachos e incidencias para calcular métricas de rendimiento (OTIF, Fill Rate, ERI, rotación y mermas). Lee los despachos del Dispatch Management Component y genera los reportes logísticos gerenciales.
+- **Persistence Adapters:** implementan los repositorios del dominio con Spring Data JPA e Hibernate, y leen y escriben los datos en la **Database**.
 
-- **Shared Component:** provee la seguridad, la persistencia, los value objects comunes, las clases base, los eventos de dominio y los mecanismos de infraestructura transversales utilizados por todos los módulos backend, favoreciendo la reutilización de código en .NET.
+- **Event Handlers y Schedulers:** reaccionan a los eventos de dominio con Spring Events y ejecutan tareas programadas con `@Scheduled`, como el monitor de conectividad y la detección de anomalías.
 
-En el diagrama se refleja cómo:
+- **Shared Kernel:** elementos comunes en Java: Result y ApplicationError, el manejo global de errores, la estrategia de nombres de las tablas, la entidad auditable, la configuración de OpenAPI y la internacionalización.
 
-- Cada contexto de la **SPA** consume los servicios expuestos por su componente homólogo en la **API Application**, utilizando endpoints REST específicos por contexto.
-- El **IoT Telemetry Component** y el **Incident & Alert Component** trabajan en conjunto: el primero obtiene la data de telemetría y publica el evento correspondiente; el segundo lo evalúa y, si detecta una anomalía, dispara la notificación externa.
-- Las integraciones externas se delegan a sus respectivos contextos (IAM & Subscriptions procesa pagos con el Payment Gateway, Dispatch calcula rutas con Maps API, Incident envía notificaciones, IoT Telemetry consulta la Telemetry Mock API y Traceability guarda archivos en la nube).
-- Todos los módulos backend reutilizan las capacidades del **Shared Component**, que persiste el estado de los Aggregates en la **Database** compartida.
+En el diagrama de la API se observa que:
 
-De esta forma, los component diagrams muestran cómo los contenedores se descomponen en componentes coherentes con los bounded contexts del dominio logístico y cómo estos colaboran entre sí para orquestar la distribución de BevTrace.
+- El **BevTrace Web Client** consume la API por **JSON/HTTPS** bajo `/api/v1`, y toda petición pasa primero por el **Security Filter Chain**.
+- Los **REST Controllers** usan los **Resource Assemblers** para convertir los recursos, ejecutan comandos en los **Command Services** y consultas en los **Query Services**, y usan el **Shared Kernel** para el Result y el manejo de errores.
+- Los **Command Services** aplican las reglas de negocio del **Domain Model** y guardan los agregados por medio de los **Persistence Adapters**, de los que también leen los **Query Services**.
+- El **Domain Model** publica eventos que atienden los **Event Handlers y Schedulers**, que a su vez disparan nuevos comandos.
+- Las **ACL Facades** exponen comandos y consultas a otros módulos.
+- En el diagrama, la **Telemetry Mock API** envía las lecturas de los sensores y el **Payment Gateway** notifica el resultado del pago mediante un webhook; ambos entran por el **Security Filter Chain**.
+
+El component diagram del **BevTrace Web Client** (Angular 22) muestra los siguientes componentes:
+
+- **Router y Guards:** con Angular Router y guards `CanActivate`, define las rutas y restringe el acceso a cada vista según el rol del usuario.
+
+- **Pages y Layout:** componentes de Angular y Angular Material con las vistas, formularios, paneles y la navegación de la aplicación, incluida la home pública.
+
+- **Stores:** basados en `BaseStore` con Angular Signals y servicios, mantienen el estado de las vistas y coordinan la carga y actualización de los datos.
+
+- **i18n:** traducciones en inglés y español con ngx-translate, y el selector de idioma.
+
+- **Charts y Mapa de ruta:** gráficos de KPIs con ng2-charts y la visualización de las rutas en SVG.
+
+- **API Endpoints:** clientes HTTP basados en `BaseApiEndpoint` y HttpClient que consumen la API REST de BevTrace.
+
+- **Auth Interceptor:** interceptor HTTP de Angular que adjunta el token JWT a cada petición hacia la API y, cuando el backend responde 401, cierra la sesión del usuario.
+
+En el diagrama del Web Client se observa que el **Router y Guards** muestra la vista permitida en **Pages y Layout**; estas leen y actualizan el estado en los **Stores**, traducen sus textos con **i18n** y muestran gráficos y rutas con **Charts y Mapa de ruta**. Los **Stores** solicitan los datos a los **API Endpoints**, que envían las peticiones HTTP a través del **Auth Interceptor** hacia la **BevTrace API**.
+
+De esta forma, los component diagrams muestran cómo cada contenedor se descompone en capas con responsabilidades claras, mientras que los bounded contexts del dominio logístico se mantienen como módulos dentro de esas capas.
 
 <img src="../assets/Chapter4/ComponentDiagram-dark1.png" alt="Component Diagram" width="100%"/>
 <img src="../assets/Chapter4/ComponentDiagram-dark2.png" alt="Component Diagram" width="100%"/>
