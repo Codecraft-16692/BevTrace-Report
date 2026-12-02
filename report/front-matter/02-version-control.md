@@ -3,6 +3,9 @@
 
 | Versión | Fecha | Autor | Descripción de modificación |
 | :--- | :--- | :--- | :--- |
+| 3.8.1 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.2.5: enlace del video de navegación del Sprint 2 |
+| 3.8.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4: introducción, Aspect Leaders and Collaborators, Sprint Backlog 4, evidencias de desarrollo, ejecución, documentación de servicios y despliegue, y Team Collaboration Insights del Sprint 4 |
+| 3.7.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4.1: Sprint Planning 4 con el Sprint Goal del Sprint 4 |
 | 3.6.1 | 01/12/26 | Ochoa Prado, Enrique Augusto | Sección 2.2: corrección de los nombres de los entrevistados Cristopher Vilchez y Franco Gabriel Huang Liu y del distrito San Miguel |
 | 3.6.0 | 01/12/26 | Ochoa Prado, Enrique Augusto | Portada, README y sección 1.1.2: incorporación de Alvar Lucas Córdova, Giuseppe Adrián Villanueva Rodríguez y Diego Rances Rojas Huaranga al equipo |
 | 3.5.0 | 01/12/26 | Ochoa Prado, Enrique Augusto | Sección 4.6.4: descripción de los componentes de la BevTrace API y del BevTrace Web Client según los component diagrams |
