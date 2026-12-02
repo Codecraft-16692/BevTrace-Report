@@ -20,12 +20,28 @@ El sistema de etiquetado utiliza la terminología estándar de la logística de 
 
 ### 4.2.3. SEO Tags and Meta Tags
 
-Para garantizar el posicionamiento del Landing Page y la relevancia en búsquedas de embotelladoras y distribuidoras de bebidas:
+Los SEO Tags y Meta Tags se definieron para la página principal del Landing Page y para la Web Application, con el fin de mejorar el posicionamiento del sitio en búsquedas de embotelladoras y distribuidoras de bebidas y describir correctamente el producto. Los valores son los mismos que se encuentran implementados en el archivo `index.html` de cada producto.
 
-> - **Indexado y Crawling:** Uso de la etiqueta meta name="robots" content="index, follow" para permitir que los buscadores rastreen el sitio.
-> - **Meta Title:** "BevTrace | Trazabilidad e Inventario Inteligente para Embotelladoras" (optimizado para captar el interés de jefes y gerentes de logística).
-> - **Meta Description:** "Plataforma SaaS que digitaliza el control de inventario por lotes, los despachos con validación de carga y la trazabilidad en ruta con telemetría IoT. Reduzca mermas, cierre conciliaciones sin errores y presente indicadores OTIF en tiempo real".
-> - **Palabras clave:** trazabilidad de lotes Perú, software logístico para embotelladoras, control de inventario PET, despacho con validación de pallets, telemetría IoT de flota, indicadores OTIF, BevTrace, CodeCraft UPC.
+**Landing Page**
+
+| Tag | Valor |
+| :--- | :--- |
+| Title | BevTrace \| Trazabilidad inteligente para distribución de bebidas |
+| Meta Description | BevTrace une la gestión de almacén y despachos con sensores IoT para que embotelladoras y distribuidoras de bebidas en envases PET controlen mermas y trazabilidad en tiempo real. |
+| Meta Keywords | trazabilidad de lotes Perú, software logístico para embotelladoras, control de inventario PET, despacho con validación de pallets, telemetría IoT de flota, indicadores OTIF, BevTrace, CodeCraft UPC |
+| Meta Author | CodeCraft |
+| Meta Robots | index, follow |
+| Meta Viewport | width=device-width, initial-scale=1, viewport-fit=cover |
+
+**Web Application**
+
+| Tag | Valor |
+| :--- | :--- |
+| Title | BevTrace |
+| Meta Description | BevTrace web application for beverage bottlers and distributors to manage batch inventory, dispatches, product traceability, IoT telemetry, incidents and logistics KPIs. |
+| Meta Keywords | BevTrace, beverage logistics, batch traceability, inventory management, dispatch management, IoT telemetry, OTIF, CodeCraft |
+| Meta Author | CodeCraft |
+| Meta Viewport | width=device-width, initial-scale=1 |
 
 ### 4.2.4. Searching Systems.
 

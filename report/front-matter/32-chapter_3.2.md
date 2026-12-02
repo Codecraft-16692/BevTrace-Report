@@ -8,11 +8,14 @@
 
 En esta sección se presenta el Impact Mapping para nuestro modelo de negocio digital, elaborado mediante la herramienta UXPressia. Este artefacto estratégico nos permite alinear nuestras iniciativas de desarrollo de software con los objetivos comerciales de BevTrace.
 
-Para la construcción del mapa, definimos la meta de negocio (Business Goal) bajo criterios SMART:
+Para la construcción del mapa definimos las metas de negocio (Business Goals) bajo criterios SMART. Todas se miden sobre los clientes del plan Business en Lima Metropolitana, es decir embotelladoras y distribuidoras de bebidas, durante el primer año de uso de BevTrace:
 
-> Alcanzar una retención del 85 % de clientes B2B (embotelladoras y distribuidoras de bebidas) en el primer año, demostrando una mejora operativa: reducción del 30 % de los errores de inventario, trazabilidad completa del 95 % de los despachos en ruta y una tasa de mermas inferior al 2 %, medidos sobre los clientes del plan Business en Lima Metropolitana.
+> - **Business Goal 1:** Alcanzar una retención del 85 % de los clientes B2B en el primer año.
+> - **Business Goal 2:** Reducir en 30 % los errores de inventario en el primer año.
+> - **Business Goal 3:** Lograr la trazabilidad completa del 95 % de los despachos en ruta en el primer año.
+> - **Business Goal 4:** Mantener una tasa de mermas inferior al 2 % en el primer año.
 
-A partir de esta meta, estructuramos el mapa identificando a los actores clave, nuestros User Personas: **José Peréz** (Jefe de Logística) y **María Paz** (Operaria de Almacén), quienes nos ayudarán a lograr el objetivo. Luego, definimos los impactos (Impacts) esperados en su comportamiento diario, los entregables (Deliverables) que nuestra plataforma proveerá para provocar dichos cambios, y finalmente, las Historias de Usuario (User Stories) en el formato *"Como... deseo... para..."* que guiarán la implementación técnica de las funcionalidades. El detalle completo del mapa por segmento puede consultarse en el siguiente enlace:
+A partir de estas metas, estructuramos el mapa identificando a los actores clave, nuestros User Personas: **José Pérez** (Jefe de Logística) y **María Paz** (Operaria de Almacén), quienes nos ayudarán a lograr estas metas. Luego, definimos los impactos (Impacts) esperados en su comportamiento diario, los entregables (Deliverables) que nuestra plataforma proveerá para provocar dichos cambios, y finalmente, las Historias de Usuario (User Stories) en el formato *"Como... deseo... para..."* que guiarán la implementación técnica de las funcionalidades. El detalle completo del mapa por segmento puede consultarse en el siguiente enlace:
 
 **URL para una mejor visión**: [Impact Mapping BevTrace](https://shorturl.at/n69Ex)
 
