@@ -59,6 +59,36 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
 *   ¿Qué información necesitas consultar con mayor frecuencia para realizar tu trabajo?
 
 
+#### Guía complementaria de investigación
+
+Las preguntas anteriores corresponden al instrumento de descubrimiento registrado. Para una siguiente aplicación o una ampliación de las entrevistas, se propone la siguiente guía complementaria. Su finalidad es completar los datos necesarios para construir los User Personas, el User Task Matrix, los User Journey Maps y el Impact Mapping, sin atribuir a los entrevistados respuestas que no se encuentran en sus registros.
+
+**Preguntas complementarias comunes a ambos segmentos**
+
+| Dimensión | Preguntas propuestas | Uso en el análisis |
+|---|---|---|
+| Perfil demográfico | ¿En qué distrito reside y cuánto tiempo lleva desempeñando su cargo? ¿Cómo describe su formación y experiencia? De manera opcional, ¿cuál es su género, situación familiar o estado civil, si considera pertinente compartirlo? | Contexto del arquetipo; no se utilizarán datos personales que no aporten a las tareas laborales. |
+| Personalidad y habilidades | ¿Cómo describe su manera de organizar el trabajo? ¿Qué tareas realiza con mayor facilidad y cuáles le resultan difíciles? ¿Cómo aprende a utilizar una herramienta nueva? | Habilidades, autonomía y necesidades de capacitación. |
+| Marcas e influencias | ¿Qué herramientas utiliza o recomienda? ¿Quién participa en la elección de una solución? ¿En qué fuentes, colegas o proveedores confía para informarse? | Influencias en la decisión de compra o adopción. |
+| Preferencias tecnológicas | ¿Qué dispositivos y navegadores utiliza durante su jornada? ¿Qué canales emplea para coordinar y consultar información? ¿En qué situaciones tiene problemas de conectividad? | Diseño responsive, navegación y restricciones de uso. |
+| Objetivos y frustraciones | ¿Qué resultados necesita alcanzar en una jornada habitual? Cuénteme una situación reciente en la que una tarea le tomó más tiempo de lo esperado. ¿Con qué frecuencia ocurre y cómo la resuelve? | Priorización de necesidades y descripción de los recorridos actuales. |
+
+**Preguntas complementarias para Jefes y Gerentes de Logística**
+
+- ¿Qué indicadores consulta para evaluar la exactitud del inventario, el cumplimiento de los despachos y las pérdidas de producto? ¿Cómo los calcula actualmente?
+- Cuénteme cómo actúa cuando recibe información contradictoria sobre una entrega o cuando un vehículo presenta una incidencia durante el recorrido.
+- ¿Cuánto tiempo dedica a consolidar información de inventario, despachos e incidencias? ¿Qué decisiones dependen de esos datos?
+- ¿Qué condiciones de costo, soporte, capacitación e integración evalúa antes de recomendar o contratar una herramienta? ¿Quién autoriza la adquisición?
+
+**Preguntas complementarias para Operarios y Supervisores de Almacén**
+
+- Describa el recorrido de un pedido desde la recepción del lote hasta la verificación y salida de la carga. ¿Qué pasos repite con mayor frecuencia?
+- ¿Qué hace cuando la cantidad contada no coincide con la registrada o cuando encuentra productos dañados? ¿A quién comunica el hallazgo?
+- ¿Qué información necesita tener a mano para identificar un lote, preparar una carga y registrar una merma? ¿Qué dispositivos puede utilizar mientras realiza esas tareas?
+- ¿Qué dificultades encuentra al aprender nuevas herramientas y qué tipo de capacitación le ayuda a utilizarlas con autonomía?
+
+Las preguntas se formulan de manera abierta y se solicita un ejemplo concreto antes de preguntar por una solución tecnológica. Los datos opcionales no registrados se mantienen como información no disponible; no se completan por inferencia. La evidencia obtenida se vincula con las actividades actuales de ambos arquetipos, sus necesidades y los impactos esperados, no con una aceptación asumida de BevTrace.
+
 ### 2.2.2. Registro de entrevistas
 
 **Segmento objetivo: Jefes y Gerentes de Logística**
