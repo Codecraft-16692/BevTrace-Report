@@ -5,17 +5,17 @@
 
 ### 1.1.1. Descripción de la Startup
 
-En una industria donde la eficiencia logística y el control de mermas dictan la rentabilidad, **BevTrace** nace con el propósito de digitalizar y automatizar la cadena de suministro de empresas embotelladoras y distribuidoras de consumo masivo, específicamente en la distribución de bebidas en envases PET no retornables. 
+Codecraft es una startup tecnológica orientada al desarrollo de soluciones digitales para la gestión de operaciones logísticas. Su enfoque inicial se dirige a empresas embotelladoras y distribuidoras de bebidas en envases PET no retornables que necesitan mejorar el control de sus inventarios y despachos.
 
-Nuestra propuesta de valor es un sistema SaaS integral que une la gestión operativa con el Internet de las Cosas (IoT). Buscamos eliminar la dependencia de reportes manuales e inventarios estáticos mediante una arquitectura tecnológica que permite el monitoreo en tiempo real, la gestión centralizada de despachos y la trazabilidad inmutable del producto desde el almacén hasta su destino.
+BevTrace es el producto de Codecraft: una plataforma web bajo el modelo Software as a Service (SaaS) que centraliza la información sobre lotes, inventarios, mermas, despachos, trazabilidad, telemetría, incidencias e indicadores operativos. Su propuesta de valor consiste en facilitar el registro y la consulta de información logística, apoyar la identificación de discrepancias y proporcionar a los responsables de la operación información para tomar decisiones. En el alcance del proyecto, las lecturas de telemetría se trabajan con datos simulados, conforme a lo descrito en la sección 4.6. No se presupone la instalación de sensores físicos ni la automatización completa de las actividades de almacén.
 
 <h4 id="Mision">Misión</h4>
 
-Desarrollar una solución tecnológica SaaS robusta y escalable que permita a las empresas embotelladoras digitalizar sus procesos de distribución y trazabilidad logística. En BevTrace nos enfocamos en mitigar la pérdida de inventario (mermas) y optimizar la asignación de despachos integrando telemetría IoT, proporcionando datos exactos y en tiempo real para la toma de decisiones.
+Desarrollar soluciones digitales que faciliten la gestión de inventarios, despachos y trazabilidad de las empresas de distribución de bebidas, contribuyendo a reducir el trabajo manual repetitivo y a mejorar la disponibilidad de información para sus responsables logísticos y operarios de almacén.
 
 <h4 id="Vision">Visión</h4>
 
-Ser la plataforma logística líder en el sector de consumo masivo a nivel regional, estandarizando la trazabilidad inteligente y la digitalización de almacenes, convirtiendo el control de despachos en un proceso totalmente automatizado, transparente e impulsado por datos.
+Consolidar a Codecraft como una startup reconocida por ofrecer soluciones de gestión logística accesibles y adaptables a las necesidades del sector de bebidas, ampliando progresivamente las capacidades de trazabilidad e integración con tecnologías de monitoreo.
 
 ### 1.1.2. Perfiles de integrantes del equipo
 <table border="1" width="100%">
