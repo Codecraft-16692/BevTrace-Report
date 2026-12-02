@@ -1518,3 +1518,53 @@ Durante el Sprint 3, el esfuerzo del equipo CodeCraft se centró en la implement
   <img src="../assets/Chapter5/sprint3/github-insights-report.png" alt="Insights Report" width="90%">
   <p><em>Figura: Contribuciones del equipo en el repositorio del informe según GitHub Insights</em></p>
 </div>
+
+### 5.2.4. Sprint 4
+
+<!-- Completar: introducción del Sprint 4 con lo alcanzado, siguiendo el formato de 5.2.3 -->
+
+#### 5.2.4.1. Sprint Planning 4
+
+<table border="1" cellpadding="4" cellspacing="0">
+  <thead>
+    <tr><th colspan="2" style="text-align:center;">Sprint Planning Sprint 4</th></tr>
+  </thead>
+  <tbody>
+    <tr><td colspan="2" style="text-align:center;"><strong>Sprint Planning Background</strong></td></tr>
+    <tr><td>Date</td><td><!-- Completar: fecha de la reunión --></td></tr>
+    <tr><td>Time</td><td><!-- Completar: hora --></td></tr>
+    <tr><td>Location</td><td><!-- Completar: lugar o canal --></td></tr>
+    <tr><td>Prepared By</td><td><!-- Completar: quién preparó la reunión --></td></tr>
+    <tr>
+      <td>Attendees (to planning meeting)</td>
+      <td><!-- Completar: asistentes, en formato Apellidos, Nombres --></td>
+    </tr>
+    <tr><td>Sprint 4 Period</td><td><!-- Completar: dd/mm/aaaa - dd/mm/aaaa --></td></tr>
+    <tr><td colspan="2" style="text-align:center;"><strong>Sprint 3 Review Summary</strong></td></tr>
+    <tr>
+      <td colspan="2" align="justify">
+        Se completó la primera versión de los Web Services de BevTrace, documentados con OpenAPI y desplegados en Railway con una base de datos MySQL, y la Frontend Web Application pasó a consumirlos con autenticación JWT en lugar de la Mock API.
+      </td>
+    </tr>
+    <tr><td colspan="2" style="text-align:center;"><strong>Sprint 3 Retrospective Summary</strong></td></tr>
+    <tr>
+      <td colspan="2" align="justify">
+        <!-- Completar: qué se identificó en la retrospectiva del Sprint 3 y qué acciones de mejora se acordaron -->
+      </td>
+    </tr>
+    <tr><td colspan="2" style="text-align:center;"><strong>Sprint Goal &amp; User Stories</strong></td></tr>
+    <tr>
+      <td colspan="2" align="justify">
+        <strong>Sprint 4 Goal (Outcome-Impact-Customer-Confirmation):</strong><br><br>
+        <em>Our focus is on delivering BevTrace as one consistent platform in which Administrators control what each person can do, new users can create their own account, and Warehouse Operators and Logistics Managers find and act on their information faster, with direct access to the terms of service and privacy policy.</em><br><br>
+        <em>We believe it delivers to Administrators control over who can see or change each part of the platform according to their role, and to Warehouse Operators and Logistics Managers less time looking for information, such as a stock catalog they can sort by any column, with only the actions allowed for their role.</em><br><br>
+        <em>This will be confirmed when a new user can create an account and sign in once an Administrator grants a permission, an Administrator can grant and revoke permissions and that user sees only the actions allowed for their role, a user can sort the stock catalog by column, the application footer links to the terms of service and privacy policy, and the deployed application keeps working after the API routes were renamed to semantic routes.</em>
+      </td>
+    </tr>
+    <tr><td>Sprint 4 Velocity</td><td><!-- Completar: Story Points --></td></tr>
+    <tr>
+      <td>Sum of Story Points</td>
+      <td><!-- Completar: suma por historia, como en el Sprint 3 --></td>
+    </tr>
+  </tbody>
+</table>
