@@ -97,7 +97,7 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td>0:00 min/td>
+            <td>0:00 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
