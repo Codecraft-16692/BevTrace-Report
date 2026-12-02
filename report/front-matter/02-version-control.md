@@ -3,6 +3,7 @@
 
 | Versión | Fecha | Autor | Descripción de modificación |
 | :--- | :--- | :--- | :--- |
+| 3.4.0 | 01/12/26 | Ochoa Prado, Enrique Augusto | Sección 4.6.3: contenedores y tecnologías alineados con el container diagram (Web Service, Angular 22, Java 27 con Spring Boot 4.1.2 y Spring Data JPA) |
 | 3.3.1 | 01/12/26 | Ochoa Prado, Enrique Augusto | Sección 4.6.3: la Landing Page muestra un correo de contacto y no se comunica con la API Application |
 | 3.3.0 | 27/11/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.2.3: Sprint Backlog 2 con tareas de ingeniería estimadas entre 4 y 8 horas |
 | 3.2.0 | 27/11/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.3.3: Sprint Backlog 3 con tareas de ingeniería estimadas entre 4 y 8 horas |

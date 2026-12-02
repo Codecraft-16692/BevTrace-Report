@@ -161,24 +161,24 @@ En el nivel de contenedores, la atención se desplaza desde "quién usa el siste
 
 La arquitectura lógica de BevTrace se estructura en los siguientes contenedores:
 
-- **Landing Page:** aplicación web estática desplegada en Vercel que presenta la propuesta de valor de BevTrace, los planes de suscripción y un correo de contacto con el equipo comercial. Está desarrollada con tecnologías web estándar (HTML, CSS y JavaScript). No se comunica con la API Application y, cuando el usuario desea acceder a la aplicación, lo redirige al servidor web.
+- **Web Service:** hosting estático (Nginx o un servicio de hosting estático; en el despliegue actual, Vercel) que sirve los archivos HTML, JavaScript y CSS de la aplicación Angular. El navegador del usuario los descarga y los ejecuta en su propia máquina. Este contenedor separa la responsabilidad de servir el contenido estático de la lógica de negocio del backend.
 
-- **Web Application:** servidor web implementado con **Nginx** que actúa como servidor de archivos estáticos. Recibe al usuario redirigido desde la Landing Page y entrega el bundle compilado de la SPA Angular al navegador. Este contenedor separa la responsabilidad de servir el contenido estático de la lógica de negocio del backend.
+- **BevTrace Web Client:** aplicación web principal (SPA) implementada en **Angular 22** que corre directamente en el navegador del usuario. Una vez entregado el bundle por el Web Service, el Logistics Manager, el Warehouse Operator y el Administrador interactúan con esta SPA, que está disponible en inglés y español (ngx-translate 17) y controla el acceso según el rol del usuario. Se organiza en nueve contextos: IAM, Subscription, Inventory, Dispatch, Traceability, Telemetry, Incident, Analytics y Shared, e incorpora Angular Material 22 para la interfaz y ng2-charts 10 para los gráficos de KPIs.
 
-- **BevTrace Web Client Application (SPA):** aplicación web principal implementada en **Angular 21** que corre directamente en el navegador del usuario. Una vez entregado el bundle por el Web Application, el Logistics Manager, el Warehouse Operator y el Administrador interactúan con esta SPA, que está disponible en inglés y español (ngx-translate) y controla el acceso según el rol del usuario. Se organiza en nueve contextos: IAM, Subscription, Inventory, Dispatch, Traceability, Telemetry, Incident, Analytics y Shared, e incorpora Angular Material para la interfaz y ng2-charts para los gráficos de KPIs.
+- **BevTrace API:** backend implementado con **Java 27** y **Spring Boot 4.1.2**, con Spring Data JPA y Spring Security, que expone una API REST y encapsula la lógica de negocio, la seguridad, las reglas de validación logística y la orquestación de trazabilidad. Este contenedor agrupa los componentes backend por contexto (IAM & Subscriptions, Inventory Management, Dispatch Management, Product Traceability, IoT Telemetry, Incident & Alert, Operations Analytics y Shared).
 
-- **API Application:** backend implementado con **C# y .NET Core**, que expone una API REST y encapsula la lógica de negocio, la seguridad, las reglas de validación logística y la orquestación de trazabilidad. Este contenedor agrupa los componentes backend por contexto (IAM & Subscriptions, Inventory Management, Dispatch Management, Product Traceability, IoT Telemetry, Incident & Alert, Operations Analytics y Shared).
-
-- **Database:** base de datos relacional **MySQL**, donde se persiste la información estructurada del sistema: usuarios y suscripciones, catálogos de productos, disponibilidad de stock, órdenes de despacho, asignación de carga, logs de trazabilidad en ruta, telemetría, registro de incidencias y métricas operativas.
+- **Database:** base de datos relacional **MySQL 8.4**, donde se persiste la información estructurada del sistema: usuarios y suscripciones, catálogos de productos, disponibilidad de stock, órdenes de despacho, asignación de carga, logs de trazabilidad en ruta, telemetría, registro de incidencias y métricas operativas.
 
 En el diagrama se observa que:
 
-- El **Visitante** accede a la **Landing Page**, que muestra el correo de contacto del equipo comercial y redirige al **Web Application (Nginx)** para el inicio de sesión y el registro. Los demás usuarios acceden directamente al **Web Application**, que sirve el bundle compilado al navegador como la **SPA Angular**.
-- La **SPA** se comunica con la **API Application** mediante peticiones **HTTP/HTTPS** con mensajes **JSON**, siguiendo un estilo REST bajo el prefijo `/api/v1`.
-- La **API Application** persiste y consulta datos en la **Database** mediante **Entity Framework Core** y mapeo objeto–relacional.
-- La **API Application** interactúa con los sistemas externos: la **Telemetry Mock API** para obtener lecturas de sensores, el **Maps API** para obtener rutas y validar direcciones, el **Notification Gateway** para el envío de alertas críticas, el **Cloud Storage Service** para el resguardo de comprobantes y evidencias, y el **Payment Gateway** para procesar los pagos de suscripción.
+- El **Visitante**, el **Logistics Manager**, el **Warehouse Operator** y el **Administrador** visitan el sitio por **HTTPS** y el **Web Service** les entrega el bundle de la aplicación Angular, que se descarga y se ejecuta en el navegador como el **BevTrace Web Client**. Desde allí, el Visitante revisa los planes y solicita contacto, y los demás usuarios trabajan según su rol.
+- El **BevTrace Web Client** consume la **BevTrace API** mediante peticiones **HTTP/HTTPS** con mensajes **JSON**, siguiendo un estilo REST bajo el prefijo `/api/v1`.
+- La **BevTrace API** lee y escribe datos en la **Database** mediante **Spring Data JPA** y mapeo objeto–relacional.
+- La **Telemetry Mock API** envía las lecturas de los sensores a la **BevTrace API** mediante `POST /api/v1/location-streams`.
+- La **BevTrace API** envía correos y SMS de alertas por el **Notification Gateway**, guarda y recupera documentos y evidencias en el **Cloud Storage Service** y procesa los pagos de suscripción con el **Payment Gateway**, que le notifica el resultado del pago mediante un webhook.
+- El **BevTrace Web Client** obtiene del **Maps API** los mapas para dibujar las rutas.
 
-Esta vista permite apreciar cómo se distribuyen las responsabilidades entre la capa de presentación (Landing Page, Web Application y SPA), la capa de lógica de negocio (API Application) y la capa de persistencia (Database).
+Esta vista permite apreciar cómo se distribuyen las responsabilidades entre la capa de presentación (Web Service y BevTrace Web Client), la capa de lógica de negocio (BevTrace API) y la capa de persistencia (Database).
 
 <img src="../assets/Chapter4/ContainerDiagram-dark.png" alt="Container Diagram" width="100%"/>
 
