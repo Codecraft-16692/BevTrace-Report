@@ -174,7 +174,9 @@ En el diagrama se observa que:
 - El **Visitante**, el **Logistics Manager**, el **Warehouse Operator** y el **Administrador** visitan el sitio por **HTTPS** y el **Web Service** les entrega el bundle de la aplicación Angular, que se descarga y se ejecuta en el navegador como el **BevTrace Web Client**. Desde allí, el Visitante revisa los planes y solicita contacto, y los demás usuarios trabajan según su rol.
 - El **BevTrace Web Client** consume la **BevTrace API** mediante peticiones **HTTP/HTTPS** con mensajes **JSON**, siguiendo un estilo REST bajo el prefijo `/api/v1`.
 - La **BevTrace API** lee y escribe datos en la **Database** mediante **Spring Data JPA** y mapeo objeto–relacional.
-- La **API Application** interactúa con los sistemas externos: la **Telemetry Mock API** para obtener lecturas de sensores, el **Maps API** para obtener rutas y validar direcciones, el **Notification Gateway** para el envío de alertas críticas, el **Cloud Storage Service** para el resguardo de comprobantes y evidencias, y el **Payment Gateway** para procesar los pagos de suscripción.
+- La **Telemetry Mock API** envía las lecturas de los sensores a la **BevTrace API** mediante `POST /api/v1/location-streams`.
+- La **BevTrace API** envía correos y SMS de alertas por el **Notification Gateway**, guarda y recupera documentos y evidencias en el **Cloud Storage Service** y procesa los pagos de suscripción con el **Payment Gateway**, que le notifica el resultado del pago mediante un webhook.
+- El **BevTrace Web Client** obtiene del **Maps API** los mapas para dibujar las rutas.
 
 Esta vista permite apreciar cómo se distribuyen las responsabilidades entre la capa de presentación (Web Service y BevTrace Web Client), la capa de lógica de negocio (BevTrace API) y la capa de persistencia (Database).
 
