@@ -1,11 +1,13 @@
 ## 4.6. Domain-Driven Software Architecture.
 
+En esta sección se parte de lo obtenido en el Big Picture Event Storming para profundizar en el dominio de BevTrace desde la perspectiva de Domain-Driven Design. Primero se presenta el Design-Level Event Storming, con el que se identificaron los Commands, Policies, Read Models, sistemas externos, Aggregates y Bounded Contexts. Luego se presenta la arquitectura de software con C4 Model en sus niveles de contexto, contenedores y componentes.
+
 ### 4.6.1. Design-Level Event Storming.
 
 Para identificar los eventos de dominio, es recomendable realizar una sesión de Event Storming. Esta técnica permite visualizar y comprender el flujo de eventos dentro del dominio, facilitando la identificación de los *Bounded Contexts*.
 El desarrollo del proceso del Domain-Driven Design se realizó en la aplicación Miro: [https://sl1nk.com/17uavc5]
 
-### Paso 1: Timelines
+#### Paso 1: Timelines
 
 Posteriormente, organizamos los eventos en líneas de tiempo para visualizar el flujo de interacciones y secuencias entre eventos de negocio. Se identificaron los siguientes 6 flujos principales (Bounded Contexts):
 

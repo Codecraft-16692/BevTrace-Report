@@ -1,5 +1,7 @@
 ## 4.8. Database Design
 
+En esta sección se presenta el diseño de la base de datos relacional de BevTrace, implementada en MySQL. Se incluye un diagrama general y un diagrama por cada Bounded Context, en los que se muestran las tablas, sus columnas y las relaciones entre ellas.
+
 ### 4.8.1. Database Diagrams
 
 El siguiente diagrama general representa la arquitectura de base de datos relacional completa para la plataforma BevTrace. Este esquema unifica todos los Bounded Contexts logísticos, junto con los contextos de identidad (IAM) y de suscripciones (Subscription), ilustrando las relaciones principales mediante el uso de llaves foráneas (Foreign Keys). Las llaves foráneas se usan solo entre tablas del mismo Bounded Context; cuando una tabla necesita referenciar una entidad de otro contexto, guarda únicamente su identificador, sin llave foránea, para que cada contexto pueda separarse más adelante en su propio servicio sin depender de las tablas de los demás. El diseño evita la redundancia de datos separando las entidades maestras (productos, zonas, vehículos, conductores, destinos y modelos de dispositivo) de las tablas transaccionales que las referencian. Los estados de negocio (por ejemplo, el estado de un lote, de un despacho o de un incidente) se almacenan como columnas controladas por la capa de dominio.
