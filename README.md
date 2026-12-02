@@ -87,6 +87,9 @@
 | 3.9.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4.2: usuarios de GitHub de Alvar Lucas Córdova y Diego Rances Rojas Huaranga; Student Outcome: filas del TB2 para los cinco integrantes |
 | 3.10.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4: tareas T420 y T421 finalizadas, commits del 02/12/2026 y evidencias actualizadas de la Landing Page |
 | 3.11.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Introducciones de las secciones 2.3, 2.3.1, 2.3.3, 2.3.4, Capítulo III, 3.1, 4.6, 4.7 y 4.8; tabla única de Epics y Stories en 3.1; Business Goals en 3.2; enlace y captura de Jira en 3.3; SEO Tags y Meta Tags del Landing Page y la Web Application en 4.2.3; tabla de contenido en el README y registro de versiones en orden cronológico |
+| 3.12.0 | 02/12/26 | AlvarLC | Capítulo I: revisión de Startup Profile, problemática, alcance, Lean UX y segmentos objetivo; README: índice navegable y referencias a las secciones vigentes. |
+| 3.13.0 | 02/12/26 | Lucas Córdova, Alvar | Capítulo II: guía de entrevistas, registro de evidencias, análisis estadístico de las seis entrevistas y Ubiquitous Language contrastado con el código; Capítulo IV: introducción y alcance de diseño y prototipado; Capítulo V: recuperación del Sprint 1; conclusiones del Sprint 4 y requisito de evidencia TB2 en anexos. |
+| 3.14.0 | 02/12/26 | Lucas Córdova, Alvar | Integración de las correcciones de develop; User Task Matrix comparativa; ampliación del Sprint 1 con evidencia histórica y limitaciones; actualización del índice, registro de versiones y sincronización del README. |
 
 <div style="page-break-after: always;"></div>
 
@@ -144,8 +147,6 @@
 - [2.3. Needfinding](report/front-matter/23-chapter_2.3.md)
   - [2.3.1. User Personas](report/front-matter/23-chapter_2.3.md#231-user-personas)
   - [2.3.2. User Task Matrix](report/front-matter/23-chapter_2.3.md#232-user-task-matrix)
-    - [2.3.2.1. Segmento: Jefes y Gerentes de Logística](report/front-matter/23-chapter_2.3.md#2321-segmento-jefes-y-gerentes-de-logística)
-    - [2.3.2.2. Segmento: Operarios y Supervisores de Almacén](report/front-matter/23-chapter_2.3.md#2322-segmento-operarios-y-supervisores-de-almacén)
   - [2.3.3. User Journey Mapping](report/front-matter/23-chapter_2.3.md#233-user-journey-mapping)
   - [2.3.4. Empathy Mapping](report/front-matter/23-chapter_2.3.md#234-empathy-mapping)
 - [2.4. Big Picture Event Storming](report/front-matter/24-chapter_2.4.md)
@@ -198,6 +199,15 @@
   - [5.1.3. Source Code Style Guide & Conventions](report/front-matter/51-chapter_5.1.md#513-source-code-style-guide--conventions)
   - [5.1.4. Software Deployment Configuration](report/front-matter/51-chapter_5.1.md#514-software-deployment-configuration)
 - [5.2. Landing Page, Services & Applications Implementation](report/front-matter/52-chapter_5.2.md)
+  - [5.2.1. Sprint 1](report/front-matter/52-chapter_5.2.md#521-sprint-1)
+    - [5.2.1.1. Sprint Planning 1](report/front-matter/52-chapter_5.2.md#5211-sprint-planning-1)
+    - [5.2.1.2. Aspect Leaders and Collaborators](report/front-matter/52-chapter_5.2.md#5212-aspect-leaders-and-collaborators)
+    - [5.2.1.3. Sprint Backlog 1](report/front-matter/52-chapter_5.2.md#5213-sprint-backlog-1)
+    - [5.2.1.4. Development Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5214-development-evidence-for-sprint-review)
+    - [5.2.1.5. Execution Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5215-execution-evidence-for-sprint-review)
+    - [5.2.1.6. Services Documentation Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5216-services-documentation-evidence-for-sprint-review)
+    - [5.2.1.7. Software Deployment Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5217-software-deployment-evidence-for-sprint-review)
+    - [5.2.1.8. Team Collaboration Insights during Sprint](report/front-matter/52-chapter_5.2.md#5218-team-collaboration-insights-during-sprint)
   - [5.2.2. Sprint 2](report/front-matter/52-chapter_5.2.md#522-sprint-2)
     - [5.2.2.1. Sprint Planning 2](report/front-matter/52-chapter_5.2.md#5221-sprint-planning-2)
     - [5.2.2.2. Aspect Leaders and Collaborators](report/front-matter/52-chapter_5.2.md#5222-aspect-leaders-and-collaborators)
