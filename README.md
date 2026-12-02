@@ -35,67 +35,148 @@
 
 ## Registro de Versiones del Informe
 
-| Versión | Fecha      | Autor            | Descripción de modificación |
-| :--- |:-----------|:-----------------| :--- |
-| AV1 | 09-09-2026 | Castillo Yataco, Mauricio Sebastian | Estructura inicial correspondiente a la primera entrega. |
-| TB1 | 08-10-2026 | Ochoa Prado, Enrique Augusto | Segunda entrega: capítulos I-V completos, aplicación web por bounded contexts y despliegue. |
-| AV2 | 15-11-2026 | Ochoa Prado, Enrique Augusto | Tercera entrega: secciones 5.1.4, 5.2.3 Sprint 3 con los Web Services desplegados e integrados a la aplicación web, 5.3 Validation Interviews, 5.4 Video About-the-Product, Video About-the-Team, conclusiones y recomendaciones actualizadas, Student Outcome del AV2 y video de exposición. |
-
-<div style="page-break-after: always;"></div>
+Consultar el [Registro de Versiones del Informe](report/front-matter/02-version-control.md) para el historial completo de cambios.
 
 ## Project Report Collaboration Insights
 
-**URL del repositorio del informe:** https://github.com/Codecraft-16692/BevTrace-Report
-
-Evidencias de colaboración y participación del equipo para la entrega AV1:
-
-![alt text](report/assets/Collab_insight_av1.png)
-
-Evidencias de colaboración y participación del equipo para la entrega AV2:
-
-![Collaboration Insights AV2](report/assets/Collab_insight_av2.png)
+Consultar [Project Report Collaboration Insights](report/front-matter/03-project-report-collaboration-insights.md) para las evidencias de colaboración del equipo.
 
 <div style="page-break-after: always;"></div>
 
-## Contenido Student Outcome
+## Contenido
 
-El curso contribuye al cumplimiento del Student Outcome ABET: ABET – EAC - Student Outcome 3
+El informe se organiza en archivos Markdown. El [índice del informe](report/front-matter/04-index.md) contiene los enlaces a los capítulos y sus secciones.
 
-**Criterio:** *Capacidad de comunicarse efectivamente con un rango de audiencias*. En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 3.
+---
 
-<table>
-  <tr>
-    <th>Criterio Específico</th>
-    <th>Nombre del Integrante</th>
-    <th>Acciones Realizadas</th>
-    <th>Conclusión</th>
-  </tr>
-  <tr>
-    <td rowspan="3">Comunica oralmente con efectividad a diferentes rangos de audiencia</td>
-    <td>Castillo Yataco, Mauricio Sebastian</td>
-    <td><b>AV1:</b> Desarrollo del Capitulo 1 y 2 y Diagramas de clase y base de datos<br><br><b>TB1:</b> Lideré el diseño UX/UI de BevTrace y la implementación del bounded context de Inventory Management (registro de lotes, mermas y conciliación de inventario), además de la elaboración de wireframes y mockups.<br><br><b>AV2:</b> Elaboré el video About-the-Product de BevTrace, presentando con un tono promocional el problema del segmento, el modelo de negocio por suscripción y las principales funciones de la plataforma para clientes potenciales. En mi testimonio del video About-the-Team expliqué el concepto de BevTrace, mis aportes en la Frontend Web Application y en los Web Services, y lo aprendido durante su desarrollo. Grabé las lecciones 3, 4 y 5 del curso de Fundamentos de Java, explicando estructuras de control, métodos e introducción a la programación orientada a objetos a estudiantes de secundaria.</td>
-    <td rowspan="3"><b>AV1:</b> El equipo evidenció una comunicación oral efectiva al sustentar los capítulos que cada integrante desarrolló, logrando explicar con claridad tanto los fundamentos del negocio (Startup Profile, análisis de requisitos) como las decisiones técnicas derivadas de ellos (diagramas de clases, base de datos, diseño de producto). La distribución de capítulos entre los integrantes permitió que cada uno dominara su segmento y lo comunicara de forma coherente ante la audiencia, evidenciando comprensión real del contenido más allá de una simple lectura del informe.<br><br><b>TB1:</b> Durante la exposición del TB1, cada integrante explicó de forma oral el bounded context a su cargo (inventario, despachos, trazabilidad, telemetría, incidencias, analítica, IAM y suscripción), sus decisiones de diseño y la arquitectura por contextos del frontend Angular, comunicando con claridad el flujo de atención completo de BevTrace ante la audiencia.<br><br><b>AV2:</b> En el AV2 el equipo comunicó de forma oral sus resultados a audiencias distintas: a clientes potenciales mediante el video About-the-Product, a la comunidad académica mediante los testimonios del video About-the-Team, y a estudiantes de secundaria sin experiencia en programación mediante las lecciones en video del curso de Fundamentos de Java, adaptando el lenguaje y los ejemplos a cada audiencia.</td>
-  </tr>
-  <tr>
-    <td>Danitza Ivonne Heredia Hoyos</td>
-    <td><b>AV1:</b> Desarrollo del Capitulo 1 y revisión de preguntas de las entrevistas y capitulo 4<br><br><b>TB1:</b> Lideré el Event Storming a nivel de diseño y la implementación del bounded context de Incident & Alert Management, y participé en la recolección de requerimientos mediante entrevistas.</td>
-  </tr>
-  <tr>
-    <td>Enrique Augusto Ochoa Prado </td>
-    <td><b>AV1:</b> Desarrollo del capitulo 4<br><br><b>TB1:</b> Lideré la implementación del frontend Angular por bounded contexts, la elaboración de los wireflows y user flows por objetivo de usuario y la coordinación del equipo.<br><br><b>AV2:</b> Coordiné con Mauricio el despliegue de los Web Services en Railway y la conexión de la aplicación web con la API real, incluyendo las variables de entorno y los orígenes permitidos para el frontend. Comuniqué al equipo el ajuste de permisos por rol en la salida de despachos y en el registro de mermas detectado durante las pruebas en producción. Grabé las lecciones 1, 2 y 6 del curso de Fundamentos de Java, explicando conceptos de programación, errores comunes y buenas prácticas con ejemplos simples para estudiantes de secundaria sin experiencia previa.</td>
-  </tr>
-  <tr>
-    <td rowspan="3">Comunica por escrito con efectividad a diferentes rangos de audiencia</td>
-    <td>Castillo Yataco, Mauricio Sebastian</td>
-    <td><b>AV1:</b> Desarrollo del Capitulo 1 y 2 y Diagramas de clase y base de datos<br><br><b>TB1:</b> Lideré el diseño UX/UI de BevTrace y la implementación del bounded context de Inventory Management (registro de lotes, mermas y conciliación de inventario), además de la elaboración de wireframes y mockups.<br><br><b>AV2:</b> Documenté los Web Services en el repositorio con el README, la arquitectura, la especificación de la API, el context map y los diagramas de clases y de base de datos de los contextos a mi cargo. Redacté en el informe la sección 5.3 Validation Interviews, con el diseño de las entrevistas, su registro y la evaluación según heurísticas de BevTrace Web, y actualicé los diagramas de contenedores y componentes del Capítulo IV. Redacté los textos bilingües de la nueva Landing Page junto con sus páginas de términos y condiciones y de política de privacidad, y el README del curso de Java con el resumen y la secuencia de lecciones. Revisé e integré mediante Pull Requests las ramas feature de cada bounded context de los Web Services y los releases de la Web Application, y registré con Conventional Commits la integración del frontend Angular con los Web Services.</td>
-    <td rowspan="3"><b>AV1:</b> El equipo demostró capacidad de comunicación escrita efectiva mediante la redacción estructurada y consistente de los cinco capítulos del informe. La revisión cruzada de capítulos y preguntas de entrevista contribuyó a mantener coherencia terminológica y de formato en todo el documento, mientras que el uso de recursos complementarios (diagramas de clases, base de datos y prototipos en Figma) reforzó la claridad y comprensión del contenido escrito para distintos tipos de lector.<br><br><b>TB1:</b> En el TB1 la comunicación escrita se mantuvo mediante la documentación por bounded contexts (wireflows, user flows y reportes de evidencia), la redacción de issues y pull requests bajo Conventional Commits, y la actualización del informe, manteniendo consistencia terminológica y de formato en todo el documento.<br><br><b>AV2:</b> En el AV2 la comunicación escrita se dirigió a desarrolladores, mediante la documentación de los Web Services con OpenAPI, los diagramas y los README de los repositorios; a la audiencia académica, mediante las secciones del Sprint 3, la validación con usuarios y los videos del informe; y a clientes potenciales, mediante los textos bilingües de la Landing Page y sus páginas legales, manteniendo Conventional Commits y Pull Requests como registro escrito del trabajo del equipo.</td>
-  </tr>
-  <tr>
-    <td>Danitza Ivonne Heredia Hoyos</td>
-    <td><b>AV1:</b> Desarrollo del Capitulo 1 y revisión de preguntas de las entrevistas y capitulo 4<br><br><b>TB1:</b> Lideré el Event Storming a nivel de diseño y la implementación del bounded context de Incident & Alert Management, y participé en la recolección de requerimientos mediante entrevistas.</td>
-  </tr>
-  <tr>
-    <td>Enrique Augusto Ochoa Prado </td>
-    <td><b>AV1:</b> Desarrollo del capitulo 4 y figma<br><br><b>TB1:</b> Lideré la implementación del frontend Angular por bounded contexts, la elaboración de los wireflows y user flows por objetivo de usuario y la coordinación del equipo.<br><br><b>AV2:</b> Implementé y documenté los bounded contexts de Telemetry y Traceability en los Web Services, con sus diagramas de clases y de base de datos en el repositorio. Documenté en el informe la sección 5.2.3 del Sprint 3 (planificación, backlog y evidencias de desarrollo, ejecución, servicios con Swagger y despliegue en Railway y Vercel) y la configuración de despliegue de la sección 5.1.4. Describí en los Pull Requests del frontend las correcciones de permisos por rol y la integración con la API desplegada. Corregí el informe en base a la revisión de entregas anteriores: datos del curso en la carátula y los anexos, índice completo, bibliografía y títulos alineados a la plantilla. Redacté en el README del curso de Java la secuencia de lecciones con sus videos y prácticas para estudiantes de secundaria.</td>
-  </tr>
-</table>
+- [Registro de Versiones del Informe](report/front-matter/02-version-control.md)
+- [Project Report Collaboration Insights](report/front-matter/03-project-report-collaboration-insights.md)
+- [Student Outcome](report/front-matter/05-StudentOutcome.md)
+
+---
+
+## Capítulo I: Introducción
+- [1.1. Startup Profile](report/front-matter/11-chapter_1.1.md)
+  - [1.1.1. Descripción de la Startup](report/front-matter/11-chapter_1.1.md#111-descripción-de-la-startup)
+  - [1.1.2. Perfiles de integrantes del equipo](report/front-matter/11-chapter_1.1.md#112-perfiles-de-integrantes-del-equipo)
+- [1.2. Solution Profile](report/front-matter/12-chapter_1.2.md)
+  - [1.2.1. Antecedentes y problemática](report/front-matter/12-chapter_1.2.md#121-antecedentes-y-problemática)
+  - [1.2.2. Lean UX Process](report/front-matter/12-chapter_1.2.md#122-lean-ux-process)
+    - [1.2.2.1. Lean UX Problem Statements](report/front-matter/12-chapter_1.2.md#1221-lean-ux-problem-statements)
+    - [1.2.2.2. Lean UX Assumptions](report/front-matter/12-chapter_1.2.md#1222-lean-ux-assumptions)
+    - [1.2.2.3. Lean UX Hypothesis Statements](report/front-matter/12-chapter_1.2.md#1223-lean-ux-hypothesis-statements)
+    - [1.2.2.4. Lean UX Canvas](report/front-matter/12-chapter_1.2.md#1224-lean-ux-canvas)
+- [1.3. Segmentos objetivo](report/front-matter/13-chapter_1.3.md)
+
+---
+
+## Capítulo II: Requirements Elicitation & Analysis
+- [2.1. Competidores](report/front-matter/21-chapter_2.1.md)
+  - [2.1.1. Análisis competitivo](report/front-matter/21-chapter_2.1.md#211-análisis-competitivo)
+  - [2.1.2. Estrategias y tácticas frente a competidores](report/front-matter/21-chapter_2.1.md#212-estrategias-y-tácticas-frente-a-competidores)
+- [2.2. Entrevistas](report/front-matter/22-chapter_2.2.md)
+  - [2.2.1. Diseño de entrevistas](report/front-matter/22-chapter_2.2.md#221-diseño-de-entrevistas)
+  - [2.2.2. Registro de entrevistas](report/front-matter/22-chapter_2.2.md#222-registro-de-entrevistas)
+  - [2.2.3. Análisis de entrevistas](report/front-matter/22-chapter_2.2.md#223-análisis-de-entrevistas)
+- [2.3. Needfinding](report/front-matter/23-chapter_2.3.md)
+  - [2.3.1. User Personas](report/front-matter/23-chapter_2.3.md#231-user-personas)
+  - [2.3.2. User Task Matrix](report/front-matter/23-chapter_2.3.md#232-user-task-matrix)
+    - [2.3.2.1. Segmento: Jefes y Gerentes de Logística](report/front-matter/23-chapter_2.3.md#2321-segmento-jefes-y-gerentes-de-logística)
+    - [2.3.2.2. Segmento: Operarios y Supervisores de Almacén](report/front-matter/23-chapter_2.3.md#2322-segmento-operarios-y-supervisores-de-almacén)
+  - [2.3.3. User Journey Mapping](report/front-matter/23-chapter_2.3.md#233-user-journey-mapping)
+  - [2.3.4. Empathy Mapping](report/front-matter/23-chapter_2.3.md#234-empathy-mapping)
+- [2.4. Big Picture Event Storming](report/front-matter/24-chapter_2.4.md)
+- [2.5. Ubiquitous Language](report/front-matter/25-chapter_2.5.md)
+
+---
+
+## Capítulo III: Requirements Specification
+- [3.1. User Stories](report/front-matter/31-chapter_3.1.md)
+- [3.2. Impact Mapping](report/front-matter/32-chapter_3.2.md)
+- [3.3. Product Backlog](report/front-matter/33-chapter_3.3.md)
+
+---
+
+## Capítulo IV: Product Design
+- [4.1. Style Guidelines](report/front-matter/41-chapter_4.1.md)
+  - [4.1.1. General Style Guidelines](report/front-matter/41-chapter_4.1.md#411-general-style-guidelines)
+  - [4.1.2. Web Style Guidelines](report/front-matter/41-chapter_4.1.md#412-web-style-guidelines)
+- [4.2. Information Architecture](report/front-matter/42-chapter_4.2.md)
+  - [4.2.1. Organization Systems](report/front-matter/42-chapter_4.2.md#421-organization-systems)
+  - [4.2.2. Labeling Systems](report/front-matter/42-chapter_4.2.md#422-labeling-systems)
+  - [4.2.3. SEO Tags and Meta Tags](report/front-matter/42-chapter_4.2.md#423-seo-tags-and-meta-tags)
+  - [4.2.4. Searching Systems](report/front-matter/42-chapter_4.2.md#424-searching-systems)
+  - [4.2.5. Navigation Systems](report/front-matter/42-chapter_4.2.md#425-navigation-systems)
+- [4.3. Landing Page UI Design](report/front-matter/43-chapter_4.3.md)
+  - [4.3.1. Landing Page Wireframe](report/front-matter/43-chapter_4.3.md#431-landing-page-wireframe)
+  - [4.3.2. Landing Page Mock-up](report/front-matter/43-chapter_4.3.md#432-landing-page-mock-up)
+- [4.4. Web Applications UX/UI Design](report/front-matter/44-chapter_4.4.md)
+  - [4.4.1. Web Applications Wireframes](report/front-matter/44-chapter_4.4.md#441-web-applications-wireframes)
+  - [4.4.2. Web Applications Wireflow Diagrams](report/front-matter/44-chapter_4.4.md#442-web-applications-wireflow-diagrams)
+  - [4.4.3. Web Applications Mock-ups](report/front-matter/44-chapter_4.4.md#443-web-applications-mock-ups)
+  - [4.4.4. Web Applications User Flow Diagrams](report/front-matter/44-chapter_4.4.md#444-web-applications-user-flow-diagrams)
+- [4.5. Web Applications Prototyping](report/front-matter/45-chapter_4.5.md)
+- [4.6. Domain-Driven Software Architecture](report/front-matter/46-chapter_4.6.md)
+  - [4.6.1. Design-Level Event Storming](report/front-matter/46-chapter_4.6.md#461-design-level-event-storming)
+  - [4.6.2. Software Architecture Context Diagram](report/front-matter/46-chapter_4.6.md#462-software-architecture-context-diagram)
+  - [4.6.3. Software Architecture Container Diagrams](report/front-matter/46-chapter_4.6.md#463-software-architecture-container-diagrams)
+  - [4.6.4. Software Architecture Components Diagrams](report/front-matter/46-chapter_4.6.md#464-software-architecture-components-diagrams)
+- [4.7. Software Object-Oriented Design](report/front-matter/47-chapter_4.7.md)
+  - [4.7.1. Class Diagrams](report/front-matter/47-chapter_4.7.md#471-class-diagrams)
+- [4.8. Database Design](report/front-matter/48-chapter_4.8.md)
+  - [4.8.1. Database Diagrams](report/front-matter/48-chapter_4.8.md#481-database-diagrams)
+
+---
+
+## Capítulo V: Product Implementation, Validation & Deployment
+- [5.1. Software Configuration Management](report/front-matter/51-chapter_5.1.md)
+  - [5.1.1. Software Development Environment Configuration](report/front-matter/51-chapter_5.1.md#511-software-development-environment-configuration)
+  - [5.1.2. Source Code Management](report/front-matter/51-chapter_5.1.md#512-source-code-management)
+  - [5.1.3. Source Code Style Guide & Conventions](report/front-matter/51-chapter_5.1.md#513-source-code-style-guide--conventions)
+  - [5.1.4. Software Deployment Configuration](report/front-matter/51-chapter_5.1.md#514-software-deployment-configuration)
+- [5.2. Landing Page, Services & Applications Implementation](report/front-matter/52-chapter_5.2.md)
+  - [5.2.2. Sprint 2](report/front-matter/52-chapter_5.2.md#522-sprint-2)
+    - [5.2.2.1. Sprint Planning 2](report/front-matter/52-chapter_5.2.md#5221-sprint-planning-2)
+    - [5.2.2.2. Aspect Leaders and Collaborators](report/front-matter/52-chapter_5.2.md#5222-aspect-leaders-and-collaborators)
+    - [5.2.2.3. Sprint Backlog 2](report/front-matter/52-chapter_5.2.md#5223-sprint-backlog-2)
+    - [5.2.2.4. Development Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5224-development-evidence-for-sprint-review)
+    - [5.2.2.5. Execution Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5225-execution-evidence-for-sprint-review)
+    - [5.2.2.6. Services Documentation Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5226-services-documentation-evidence-for-sprint-review)
+    - [5.2.2.7. Software Deployment Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5227-software-deployment-evidence-for-sprint-review)
+    - [5.2.2.8. Team Collaboration Insights during Sprint](report/front-matter/52-chapter_5.2.md#5228-team-collaboration-insights-during-sprint)
+  - [5.2.3. Sprint 3](report/front-matter/52-chapter_5.2.md#523-sprint-3)
+    - [5.2.3.1. Sprint Planning 3](report/front-matter/52-chapter_5.2.md#5231-sprint-planning-3)
+    - [5.2.3.2. Aspect Leaders and Collaborators](report/front-matter/52-chapter_5.2.md#5232-aspect-leaders-and-collaborators)
+    - [5.2.3.3. Sprint Backlog 3](report/front-matter/52-chapter_5.2.md#5233-sprint-backlog-3)
+    - [5.2.3.4. Development Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5234-development-evidence-for-sprint-review)
+    - [5.2.3.5. Execution Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5235-execution-evidence-for-sprint-review)
+    - [5.2.3.6. Services Documentation Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5236-services-documentation-evidence-for-sprint-review)
+    - [5.2.3.7. Software Deployment Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5237-software-deployment-evidence-for-sprint-review)
+    - [5.2.3.8. Team Collaboration Insights during Sprint](report/front-matter/52-chapter_5.2.md#5238-team-collaboration-insights-during-sprint)
+  - [5.2.4. Sprint 4](report/front-matter/52-chapter_5.2.md#524-sprint-4)
+    - [5.2.4.1. Sprint Planning 4](report/front-matter/52-chapter_5.2.md#5241-sprint-planning-4)
+    - [5.2.4.2. Aspect Leaders and Collaborators](report/front-matter/52-chapter_5.2.md#5242-aspect-leaders-and-collaborators)
+    - [5.2.4.3. Sprint Backlog 4](report/front-matter/52-chapter_5.2.md#5243-sprint-backlog-4)
+    - [5.2.4.4. Development Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5244-development-evidence-for-sprint-review)
+    - [5.2.4.5. Execution Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5245-execution-evidence-for-sprint-review)
+    - [5.2.4.6. Services Documentation Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5246-services-documentation-evidence-for-sprint-review)
+    - [5.2.4.7. Software Deployment Evidence for Sprint Review](report/front-matter/52-chapter_5.2.md#5247-software-deployment-evidence-for-sprint-review)
+    - [5.2.4.8. Team Collaboration Insights during Sprint](report/front-matter/52-chapter_5.2.md#5248-team-collaboration-insights-during-sprint)
+- [5.3. Validation Interviews](report/front-matter/53-chapter_5.3.md)
+  - [5.3.1. Diseño de Entrevistas](report/front-matter/53-chapter_5.3.md#531-diseño-de-entrevistas)
+  - [5.3.2. Registro de Entrevistas](report/front-matter/53-chapter_5.3.md#532-registro-de-entrevistas)
+  - [5.3.3. Evaluaciones según heurísticas](report/front-matter/53-chapter_5.3.md#533-evaluaciones-según-heurísticas)
+- [5.4. Video About-the-Product](report/front-matter/54-chapter_5.4.md)
+
+---
+
+## Cierre
+- [Conclusiones](report/front-matter/97-conclusions.md)
+  - [Conclusiones y recomendaciones](report/front-matter/97-conclusions.md#conclusiones-y-recomendaciones)
+  - [Video About-the-Team](report/front-matter/97-conclusions.md#video-about-the-team)
+- [Bibliografía](report/front-matter/98-bibliographic_references.md)
+- [Anexos](report/front-matter/99-annexes.md)
+
+## Student Outcome
+
+Consultar la [sección Student Outcome](report/front-matter/05-StudentOutcome.md) para las acciones y conclusiones acumuladas por entrega.
