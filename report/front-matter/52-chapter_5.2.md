@@ -1827,3 +1827,57 @@ En este sprint se refinó la documentación OpenAPI de los Web Services. Se reno
     <tr><td>652ec74</td><td>refactor(api): use semantic routes and document the API in Swagger</td><td>01/12/2026</td></tr>
   </tbody>
 </table>
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+<p align="justify">
+En el Sprint 4 no se crearon servicios nuevos: los Web Services siguen desplegados en Railway, y la Frontend Web Application y la Landing Page en Vercel. Cada Pull Request de release hacia <code>main</code> generó un nuevo despliegue automático. Durante el sprint, un despliegue de los Web Services falló después de la actualización del runtime, y se corrigió configurando Lombok y una imagen de Maven existente en la rama <code>fix/maven-build</code>.
+</p>
+
+<p><strong>Despliegue de los Web Services en Railway:</strong></p>
+
+<ol>
+  <li>Railway desplegó automáticamente cada release integrado en la rama <code>main</code> del repositorio <code>Codecraft-16692/BevTrace-BackEnd</code>.</li>
+  <li>El despliegue del release de la actualización del runtime falló; tras la corrección de la compilación, el release siguiente se desplegó correctamente.</li>
+  <li>Se mantuvieron las variables de entorno del servicio, con sus valores ocultos, incluidas las del administrador inicial <code>ADMIN_EMAIL</code> y <code>ADMIN_PASSWORD</code>.</li>
+  <li>El último despliegue activo corresponde al release del Pull Request #23, con el espaciado de la guía de uso de Swagger.</li>
+</ol>
+
+<p><strong>URL de los Web Services:</strong> <a href="https://bevtrace-backend-production-fcb0f88f.up.railway.app/api/v1" target="_blank">https://bevtrace-backend-production-fcb0f88f.up.railway.app/api/v1</a></p>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/railway-deployments.png" alt="Railway deployments" width="90%">
+  <p><em>Figura: Historial de despliegues de los Web Services en Railway durante el Sprint 4</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/railway-variables.png" alt="Railway variables" width="80%">
+  <p><em>Figura: Variables de entorno del servicio con sus valores ocultos</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/railway-networking.png" alt="Railway networking" width="60%">
+  <p><em>Figura: Dominio público y red privada del servicio BevTrace-BackEnd</em></p>
+</div>
+
+<p><strong>Despliegue de la Frontend Web Application y la Landing Page en Vercel:</strong></p>
+
+<ol>
+  <li>Vercel desplegó automáticamente cada release integrado en la rama <code>main</code> de los repositorios <code>Codecraft-16692/BevTrace-FrontEnd</code> y <code>Codecraft-16692/BevTrace-LandingPage</code>.</li>
+  <li>El último despliegue de producción de la Frontend Web Application corresponde al Pull Request #40, que incluye el nuevo footer.</li>
+  <li>El último despliegue de producción de la Landing Page corresponde al Pull Request #7, con el README actualizado.</li>
+</ol>
+
+<p><strong>URL de producción del Frontend:</strong> <a href="https://bev-trace-front-end.vercel.app" target="_blank">https://bev-trace-front-end.vercel.app</a></p>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/vercel-frontend.png" alt="Frontend production deployment" width="90%">
+  <p><em>Figura: Despliegue de producción de la Frontend Web Application en Vercel desde la rama main</em></p>
+</div>
+
+<p><strong>URL de producción de la Landing Page:</strong> <a href="https://bev-trace-landing-page.vercel.app" target="_blank">https://bev-trace-landing-page.vercel.app</a></p>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/vercel-landing.png" alt="Landing Page production deployment" width="90%">
+  <p><em>Figura: Despliegue de producción de la Landing Page en Vercel desde la rama main</em></p>
+</div>
