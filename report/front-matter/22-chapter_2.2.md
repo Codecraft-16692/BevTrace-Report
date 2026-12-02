@@ -429,3 +429,65 @@ Se registraron tres entrevistas de descubrimiento por segmento. Cada ficha conse
 El enlace individual de María López no consta en su ficha de descubrimiento. Se requiere recuperar esa grabación y verificar el acceso de los evaluadores al video consolidado. El registro actual no sustituye la evidencia audiovisual final.
 
 ### 2.2.3. Análisis de entrevistas
+
+El análisis se basa en las seis entrevistas de descubrimiento registradas en la sección 2.2.2. Se agruparon las respuestas por segmento y se identificaron características demográficas, herramientas de trabajo, actividades, dificultades y necesidades que aparecen expresamente en los resúmenes. El porcentaje se calcula como la cantidad de entrevistados que presenta una característica dividida entre los tres integrantes de su segmento, multiplicada por 100. Las categorías pueden coincidir entre sí. Una característica no mencionada no se interpreta como una respuesta negativa.
+
+#### Segmento 1: Jefes y Gerentes de Logística
+
+La muestra está compuesta por David Castillo (45 años), Cristopher Vilchez (21 años) y Franco Gabriel Huang Liu (24 años). La edad promedio es de 30 años y el rango observado es de 21 a 45 años. Se desempeñan en puestos de responsabilidad de distribución, logística u operaciones.
+
+| Característica observada | Entrevistados que la sustentan | Frecuencia | Porcentaje |
+|---|---|---:|---:|
+| Edad entre 21 y 29 años | Cristopher, Franco | 2/3 | 66,7 % |
+| Edad entre 30 y 49 años | David | 1/3 | 33,3 % |
+| Formación en administración | David, Cristopher | 2/3 | 66,7 % |
+| Formación en ingeniería industrial | Franco | 1/3 | 33,3 % |
+| Uso de computadora o laptop y celular en su trabajo | David, Cristopher, Franco | 3/3 | 100 % |
+| Uso de Excel en el registro o consolidación de información | Cristopher, Franco | 2/3 | 66,7 % |
+| Uso de ERP o SAP | David, Franco | 2/3 | 66,7 % |
+| Uso de GPS o herramientas de rastreo | David, Cristopher, Franco | 3/3 | 100 % |
+| Errores de registro, calidad de datos o discrepancias de inventario | David, Cristopher, Franco | 3/3 | 100 % |
+| Información insuficiente sobre despachos en ruta | Cristopher, Franco | 2/3 | 66,7 % |
+| Coordinación por WhatsApp con participantes de la distribución | Cristopher, Franco | 2/3 | 66,7 % |
+| Costo de implementación identificado como barrera | Cristopher, Franco | 2/3 | 66,7 % |
+| Necesidad de adaptar o integrar la solución a los procesos actuales | David, Cristopher, Franco | 3/3 | 100 % |
+
+Los responsables logísticos consultan distintas fuentes para controlar las operaciones. Cristopher indica que las discrepancias se presentan unas dos o tres veces al mes y que consolidar los reportes le toma dos o tres días hábiles. Franco señala que los reportes semanales demandan cuatro a seis horas y que el cierre mensual requiere al menos dos días. Estos datos son experiencias individuales, no un promedio sectorial ni resultados obtenidos con BevTrace.
+
+Para el User Persona José Pérez se priorizan el seguimiento de despachos, la consulta de indicadores, la revisión de discrepancias y la coordinación ante incidencias. La necesidad de centralizar la información se traduce en impactos esperados como consultar el estado del despacho antes de solicitar reportes manuales y revisar las incidencias desde una fuente común. Se relaciona con las historias US09, US14, US17, US34, US39 y US49, que forman parte del Product Backlog. La facilidad de adopción, integración y costo orienta la estrategia comercial, sin demostrar todavía una decisión de compra o una tasa de retención.
+
+#### Segmento 2: Operarios y Supervisores de Almacén
+
+La muestra está compuesta por María López (32 años), Katerina Sánchez (27 años) y Carmen Rosa (23 años). La edad promedio es de aproximadamente 27,3 años, con un rango de 23 a 32 años. Dos participantes desempeñan funciones de supervisión y una realiza actividades operativas de almacén.
+
+| Característica observada | Entrevistadas que la sustentan | Frecuencia | Porcentaje |
+|---|---|---:|---:|
+| Edad entre 20 y 29 años | Katerina, Carmen | 2/3 | 66,7 % |
+| Edad entre 30 y 39 años | María | 1/3 | 33,3 % |
+| Funciones de supervisión | Katerina, Carmen | 2/3 | 66,7 % |
+| Funciones operativas de almacén | María | 1/3 | 33,3 % |
+| Uso de computadora y celular | María, Katerina, Carmen | 3/3 | 100 % |
+| Uso de Excel mencionado en el resumen | Katerina, Carmen | 2/3 | 66,7 % |
+| Uso de lectores de códigos de barras mencionado | María, Carmen | 2/3 | 66,7 % |
+| Conteo, verificación o registros manuales | María, Katerina, Carmen | 3/3 | 100 % |
+| Errores o discrepancias vinculados al registro manual | María, Katerina, Carmen | 3/3 | 100 % |
+| Detección tardía o manual de daños y discrepancias | María, Katerina, Carmen | 3/3 | 100 % |
+| Preferencia por una herramienta sencilla y de pocos pasos | María, Katerina, Carmen | 3/3 | 100 % |
+| Necesidad de capacitación práctica o progresiva | María, Katerina, Carmen | 3/3 | 100 % |
+
+Katerina reporta que registrar la salida de una unidad tarda entre 10 y 20 minutos; Carmen reporta entre 20 y 30 minutos. Son referencias de sus procesos actuales y permiten formular una futura comparación de tiempos mediante tareas equivalentes. No se cuenta con una medición comparable de la tercera entrevistada.
+
+Para el User Persona María Paz se priorizan la recepción y consulta de lotes, el conteo, la conciliación de cantidades, el registro de mermas y la validación de cargas. Los impactos esperados consisten en registrar la información en el momento de la operación, revisar diferencias antes del despacho y comunicar incidencias con menos retrabajo. Estas necesidades se vinculan con US01, US02, US03, US04, US07, US31, US32 y US33. La capacitación práctica y la facilidad de uso orientan las decisiones de interacción del Capítulo IV.
+
+#### Síntesis y relación con el Impact Mapping
+
+| Necesidad observada | Actor representativo | Comportamiento esperado | Entregable / historias relacionadas |
+|---|---|---|---|
+| Datos de inventario confiables | María Paz y José Pérez | Registrar y resolver diferencias antes de preparar o autorizar cargas | Inventario y conciliación (US01, US02, US04, US33) |
+| Menor demora en la verificación de despachos | María Paz y José Pérez | Contrastar la carga con la orden y registrar la salida | Gestión de despachos (US05, US07, US08) |
+| Visibilidad del estado de la distribución | José Pérez | Consultar el seguimiento y reconocer incidencias oportunamente | Trazabilidad y alertas (US09, US10, US14, US42) |
+| Información para decisiones operativas | José Pérez | Consultar indicadores y reportes consolidados | Analítica (US17, US18, US47, US49) |
+
+Estas relaciones sirven de base para los User Personas, la matriz de tareas, los recorridos As-Is y los objetivos del Impact Mapping. Las metas SMART son propuestas de negocio y los beneficios de la solución todavía deben medirse durante la validación; las entrevistas de descubrimiento sustentan necesidades, no resultados de eficacia del producto.
+
+Los porcentajes describen exclusivamente esta muestra exploratoria de tres participantes por segmento y no se extrapolan al mercado. No se dispone de respuestas sistemáticas sobre estado civil, familia, navegador preferido o rasgos de personalidad de todos los participantes; por ello no se asignan valores ni porcentajes a esas características. Los arquetipos son perfiles de diseño compuestos y no fichas biográficas literales de los entrevistados.
