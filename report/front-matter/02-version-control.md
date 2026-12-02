@@ -3,6 +3,7 @@
 
 | Versión | Fecha | Autor | Descripción de modificación |
 | :--- | :--- | :--- | :--- |
+| 3.6.1 | 01/12/26 | Ochoa Prado, Enrique Augusto | Sección 2.2: corrección de los nombres de los entrevistados Cristopher Vilchez y Franco Gabriel Huang Liu y del distrito San Miguel |
 | 3.6.0 | 01/12/26 | Ochoa Prado, Enrique Augusto | Portada, README y sección 1.1.2: incorporación de Alvar Lucas Córdova, Giuseppe Adrián Villanueva Rodríguez y Diego Rances Rojas Huaranga al equipo |
 | 3.5.0 | 01/12/26 | Ochoa Prado, Enrique Augusto | Sección 4.6.4: descripción de los componentes de la BevTrace API y del BevTrace Web Client según los component diagrams |
 | 3.4.0 | 01/12/26 | Ochoa Prado, Enrique Augusto | Sección 4.6.3: contenedores y tecnologías alineados con el container diagram (Web Service, Angular 22, Java 27 con Spring Boot 4.1.2 y Spring Data JPA) |
