@@ -1531,40 +1531,46 @@ Durante el Sprint 3, el esfuerzo del equipo CodeCraft se centró en la implement
   </thead>
   <tbody>
     <tr><td colspan="2" style="text-align:center;"><strong>Sprint Planning Background</strong></td></tr>
-    <tr><td>Date</td><td><!-- Completar: fecha de la reunión --></td></tr>
-    <tr><td>Time</td><td><!-- Completar: hora --></td></tr>
-    <tr><td>Location</td><td><!-- Completar: lugar o canal --></td></tr>
-    <tr><td>Prepared By</td><td><!-- Completar: quién preparó la reunión --></td></tr>
+    <tr><td>Date</td><td>26/11/2026</td></tr>
+    <tr><td>Time</td><td>2:30 p.m.</td></tr>
+    <tr><td>Location</td><td>WhatsApp</td></tr>
+    <tr><td>Prepared By</td><td>Ochoa Prado, Enrique Augusto</td></tr>
     <tr>
       <td>Attendees (to planning meeting)</td>
-      <td><!-- Completar: asistentes, en formato Apellidos, Nombres --></td>
+      <td>
+        Castillo Yataco, Mauricio Sebastian<br>
+        Lucas Córdova, Alvar<br>
+        Ochoa Prado, Enrique Augusto<br>
+        Rojas Huaranga, Diego Rances<br>
+        Villanueva Rodríguez, Giuseppe Adrián
+      </td>
     </tr>
-    <tr><td>Sprint 4 Period</td><td><!-- Completar: dd/mm/aaaa - dd/mm/aaaa --></td></tr>
+    <tr><td>Sprint 4 Period</td><td>26/11/2026 - 02/12/2026</td></tr>
     <tr><td colspan="2" style="text-align:center;"><strong>Sprint 3 Review Summary</strong></td></tr>
     <tr>
       <td colspan="2" align="justify">
-        Se completó la primera versión de los Web Services de BevTrace, documentados con OpenAPI y desplegados en Railway con una base de datos MySQL, y la Frontend Web Application pasó a consumirlos con autenticación JWT en lugar de la Mock API.
+        Se completó la primera versión de los Web Services de BevTrace, documentados con OpenAPI y desplegados en Railway con una base de datos MySQL, y la Frontend Web Application pasó a consumirlos con autenticación JWT en lugar de la Mock API. En la revisión del AV2, el profesor observó que las User Stories del Sprint Backlog no se habían descompuesto en tareas de 4 a 8 horas como máximo, aunque se evidenciaba el seguimiento de los estados To Do, In Process, To Review y Done en la herramienta ágil, y que el video About-the-Team evidenciaba solo parcialmente el registro de las sesiones de trabajo del equipo.
       </td>
     </tr>
     <tr><td colspan="2" style="text-align:center;"><strong>Sprint 3 Retrospective Summary</strong></td></tr>
     <tr>
       <td colspan="2" align="justify">
-        <!-- Completar: qué se identificó en la retrospectiva del Sprint 3 y qué acciones de mejora se acordaron -->
+        El equipo identificó que el desarrollo del Sprint 3 se concentró en dos integrantes, que algunas rutas de la API todavía no seguían una convención uniforme, que la documentación en Swagger no incluía una guía de uso de la API y que la compilación del backend dependía de la configuración local de cada integrante. Con la incorporación de Alvar Lucas Córdova, Giuseppe Adrián Villanueva Rodríguez y Diego Rances Rojas Huaranga, se acordó repartir el trabajo entre los cinco integrantes, renombrar las rutas con sustantivos en plural, completar la documentación de la API en Swagger, agregar el Maven Wrapper para compilar el backend sin configuración previa y actualizar las versiones del framework, manteniendo GitFlow y los Pull Requests hacia <code>develop</code>, con cada cambio en una rama propia en lugar de trabajar directamente sobre <code>main</code>.
       </td>
     </tr>
     <tr><td colspan="2" style="text-align:center;"><strong>Sprint Goal &amp; User Stories</strong></td></tr>
     <tr>
       <td colspan="2" align="justify">
         <strong>Sprint 4 Goal (Outcome-Impact-Customer-Confirmation):</strong><br><br>
-        <em>Our focus is on delivering BevTrace as one consistent platform in which Administrators control what each person can do, new users can create their own account, and Warehouse Operators and Logistics Managers find and act on their information faster, with direct access to the terms of service and privacy policy.</em><br><br>
-        <em>We believe it delivers to Administrators control over who can see or change each part of the platform according to their role, and to Warehouse Operators and Logistics Managers less time looking for information, such as a stock catalog they can sort by any column, with only the actions allowed for their role.</em><br><br>
-        <em>This will be confirmed when a new user can create an account and sign in once an Administrator grants a permission, an Administrator can grant and revoke permissions and that user sees only the actions allowed for their role, a user can sort the stock catalog by column, the application footer links to the terms of service and privacy policy, and the deployed application keeps working after the API routes were renamed to semantic routes.</em>
+        <em>Our focus is on consolidating BevTrace as a stable platform updated to Angular 22 and Spring Boot 4.1.2, with a stock catalog that can be sorted by any column, clear and documented API routes, and direct access to the terms of service and privacy policy from the application.</em><br><br>
+        <em>We believe it delivers to Warehouse Operators and Logistics Managers less time looking for stock information, to new users a clear view of the service terms and of the team behind the product before they sign up, and to the companies that integrate with BevTrace an API that is easier to understand and consume.</em><br><br>
+        <em>This will be confirmed when a user can sort the stock catalog by any column, the application footer links to the terms of service and privacy policy, a new user can create an account through <code>POST /api/v1/users</code>, every endpoint can be executed from the deployed Swagger documentation through its semantic route, and the deployed application keeps working after the framework update.</em>
       </td>
     </tr>
-    <tr><td>Sprint 4 Velocity</td><td><!-- Completar: Story Points --></td></tr>
+    <tr><td>Sprint 4 Velocity</td><td>9 Story Points</td></tr>
     <tr>
       <td>Sum of Story Points</td>
-      <td><!-- Completar: suma por historia, como en el Sprint 3 --></td>
+      <td>9 SP (US19: 3 · US31: 3 · US22: 3)</td>
     </tr>
   </tbody>
 </table>
