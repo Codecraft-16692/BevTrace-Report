@@ -1769,3 +1769,61 @@ Al cierre del Sprint 4, BevTrace cuenta con la Landing Page, la Frontend Web App
 </div>
 
 <!-- Completar: introducción del video de navegación del Sprint 4, captura del video y enlace de Microsoft Stream con su duración -->
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+<p align="justify">
+En este sprint se refinó la documentación OpenAPI de los Web Services. Se renombraron las rutas con sustantivos semánticos, se agregó al inicio de Swagger una guía de uso con la autenticación, las convenciones, los roles y los errores, y cada endpoint documenta su respuesta exitosa y las respuestas de error 400, 401, 403, 404, 409 y 422. Además, el registro de usuarios pasó a <code>POST /api/v1/users</code>, y conceder un permiso o revocar el acceso ahora responden 200.
+</p>
+
+<p><strong>Documentación desplegada:</strong> <a href="https://bevtrace-backend-production-fcb0f88f.up.railway.app/swagger-ui/index.html" target="_blank">https://bevtrace-backend-production-fcb0f88f.up.railway.app/swagger-ui/index.html</a></p>
+<p><strong>Especificación OpenAPI en formato JSON:</strong> <a href="https://bevtrace-backend-production-fcb0f88f.up.railway.app/v3/api-docs" target="_blank">https://bevtrace-backend-production-fcb0f88f.up.railway.app/v3/api-docs</a></p>
+
+<table border="1" cellpadding="4" cellspacing="0">
+  <thead><tr><th>Resource</th><th>HTTP Verb</th><th>Endpoint</th><th>Action</th><th>Parameters</th><th>Request Body</th><th>Response</th></tr></thead>
+  <tbody>
+    <tr><td>Users</td><td>POST</td><td><code>/api/v1/users</code></td><td>Register a user</td><td>-</td><td><code>SignUpResource</code>: roleId, name, email, phone, password</td><td>201: usuario creado; la cuenta queda pendiente hasta que se le conceda un permiso</td></tr>
+    <tr><td>Users</td><td>POST</td><td><code>/api/v1/users/{id}/permissions</code></td><td>Grant a permission to a user</td><td>id (path)</td><td><code>GrantPermissionResource</code>: roleId</td><td>200: usuario actualizado y habilitado</td></tr>
+    <tr><td>Users</td><td>POST</td><td><code>/api/v1/users/{id}/revocations</code></td><td>Revoke the access of a user</td><td>id (path)</td><td>-</td><td>200: usuario actualizado y deshabilitado</td></tr>
+    <tr><td>Traceability Logs</td><td>GET</td><td><code>/api/v1/traceability-logs</code></td><td>List traceability logs</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/logs</code></td></tr>
+    <tr><td>Device Models</td><td>GET</td><td><code>/api/v1/device-models</code></td><td>List device models</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/models</code></td></tr>
+    <tr><td>Alert Rules</td><td>GET</td><td><code>/api/v1/alert-rules</code></td><td>List alert rules</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/rules</code></td></tr>
+    <tr><td>Warehouse Zones</td><td>GET</td><td><code>/api/v1/warehouse-zones</code></td><td>List warehouse zones</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/zones</code></td></tr>
+    <tr><td>Delivery Destinations</td><td>GET</td><td><code>/api/v1/delivery-destinations</code></td><td>List delivery destinations</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/destinations</code></td></tr>
+    <tr><td>Inventory Discrepancies</td><td>GET</td><td><code>/api/v1/inventory-discrepancies</code></td><td>List inventory discrepancies</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/discrepancies</code></td></tr>
+    <tr><td>Inventory Reconciliations</td><td>GET</td><td><code>/api/v1/inventory-reconciliations</code></td><td>List inventory reconciliations</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/reconciliations</code></td></tr>
+    <tr><td>Indicators</td><td>GET</td><td><code>/api/v1/indicators</code></td><td>Get the logistics indicators</td><td>-</td><td>-</td><td>200: <code>IndicatorsResource</code>; antes <code>/api/v1/analytics/indicators</code></td></tr>
+  </tbody>
+</table>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/swagger-home.png" alt="Swagger usage guide" width="90%">
+  <p><em>Figura: Guía de uso de la API al inicio de Swagger, con la autenticación, las convenciones, los roles y los errores</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/swagger-post-users.png" alt="POST users responses" width="90%">
+  <p><em>Figura: Respuestas documentadas del endpoint POST /api/v1/users</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/swagger-permissions.png" alt="Grant permission responses" width="90%">
+  <p><em>Figura: Respuestas del endpoint POST /api/v1/users/{id}/permissions, con 200 para el permiso concedido</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/swagger-semantic-routes.png" alt="Semantic routes in Swagger" width="90%">
+  <p><em>Figura: Rutas semánticas de traceability-logs, alert-rules y device-models agrupadas por bounded context</em></p>
+</div>
+
+<p><strong>Commits relacionados con documentación en este sprint:</strong></p>
+<table border="1" cellpadding="4" cellspacing="0">
+  <thead><tr><th>Commit Id</th><th>Commit Message</th><th>Committed on (Date)</th></tr></thead>
+  <tbody>
+    <tr><td>16b0cd0</td><td>docs(api): space out the usage guide shown in Swagger</td><td>01/12/2026</td></tr>
+    <tr><td>d528e08</td><td>docs: update the route references to the semantic routes</td><td>01/12/2026</td></tr>
+    <tr><td>f7810fd</td><td>fix(api): return 200 on permission changes and correct the Swagger texts</td><td>01/12/2026</td></tr>
+    <tr><td>67c7ffa</td><td>docs(iam): describe the permission and revocation responses</td><td>01/12/2026</td></tr>
+    <tr><td>652ec74</td><td>refactor(api): use semantic routes and document the API in Swagger</td><td>01/12/2026</td></tr>
+  </tbody>
+</table>
