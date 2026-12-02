@@ -413,4 +413,19 @@ Las preguntas se formulan de manera abierta y se solicita un ejemplo concreto an
     </tbody>
 </table>
 
+#### Organización de la evidencia audiovisual
+
+Se registraron tres entrevistas de descubrimiento por segmento. Cada ficha conserva el resumen, los datos, la captura y el enlace individual que se encuentra disponible. Para la entrega final, estos registros se deben consolidar en un único video editado en Microsoft Stream; el enlace común y los tiempos de inicio definitivos deberán obtenerse de ese video después de editarlo. Las duraciones que figuran a continuación proceden de las fichas individuales y pueden variar si se recortan segmentos durante la edición.
+
+| Segmento | Entrevistado | Duración registrada | Inicio en video consolidado |
+|---|---|---|---|
+| Jefes y Gerentes de Logística | David Castillo | 08:31 | Pendiente de edición |
+| Jefes y Gerentes de Logística | Cristopher Vilchez | 07:08 | Pendiente de edición |
+| Jefes y Gerentes de Logística | Franco Gabriel Huang Liu | 12:55 | Pendiente de edición |
+| Operarios y Supervisores de Almacén | María López | 09:27 | Pendiente de edición |
+| Operarios y Supervisores de Almacén | Katerina Sánchez | 05:07 | Pendiente de edición |
+| Operarios y Supervisores de Almacén | Carmen Rosa | 07:10 | Pendiente de edición |
+
+El enlace individual de María López no consta en su ficha de descubrimiento. Se requiere recuperar esa grabación y verificar el acceso de los evaluadores al video consolidado. El registro actual no sustituye la evidencia audiovisual final.
+
 ### 2.2.3. Análisis de entrevistas
