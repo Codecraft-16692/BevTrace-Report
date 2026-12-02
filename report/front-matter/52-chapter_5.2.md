@@ -447,7 +447,7 @@ Durante el Sprint 2 se completó la primera versión funcional de la Frontend We
 </p>
 
 <p><strong>Frontend Web Application:</strong> <a href="https://bev-trace-front-end.vercel.app" target="_blank">https://bev-trace-front-end.vercel.app</a></p>
-<p><strong>Sprint 2 Demo Video:</strong> <strong></strong></p>
+<p><strong>Sprint 2 Demo Video:</strong> <a href="https://sl1nk.com/9hevegq" target="_blank">https://sl1nk.com/9hevegq</a></p>
 
 <div align="center">
   <img src="../assets/Chapter5/sign-in.png" alt="Sign In BevTrace" width="90%">
