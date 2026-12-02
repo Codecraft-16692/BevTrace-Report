@@ -85,14 +85,36 @@ Los siguientes supuestos representan las creencias iniciales del equipo sobre el
 6. **Dashboard de indicadores:** Creemos que un panel de indicadores de inventario, despachos y trazabilidad facilitará la interpretación del desempeño logístico.
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
-- <b>Hipótesis 1:</b> Creemos que lograremos reducir las discrepancias de inventario si los responsables de almacén obtienen mayor precisión y visibilidad sobre los productos disponibles mediante un módulo centralizado de gestión de inventarios. Sabremos que esto es cierto cuando al menos el 70% de los responsables de almacén que utilicen la solución reporten una reducción de las diferencias entre el inventario registrado y el inventario real durante el periodo de validación.
-- <b>Hipótesis 2:</b> Creemos que lograremos mejorar la eficiencia de los despachos si los responsables de logística obtienen mayor control y visibilidad sobre las operaciones de distribución mediante un módulo centralizado de gestión de despachos. Sabremos que esto es cierto cuando al menos el 70% de los responsables de logística que utilicen la solución reporten una mejora en el seguimiento y gestión de los despachos durante el periodo de validación.
-- <b>Hipótesis 3:</b> Creemos que lograremos incrementar la visibilidad de los productos durante el proceso de distribución si los responsables de distribución obtienen acceso al estado y recorrido de los productos mediante una funcionalidad de trazabilidad. Sabremos que esto es cierto cuando al menos el 80% de los responsables de distribución puedan consultar correctamente el estado y recorrido de los productos durante las pruebas de validación.
-- <b>Hipótesis 4:</b> Creemos que lograremos detectar oportunamente eventos ocurridos durante la distribución si los responsables de logística y distribución obtienen información operativa en tiempo real mediante la integración de dispositivos IoT. Sabremos que esto es cierto cuando al menos el 80% de los eventos generados durante las pruebas sean detectados y visualizados correctamente por los usuarios responsables.
-- <b>Hipótesis 5:</b> Creemos que lograremos reducir las incidencias de inventario y distribución no detectadas oportunamente si los responsables de almacén y logística reciben información sobre eventos relevantes mediante un sistema automatizado de alertas. Sabremos que esto es cierto cuando al menos el 80% de las alertas generadas durante las pruebas sean recibidas y reconocidas correctamente por los usuarios responsables.
-- <b>Hipótesis 6:</b> Creemos que lograremos mejorar la toma de decisiones logísticas si los responsables de operaciones obtienen una visión consolidada de los indicadores de inventario, despachos y trazabilidad mediante un dashboard de indicadores. Sabremos que esto es cierto cuando al menos el 80% de los responsables de operaciones puedan identificar correctamente los principales indicadores y utilizarlos para analizar situaciones relacionadas con inventarios y despachos durante las pruebas de validación.
+
+Cada hipótesis corresponde a un Feature Assumption y relaciona un resultado esperado del negocio con el beneficio que obtendría un segmento mediante una funcionalidad de BevTrace.
+
+- **Hipótesis 1 (inventarios):** Creemos que lograremos una mayor activación de cuentas de prueba si los operarios y supervisores de almacén consiguen identificar discrepancias de inventario mediante el módulo de gestión y conciliación de lotes. La meta de validación es que al menos el 70 % de los participantes asignados al escenario identifique correctamente una discrepancia y complete la tarea sin ayuda.
+- **Hipótesis 2 (despachos):** Creemos que lograremos una mayor activación de cuentas de prueba si los jefes y gerentes de logística pueden organizar y supervisar sus despachos mediante el módulo de gestión de despachos. La meta es que al menos el 70 % de los participantes asignados complete sin ayuda el escenario de programación y consulta de un despacho.
+- **Hipótesis 3 (trazabilidad):** Creemos que lograremos favorecer el uso recurrente de BevTrace si los jefes y gerentes de logística pueden consultar el recorrido y estado de las entregas mediante el historial de trazabilidad. La meta es que al menos el 80 % de los participantes asignados identifique correctamente el estado del despacho y sus checkpoints.
+- **Hipótesis 4 (telemetría):** Creemos que lograremos favorecer el uso recurrente de BevTrace si los jefes y gerentes de logística pueden identificar el estado de conectividad y las lecturas disponibles mediante el módulo de telemetría. La meta es que al menos el 80 % de los participantes asignados interprete correctamente el evento presentado en un escenario con datos simulados.
+- **Hipótesis 5 (incidencias):** Creemos que lograremos favorecer la retención de clientes si los responsables de logística y almacén pueden reconocer anomalías y consultar su atención mediante el módulo de alertas e incidencias. La meta es que al menos el 80 % de los participantes asignados identifique la alerta o incidencia del escenario y la información relevante para su atención, de acuerdo con sus permisos.
+- **Hipótesis 6 (analítica):** Creemos que lograremos favorecer la conversión de cuentas de prueba a clientes si los jefes y gerentes de logística pueden interpretar el desempeño de las operaciones mediante el dashboard de indicadores. La meta es que al menos el 80 % de los participantes asignados identifique e interprete correctamente los indicadores solicitados en un escenario de prueba.
+
+**Criterios y método de validación**
+
+En las sesiones de validación se debe registrar, para cada escenario, el segmento del participante, la tarea asignada, el resultado esperado y si la tarea fue completada correctamente sin ayuda. El porcentaje de éxito se calcula dividiendo el número de participantes que cumplen el criterio entre el número de participantes que ejecutaron ese escenario, multiplicado por 100. Se debe reportar también el tamaño de la muestra y las dificultades observadas. Los porcentajes anteriores constituyen metas de usabilidad propuestas para el proyecto.
+
+La activación, el uso recurrente, la retención y la conversión comercial requieren seguimiento de cuentas durante una operación posterior al despliegue. Las pruebas de usabilidad no demuestran por sí solas esos resultados comerciales ni una reducción efectiva de mermas o costos empresariales. La sección 5.3 y las conclusiones deben contrastar los criterios con las evidencias disponibles.
 
 #### 1.2.2.4. Lean UX Canvas
+
+El Lean UX Canvas reúne la problemática, los resultados esperados del negocio, los usuarios, sus beneficios y las soluciones propuestas. La siguiente síntesis establece la relación entre los elementos revisados del proceso Lean UX y sirve de referencia para contrastar el artefacto gráfico con las secciones anteriores.
+
+| Elemento | Síntesis del proceso Lean UX |
+|---|---|
+| Business problem | Registros dispersos, discrepancias de inventario y dificultades de seguimiento de despachos e incidencias. |
+| Business outcomes | Activación de cuentas de prueba, uso recurrente, retención y conversión comercial. |
+| Users | Jefes y gerentes de logística; operarios y supervisores de almacén. |
+| User outcomes and benefits | Identificar discrepancias, supervisar despachos, reconocer anomalías e interpretar indicadores. |
+| Solutions | Inventarios, despachos, trazabilidad, telemetría, alertas e incidencias y dashboard de indicadores. |
+| Hypotheses | Seis hipótesis vinculadas individualmente a las funcionalidades propuestas. |
+| Most important learning | Determinar si los usuarios pueden completar tareas relevantes y comprender la información presentada. |
+| Least work to learn | Ejecutar escenarios de validación por segmento y registrar sus resultados antes de afirmar beneficios operativos o comerciales. |
 
 <p align="center">
   <img src="../assets/Chapter1/LeanUXCanvas-BevTrace.png" alt="Lean UX Canvas — BevTrace" width="100%">
