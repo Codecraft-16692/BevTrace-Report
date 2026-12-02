@@ -159,7 +159,7 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         <tr>
             <td>Resumen</td>
             <td>
-            El Sr. Christopher, de 21 años, es Jefe de logística en una empresa distribuidora de bebidas. Es licenciado en Administración de Empresas con especialización en gestión logística. Está a cargo del almacén, el control de inventarios y el despacho y distribución de los productos. Hace el seguimiento de la distribución con guías de remisión, reportes de los conductores y comunicación constante por teléfono y WhatsApp. Algunas unidades tienen GPS, pero no cuenta con información detallada sobre las condiciones en que se transportan los productos. Registra entradas y salidas en un sistema digital y en hojas de Excel. Las variables físicas como peso y humedad todavía requieren revisiones y registros manuales del personal.
+            El Sr. Cristopher Vilchez, de 21 años, es Jefe de logística en una empresa distribuidora de bebidas. Es licenciado en Administración de Empresas con especialización en gestión logística. Está a cargo del almacén, el control de inventarios y el despacho y distribución de los productos. Hace el seguimiento de la distribución con guías de remisión, reportes de los conductores y comunicación constante por teléfono y WhatsApp. Algunas unidades tienen GPS, pero no cuenta con información detallada sobre las condiciones en que se transportan los productos. Registra entradas y salidas en un sistema digital y en hojas de Excel. Las variables físicas como peso y humedad todavía requieren revisiones y registros manuales del personal.
             <br> <br>
             <b>Comportamiento y Necesidades:</b> Es un profesional orientado a la trazabilidad y a reducir mermas. Sus principales problemas son la falta de información en tiempo real (no siempre sabe dónde está un despacho ni si hubo incidencias), las diferencias de inventario, los retrasos en las entregas y los errores de registro. La trazabilidad hacia los distribuidores finales depende de guías de remisión y registros de salida descentralizados, así que tiene que consultar varias fuentes para reconstruir un recorrido. Tiene discrepancias por mermas o registros incompletos unas 2 o 3 veces al mes, y muchas veces las detecta en el inventario físico, cuando la pérdida ya ocurrió. Consolidar los datos y preparar los reportes de eficiencia le toma 2 o 3 días hábiles. Necesita monitoreo en tiempo real de vehículos y despachos, control de inventario, sensores IoT de peso y humedad, alertas ante anomalías, trazabilidad desde el almacén hasta el destino final, reportes automáticos (mermas, tiempos de entrega, cumplimiento de despachos) y un panel de control unificado para tomar decisiones.
             <br> <br>
@@ -179,11 +179,11 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
     <tbody>
         <tr>
             <td>Nombre</td>
-            <td>Franco</td>
+            <td>Franco Gabriel</td>
         </tr>
         <tr>
             <td>Apellidos</td>
-            <td>Huang</td>
+            <td>Huang Liu</td>
         </tr>
         <tr>
             <td>Edad</td>
@@ -212,7 +212,7 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         <tr>
             <td>Resumen</td>
             <td>
-            El Sr. Franco Gabriel Wang Liu, de 24 años, es Subgerente de Operaciones y Logística de Distribución. Es egresado de Ingeniería Industrial, con especialización en gestión de la cadena de suministro y sistemas de información. Hace el seguimiento de la distribución combinando el GPS de las unidades con reportes manuales de conductores y auxiliares por WhatsApp. Las entregas se confirman con guías de remisión físicas o fotos de los cargos firmados. El inventario se registra en el ERP con conteos cíclicos y escaneo de códigos en el ingreso y la salida, y luego se pasa a Excel. El peso y la humedad solo se verifican al cargar los camiones o en las balanzas, sin medición continua durante el trayecto.
+            El Sr. Franco Gabriel Huang Liu, de 24 años, es Subgerente de Operaciones y Logística de Distribución. Es egresado de Ingeniería Industrial, con especialización en gestión de la cadena de suministro y sistemas de información. Hace el seguimiento de la distribución combinando el GPS de las unidades con reportes manuales de conductores y auxiliares por WhatsApp. Las entregas se confirman con guías de remisión físicas o fotos de los cargos firmados. El inventario se registra en el ERP con conteos cíclicos y escaneo de códigos en el ingreso y la salida, y luego se pasa a Excel. El peso y la humedad solo se verifican al cargar los camiones o en las balanzas, sin medición continua durante el trayecto.
             <br> <br>
             <b>Comportamiento y Necesidades:</b> Es un profesional analítico con visión de gestión. Su principal problema es no tener visibilidad en tiempo real desde que la carga sale de planta: depende de lo que reporte el transportista, y eso retrasa la detección de desvíos de ruta, tiempos muertos en la descarga o condiciones ambientales que dañan el empaque o el producto. La trazabilidad se apoya en el lote impreso, la orden de despacho y la guía de remisión. Ante un reclamo, tiene que cruzar hojas de ruta, tickets de pesaje y cargos de recepción, lo que puede tomar horas o días. En cada cierre de mes encuentra discrepancias por mermas o registros incompletos en un 15–20% de la ruta crítica, por daños de traslado, humedad o guías mal llenadas, y eso afecta su imagen ante el cliente. Los reportes semanales le toman entre 4 y 6 horas de digitación manual en Excel. El cierre mensual le toma al menos dos días completos, y en temporada de campaña casi una semana. Necesita un historial digital automático de la carga desde la salida hasta la entrega, con firma y foto digital; exportación directa de reportes; monitoreo de peso y humedad en tiempo real dentro del camión; y notificaciones inmediatas ante cualquier incidencia.
             <br> <br>
@@ -299,7 +299,7 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Distrito</td>
-            <td>San miguel</td>
+            <td>San Miguel</td>
         </tr>
         <tr>
             <td>Evidencia</td>
