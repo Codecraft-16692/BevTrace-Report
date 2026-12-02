@@ -142,11 +142,11 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Evidencia</td>
-            <td><div align="center"><img src="../assets/Chapter2/cristopher.png" alt="Entrevista"></div></td>
+            <td><div align="center"><img src="../assets/Chapter2/cristopher.png" alt="Entrevista" width="500"></div></td>
         </tr>
         <tr>
             <td>Link</td>
-            <td>https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQDDKXBPZ-BvRLZmqksWy_uTAWNGpkbyLtKrEQmAZBLH5q0?e=jDpKE9&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</td>
+            <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQDDKXBPZ-BvRLZmqksWy_uTAWNGpkbyLtKrEQmAZBLH5q0?e=jDpKE9&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver entrevista</a></td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
@@ -155,7 +155,7 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         <tr>
             <td>Duración de la entrevista<br></td>
             <td>7:08 min</td>
-</tr>
+        </tr>
         <tr>
             <td>Resumen</td>
             <td>
@@ -195,11 +195,11 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Evidencia</td>
-            <td><div align="center"><img src="../assets/Chapter2/franco.png" alt="Entrevista"></div></td>
+            <td><div align="center"><img src="../assets/Chapter2/franco.png" alt="Entrevista" width="500"></div></td>
         </tr>
         <tr>
             <td>Link</td>
-            <td>https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQD1HyAvTECWT4lPN7TS2_yvAVgib_FZ39UEtxS_i8I2vCA?e=d33bQB&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</td>
+            <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQD1HyAvTECWT4lPN7TS2_yvAVgib_FZ39UEtxS_i8I2vCA?e=d33bQB&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver entrevista</a></td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
@@ -208,7 +208,7 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         <tr>
             <td>Duración de la entrevista<br></td>
             <td>12:55 min</td>
-</tr>
+        </tr>
         <tr>
             <td>Resumen</td>
             <td>
@@ -303,11 +303,11 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Evidencia</td>
-            <td><div align="center"><img src="../assets/Chapter2/katerina.png" alt="Entrevista"></div></td>
+            <td><div align="center"><img src="../assets/Chapter2/katerina.png" alt="Entrevista" width="500"></div></td>
         </tr>
         <tr>
             <td>Link</td>
-            <td>https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQDQL3FH7Lv8QJPniCpuDNy0AWfSSRQ38vOY7CSuBuYLJp0?e=hDhcBn&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</td>
+            <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQDQL3FH7Lv8QJPniCpuDNy0AWfSSRQ38vOY7CSuBuYLJp0?e=hDhcBn&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver entrevista</a></td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
@@ -316,7 +316,7 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         <tr>
             <td>Duración de la entrevista<br></td>
             <td>5:07 min</td>
-</tr>
+        </tr>
         <tr>
             <td>Resumen</td>
             <td>
@@ -356,11 +356,11 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Evidencia</td>
-            <td><div align="center"><img src="../assets/Chapter2/carmen.png" alt="Entrevista"></div></td>
+            <td><div align="center"><img src="../assets/Chapter2/carmen.png" alt="Entrevista" width="500"></div></td>
         </tr>
         <tr>
             <td>Link</td>
-            <td>https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQB-uiDeIdinSJuxO03rtXNAATwxFCQZxTNthtmnd36GLYI?e=EcPELT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</td>
+            <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQB-uiDeIdinSJuxO03rtXNAATwxFCQZxTNthtmnd36GLYI?e=EcPELT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver entrevista</a></td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
@@ -369,15 +369,16 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         <tr>
             <td>Duración de la entrevista<br></td>
             <td>7:10 min</td>
-</tr>
+        </tr>
         <tr>
             <td>Resumen</td>
             <td>
-           La Sra. Carmen Rosa, de 23 años, es Supervisora de almacén y tiene estudios técnicos completos en administración logística, con experiencia en gestión de almacenes. Se encarga de coordinar al personal, supervisar el ingreso diario de mercadería, controlar los inventarios y verificar que los pedidos se preparen y despachen correctamente. Hoy gestiona el inventario con un sistema de registro y hojas de Excel. Los principales cuellos de botella están en el picking, la verificación de cantidades y el registro de salidas, que todavía dependen de formatos impresos que luego se pasan a Excel o al sistema. Esto duplica el trabajo y genera errores. La validación de pallets de envases PET antes de su salida se hace con conteos manuales y lectura individual de códigos de barras, lo que genera demoras cuando hay varios vehículos esperando para cargar. Además, el registro de salida de cada unidad de transporte le toma entre 20 y 30 minutos.
+            La Sra. Carmen Rosa, de 23 años, es Supervisora de almacén y tiene estudios técnicos completos en administración logística, con experiencia en gestión de almacenes. Se encarga de coordinar al personal, supervisar el ingreso diario de mercadería, controlar los inventarios y verificar que los pedidos se preparen y despachen correctamente. Hoy gestiona el inventario con un sistema de registro y hojas de Excel. Los principales cuellos de botella están en el picking, la verificación de cantidades y el registro de salidas, que todavía dependen de formatos impresos que luego se pasan a Excel o al sistema. Esto duplica el trabajo y genera errores. La validación de pallets de envases PET antes de su salida se hace con conteos manuales y lectura individual de códigos de barras, lo que genera demoras cuando hay varios vehículos esperando para cargar. Además, el registro de salida de cada unidad de transporte le toma entre 20 y 30 minutos.
             <br> <br>
             <b>Comportamiento y Necesidades:</b> Es una profesional operativa, enfocada en el control físico y la precisión de los despachos. Ha tenido diferencias entre el stock físico y el registrado en el sistema, errores al contar grandes volúmenes y registros duplicados o incompletos. Reconoce que el proceso depende mucho de la atención del personal, así que un solo error de conteo puede afectar todo el despacho. No cuenta con alertas tempranas: los daños o discrepancias se detectan solo en la inspección física o cuando un trabajador los reporta. Necesita una herramienta que controle el inventario en tiempo real, haga lectura masiva de productos, registre automáticamente entradas y salidas, verifique pedidos y genere alertas ante diferencias de cantidad o mercadería dañada. También quiere reportes de inventario y despachos. La información que más consulta es el stock disponible, la ubicación de productos, los pedidos pendientes, los movimientos de mercadería, el estado de los despachos y las unidades de transporte programadas.
             <br> <br>
             <b>Tecnología, Marcas y Canales:</b> Usa principalmente una computadora con Excel para el inventario, el celular para comunicarse con el personal y lectores de código de barras para verificar productos. Su entorno tecnológico es básico y poco integrado, por eso su disposición a adoptar una plataforma SaaS depende de que tenga una interfaz sencilla e intuitiva. También tiene que funcionar en computadora, celular y dispositivos de lectura, dar información en tiempo real y reducir el registro manual sin agregar pasos complicados. Para migrar del conteo manual a la lectura masiva con IoT, su equipo necesitaría capacitaciones prácticas sobre los dispositivos y la plataforma, y soporte técnico cercano durante las primeras semanas para adaptarse poco a poco.
+            </td>
         </tr>
     </tbody>
 </table>
