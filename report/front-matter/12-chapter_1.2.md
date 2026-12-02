@@ -1,14 +1,31 @@
 ## 1.2. Solution Profile
 ### 1.2.1. Antecedentes y problemática
 
+Las empresas embotelladoras y distribuidoras de bebidas deben controlar el ingreso y la salida de productos, mantener la correspondencia entre el inventario físico y sus registros, preparar despachos y supervisar el traslado de la mercadería. En las entrevistas exploratorias registradas en la sección 2.2 se identificaron dificultades asociadas a la combinación de registros manuales, hojas de cálculo y sistemas de información que no siempre se encuentran integrados.
 
-*   **What (¿Qué?):** Pérdida de inventario (mermas), desorganización en la asignación de despachos y nula trazabilidad del estado físico del producto durante las operaciones logísticas.
-*   **Why (¿Por qué?):** Porque los procesos dependen de verificaciones manuales y desconectadas. No existe un ecosistema que integre la lectura masiva de productos ni el monitoreo ambiental/físico de la carga en los vehículos.
-*   **Who (¿Quién?):** Afecta financieramente a las empresas embotelladoras y distribuidoras. Operativamente impacta a los Jefes/Gerentes de Logística y a los Operarios de Almacén.
-*   **When (¿Cuándo?):** Durante los procesos de preparación de pedidos (picking), asignación de rutas, carga de vehículos y transporte hacia los distribuidores finales.
-*   **Where (¿Dónde?):** En los centros de distribución, almacenes de las embotelladoras y durante la ruta de los camiones de transporte.
-*   **How (¿Cómo?):** Se soluciona implementando una plataforma SaaS que centralice la información y se integre con hardware IoT (sensores de peso, humedad, temperatura y antenas de lectura masiva RFID) para automatizar el registro y monitorear el estado de los envases.
-*   **How much (¿Cuánto?):** Las pérdidas por mermas no detectadas a tiempo y las ineficiencias en despachos representan millones en sobrecostos operativos anuales para la industria de bebidas masivas.
+Para comprender la problemática se aplica la técnica 5W+2H:
+
+*   **What (¿Qué?):** Discrepancias entre el inventario físico y registrado, demoras en la preparación y validación de despachos, y dificultades para consultar información consolidada sobre el estado de la carga durante la distribución.
+*   **Why (¿Por qué?):** La información puede quedar distribuida entre registros físicos, hojas de cálculo, sistemas ERP y reportes de transportistas. La transcripción manual, la coordinación entre responsables y la detección tardía de incidencias dificultan el seguimiento de las operaciones.
+*   **Who (¿Quién?):** Jefes y gerentes de logística, operarios y supervisores de almacén de empresas embotelladoras y distribuidoras de bebidas. Las empresas pueden verse afectadas por errores de inventario, retrasos y costos operativos.
+*   **When (¿Cuándo?):** Durante la recepción de productos, el control de inventario, la preparación de pedidos, la validación de la carga, la salida de vehículos y el seguimiento de las entregas.
+*   **Where (¿Dónde?):** En almacenes y centros de distribución, así como durante los recorridos de transporte hasta los destinos de entrega.
+*   **How (¿Cómo?):** El personal registra cantidades, verifica físicamente los productos y contrasta la información con la documentación del despacho. Cuando los datos deben copiarse o consultarse en varias herramientas, se incrementa el esfuerzo requerido para identificar diferencias y reconstruir el historial de una operación.
+*   **How much (¿Cuánto?):** Según los registros de la sección 2.2.2, un responsable logístico reportó entre dos y tres discrepancias mensuales y entre dos y tres días hábiles para consolidar sus reportes. Dos supervisoras de almacén señalaron que registrar la salida de una unidad puede tomar entre 10 y 20 minutos y entre 20 y 30 minutos, respectivamente. Estas cifras corresponden a experiencias individuales de la muestra exploratoria y no representan una estimación de pérdidas de toda la industria.
+
+**Objetivos de la solución**
+
+- Centralizar los registros de inventario por lote, movimientos, mermas y conciliaciones.
+- Facilitar la programación, asignación, validación y seguimiento de despachos.
+- Proporcionar información sobre el recorrido y estado de las entregas mediante registros de trazabilidad y telemetría.
+- Facilitar la identificación y gestión de incidencias, así como la consulta de indicadores logísticos.
+- Ofrecer una experiencia web adaptable a las necesidades de los segmentos objetivo.
+
+**Alcance y restricciones**
+
+El alcance comprende una Landing Page, una aplicación web y servicios RESTful para la gestión logística de bebidas, con funcionalidades de inventario, despachos, trazabilidad, telemetría, incidencias, analítica y gestión de acceso y suscripciones. La validación de las funcionalidades se realiza mediante escenarios de prueba y la participación de usuarios de los segmentos objetivo.
+
+La telemetría del alcance académico utiliza datos simulados, de acuerdo con la sección 4.6. La instalación y calibración de sensores físicos, antenas RFID y otros dispositivos de campo, así como la medición de ahorros económicos en una operación comercial sostenida, no se consideran resultados demostrados por el proyecto. La integración con sistemas de terceros y el alcance de cada servicio se deben sustentar mediante las evidencias de implementación correspondientes.
 
 ### 1.2.2. Lean UX Process
 
