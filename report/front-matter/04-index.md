@@ -106,6 +106,8 @@
     - [5.2.3.6. Services Documentation Evidence for Sprint Review](52-chapter_5.2.md#5236-services-documentation-evidence-for-sprint-review)
     - [5.2.3.7. Software Deployment Evidence for Sprint Review](52-chapter_5.2.md#5237-software-deployment-evidence-for-sprint-review)
     - [5.2.3.8. Team Collaboration Insights during Sprint](52-chapter_5.2.md#5238-team-collaboration-insights-during-sprint)
+  - [5.2.4. Sprint 4](52-chapter_5.2.md#524-sprint-4)
+    - [5.2.4.1. Sprint Planning 4](52-chapter_5.2.md#5241-sprint-planning-4)
 - [5.3. Validation Interviews](53-chapter_5.3.md)
   - [5.3.1. Diseño de Entrevistas](53-chapter_5.3.md#531-diseño-de-entrevistas)
   - [5.3.2. Registro de Entrevistas](53-chapter_5.3.md#532-registro-de-entrevistas)
