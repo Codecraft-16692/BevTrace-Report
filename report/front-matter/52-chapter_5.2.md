@@ -1526,7 +1526,7 @@ Durante el Sprint 4, el equipo CodeCraft, ya conformado por cinco integrantes, s
 </p>
 
 <p align="justify">
-En la Frontend Web Application se incorporó el ordenamiento del catálogo de inventario por columna, el mismo footer de la Landing Page con los enlaces a los términos de servicio y la política de privacidad, y los cinco integrantes en la sección de equipo. En la Landing Page se agregó un llamado a la acción al final de la página y se actualizó la sección de equipo.
+En la Frontend Web Application se incorporó el ordenamiento del catálogo de inventario por columna, el mismo footer de la Landing Page con los enlaces a los términos de servicio y la política de privacidad, y los cinco integrantes en la sección de equipo. En la Landing Page se agregó un llamado a la acción al final de la página, el botón principal pasó a "Get started", se incorporó a los Administradores de la plataforma como tercer perfil y se actualizó la sección de equipo.
 </p>
 
 <p><strong>Repositorio Web Services:</strong> <a href="https://github.com/Codecraft-16692/BevTrace-BackEnd" target="_blank">https://github.com/Codecraft-16692/BevTrace-BackEnd</a></p>
@@ -1739,7 +1739,12 @@ Al cierre del Sprint 4, BevTrace cuenta con la Landing Page, la Frontend Web App
 
 <div align="center">
   <img src="../assets/Chapter5/sprint4/landing-final-cta.png" alt="Landing final call to action" width="90%">
-  <p><em>Figura: Llamado a la acción al final de la Landing Page con los botones Try BevTrace y See plans</em></p>
+  <p><em>Figura: Llamado a la acción al final de la Landing Page con un solo botón Go to the application</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/landing-admin-profile.png" alt="Landing administrator profile" width="90%">
+  <p><em>Figura: Administradores de la plataforma como tercer perfil en la sección Who it's for de la Landing Page</em></p>
 </div>
 
 <div align="center">
