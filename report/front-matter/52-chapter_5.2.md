@@ -1721,3 +1721,51 @@ En el Sprint 4 se trabajó en los tres repositorios de software siguiendo GitFlo
     <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>feature/final-cta-mobile-menu</td><td>5e280ef</td><td>feat(landing): add final CTA and adaptive transparent mobile menu</td><td>- Final section (#cierre): add &quot;Probar BevTrace&quot; and &quot;Ver planes&quot; buttons reusing the hero CTA styles, reveal and magnetic effects (ES/EN). - Mobile menu: move the drawer out of the header. The header&#x27;s backdrop-filter (when scrolled) clipped the fixed drawer to the header height, so the links spilled over the page. - Mobile menu is now transparent; each link, the close button and the language switch turn dark over light backgrounds and white over dark ones, updating on open and while scrolling. - Menu &quot;Probar BevTrace&quot; button sits under the links, hidden at the top of the page (the hero already shows it) and shown after scrolling.</td><td>27/11/2026</td></tr>
   </tbody>
 </table>
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+<p align="justify">
+Al cierre del Sprint 4, BevTrace cuenta con la Landing Page, la Frontend Web Application y los Web Services desplegados y conectados, con las mejoras solicitadas en la revisión de avance. Las siguientes capturas muestran las principales vistas implementadas o modificadas en este sprint.
+</p>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/landing-final-cta.png" alt="Landing final call to action" width="90%">
+  <p><em>Figura: Llamado a la acción al final de la Landing Page con los botones Try BevTrace y See plans</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/landing-team.png" alt="Landing team section" width="90%">
+  <p><em>Figura: Sección de equipo de la Landing Page con los cinco integrantes</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/webapp-home-team.png" alt="Web application team section" width="90%">
+  <p><em>Figura: Sección de equipo en la home pública de la Frontend Web Application</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/webapp-footer.png" alt="Web application footer" width="90%">
+  <p><em>Figura: Footer de la Frontend Web Application, igual al de la Landing Page, con los enlaces a los términos de servicio y la política de privacidad</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/webapp-sign-up.png" alt="Sign up form" width="70%">
+  <p><em>Figura: Formulario de registro que envía la cuenta nueva a POST /api/v1/users</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/webapp-access-permissions.png" alt="Access and permissions" width="90%">
+  <p><em>Figura: Vista de accesos del administrador, con cuentas activas y cuentas pendientes de permiso</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/webapp-inventory-sorted.png" alt="Inventory catalog sorted by stock" width="90%">
+  <p><em>Figura: Catálogo de inventario ordenado por stock de menor a mayor</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/webapp-devices.png" alt="Device connectivity" width="90%">
+  <p><em>Figura: Conectividad de dispositivos IoT con los íconos alineados en los botones de acción</em></p>
+</div>
+
+<!-- Completar: introducción del video de navegación del Sprint 4, captura del video y enlace de Microsoft Stream con su duración -->
