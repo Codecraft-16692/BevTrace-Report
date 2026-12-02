@@ -3,6 +3,7 @@
 
 | Versión | Fecha | Autor | Descripción de modificación |
 | :--- | :--- | :--- | :--- |
+| 3.9.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4.2: usuarios de GitHub de Alvar Lucas Córdova y Diego Rances Rojas Huaranga; Student Outcome: filas del TB2 para los cinco integrantes |
 | 3.8.1 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.2.5: enlace del video de navegación del Sprint 2 |
 | 3.8.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4: introducción, Aspect Leaders and Collaborators, Sprint Backlog 4, evidencias de desarrollo, ejecución, documentación de servicios y despliegue, y Team Collaboration Insights del Sprint 4 |
 | 3.7.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4.1: Sprint Planning 4 con el Sprint Goal del Sprint 4 |

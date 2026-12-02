@@ -1623,9 +1623,9 @@ En esta sección se presenta la matriz <strong>Leadership-and-Collaboration (LAC
   </thead>
   <tbody>
     <tr><td>Castillo Yataco, Mauricio Sebastian</td><td>M4uricioCastillo</td><td>-</td><td>-</td><td>C</td><td>-</td><td>L</td><td>C</td></tr>
-    <tr><td>Lucas Córdova, Alvar</td><td><!-- Completar: usuario de GitHub --></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td></tr>
+    <tr><td>Lucas Córdova, Alvar</td><td>AlvarLC</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td></tr>
     <tr><td>Ochoa Prado, Enrique Augusto</td><td>EnriqueO-18</td><td>C</td><td>L</td><td>L</td><td>C</td><td>C</td><td>L</td></tr>
-    <tr><td>Rojas Huaranga, Diego Rances</td><td><!-- Completar: usuario de GitHub --></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td></tr>
+    <tr><td>Rojas Huaranga, Diego Rances</td><td>diego27-16</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td></tr>
     <tr><td>Villanueva Rodríguez, Giuseppe Adrián</td><td>Giuseppe152004</td><td>L</td><td>-</td><td>C</td><td>L</td><td>C</td><td>C</td></tr>
   </tbody>
 </table>
