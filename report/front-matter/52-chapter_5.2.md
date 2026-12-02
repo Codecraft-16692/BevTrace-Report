@@ -1677,8 +1677,8 @@ El Sprint Backlog 4 reúne las User Stories del Product Backlog definido en el C
     <tr><td>T413</td><td>Actualizar los integrantes del equipo en la home de la app</td><td>Fotos y nombres de los cinco integrantes en la home pública.</td><td>4h</td><td>Castillo, Mauricio</td><td>Done</td></tr>
     <tr><td>T414</td><td>Usar el mismo footer de la landing en la home de la app</td><td>Columnas de producto, proyecto, contacto y legal, en inglés y español.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
     <tr><td>T419</td><td>Cargar datos de demostración para el video</td><td>Regla de alerta, discrepancia de inventario, despacho e incidencia para la navegación del producto.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
-    <tr><td rowspan="2">-</td><td rowspan="2">Ajustes de la Landing Page</td><td>T420</td><td>Ajustar la landing con los 3 perfiles de persona</td><td>Presentar en la Landing Page los perfiles de los segmentos objetivo.</td><td>4h</td><td>-</td><td>To-do</td></tr>
-    <tr><td>T421</td><td>Cambiar el texto del botón Try BevTrace</td><td>Texto del botón principal según la observación del profesor.</td><td>4h</td><td>-</td><td>To-do</td></tr>
+    <tr><td rowspan="2">-</td><td rowspan="2">Ajustes de la Landing Page</td><td>T420</td><td>Ajustar la landing con los 3 perfiles de persona</td><td>Agregar a los Administradores de la plataforma como tercer perfil, junto a los Jefes de Logística y los Operarios de Almacén.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td>T421</td><td>Cambiar el texto del botón Try BevTrace</td><td>El botón principal pasa a "Get started / Comenzar" y la sección final deja un solo botón "Go to the application / Ir a la aplicación".</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
   </tbody>
 </table>
 
