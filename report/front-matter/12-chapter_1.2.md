@@ -33,7 +33,15 @@ La telemetría del alcance académico utiliza datos simulados, de acuerdo con la
 
 <b>Problem Statement</b>
 
-El estado actual de la gestión logística en empresas embotelladoras se ha enfocado en sistemas transaccionales básicos y registros en papel. Lo que este proceso no logra es proporcionar visibilidad en tiempo real y automatizar el control físico de la mercadería. Nuestro producto (BevTrace) abordará esta brecha ofreciendo un SaaS integral que combina Dashboards de KPI, gestión automatizada de despachos y monitoreo IoT, lo que reducirá las mermas y optimizará el flujo de trabajo operativo.
+El estado actual de la gestión logística en las empresas embotelladoras y distribuidoras de bebidas se apoya en registros físicos, hojas de cálculo y sistemas de información utilizados por los jefes y gerentes de logística, y por los operarios y supervisores de almacén. Según las entrevistas exploratorias, estas actividades pueden requerir verificaciones repetitivas y la consulta de información en diferentes fuentes.
+
+La brecha identificada en los flujos estudiados es la dificultad para disponer de información consolidada que permita relacionar el inventario por lote, los despachos, la trazabilidad y las incidencias sin reconstruir manualmente los registros de cada operación.
+
+BevTrace abordará esta brecha mediante una plataforma web SaaS que centralice los registros operativos, facilite la validación de despachos y presente información de trazabilidad, telemetría e indicadores logísticos para apoyar las decisiones de los usuarios.
+
+Nuestro enfoque inicial estará dirigido a los jefes y gerentes de logística, así como a los operarios y supervisores de almacén de empresas embotelladoras y distribuidoras de bebidas en envases PET no retornables.
+
+Consideraremos exitosa la propuesta cuando, durante las pruebas de validación, al menos el 70 % de los participantes de cada segmento complete sin ayuda los escenarios de control de inventario o gestión de despachos que correspondan a su rol, y al menos el 80 % de los participantes asignados a escenarios de trazabilidad o incidencias pueda identificar correctamente el estado de un despacho o la alerta presentada. Estos porcentajes son metas propuestas de validación, no resultados obtenidos.
 
 #### 1.2.2.2. Lean UX Assumptions
 
