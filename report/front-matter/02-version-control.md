@@ -3,6 +3,7 @@
 
 | Versión | Fecha | Autor | Descripción de modificación |
 | :--- | :--- | :--- | :--- |
+| 3.3.1 | 01/12/26 | Ochoa Prado, Enrique Augusto | Sección 4.6.3: la Landing Page muestra un correo de contacto y no se comunica con la API Application |
 | 3.3.0 | 27/11/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.2.3: Sprint Backlog 2 con tareas de ingeniería estimadas entre 4 y 8 horas |
 | 3.2.0 | 27/11/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.3.3: Sprint Backlog 3 con tareas de ingeniería estimadas entre 4 y 8 horas |
 | 3.1.1 | 26/11/26 | Ochoa Prado, Enrique Augusto | Sección 4.8.1: diagramas de base de datos separados para los Bounded Contexts IAM y Subscription |
