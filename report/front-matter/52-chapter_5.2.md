@@ -1634,3 +1634,50 @@ En esta sección se presenta la matriz <strong>Leadership-and-Collaboration (LAC
   <li><strong>L</strong> = Líder del aspecto</li>
   <li><strong>C</strong> = Colaborador en el aspecto</li>
 </ul>
+
+#### 5.2.4.3. Sprint Backlog 4
+
+<p align="justify">
+El Sprint Backlog 4 reúne las User Stories del Product Backlog definido en el Capítulo III que se atendieron en este sprint, junto con las tareas técnicas que surgieron de las observaciones del profesor. Siguiendo la observación del AV2, cada historia se descompuso en tareas estimadas entre 4 y 8 horas, y el avance se registró en Jira con los estados To Do, In Process, To Review y Done.
+</p>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/jira-backlog.png" alt="Sprint 4 backlog in Jira" width="100%">
+  <p><em>Figura: Historias y tareas del Sprint 4 en el backlog de Jira</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/jira-board.jpg" alt="Sprint 4 board in Jira" width="100%">
+  <p><em>Figura: Tablero del Sprint 4 en Jira</em></p>
+</div>
+
+<table border="1" cellpadding="4" cellspacing="0">
+  <thead>
+    <tr><th colspan="8" style="text-align:center;">Sprint # 4</th></tr>
+    <tr><th colspan="2">User Story</th><th colspan="6">Work-Item / Task</th></tr>
+    <tr><th>Id</th><th>Title</th><th>Id</th><th>Title</th><th>Description</th><th>Estimation (Hours)</th><th>Assigned To</th><th>Status (To-do / In-Process / To-Review / Done)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td rowspan="2">US19</td><td rowspan="2">Conocer la propuesta de valor de BevTrace</td><td>T401</td><td>Agregar el call to action final y el menú móvil adaptable</td><td>Sección final con los botones "Try BevTrace" y "See plans", y menú móvil que cambia el color de sus letras según el fondo.</td><td>4h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td>T402</td><td>Agregar a Alvar, Giuseppe y Diego en la sección de equipo</td><td>Fotos, nombres y descripción de los nuevos integrantes en la Landing Page.</td><td>4h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td rowspan="1">US31</td><td rowspan="1">Consulta del catálogo de inventario</td><td>T403</td><td>Ordenar la tabla del catálogo por columna</td><td>Encabezados ordenables por lote, producto, zona, stock y vencimiento.</td><td>4h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td rowspan="2">US22</td><td rowspan="2">Registro de nueva cuenta de usuario</td><td>T404</td><td>Registrar usuarios con <code>POST /api/v1/users</code> en los Web Services</td><td>El registro pasa del recurso de autenticación al recurso de usuarios.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td>T405</td><td>Usar <code>POST /users</code> en el formulario de registro</td><td>La Frontend Web Application envía el registro al nuevo endpoint.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td rowspan="5">-</td><td rowspan="5">Refinamiento de los Web Services</td><td>T406</td><td>Renombrar las rutas a rutas semánticas y documentarlas en Swagger</td><td>Rutas como <code>/traceability-logs</code>, <code>/alert-rules</code> y <code>/device-models</code>, con guía de uso y respuestas de error documentadas.</td><td>8h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td>T407</td><td>Usar las rutas semánticas en la Frontend Web Application</td><td>Actualización de los endpoints que consume la aplicación Angular.</td><td>4h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td>T408</td><td>Agregar las facades ACL de analytics, incident y subscription</td><td>Facades para que otros bounded contexts consulten estos contextos sin acceder a sus repositorios.</td><td>6h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td>T409</td><td>Agregar el Maven Wrapper y configurar Lombok</td><td>Compilación del backend sin configuración previa y prueba de contexto con H2.</td><td>4h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td>T415</td><td>Corregir las respuestas de permisos y los textos de Swagger</td><td>Conceder un permiso y revocar el acceso responden 200, y se corrigen las descripciones de Swagger.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td rowspan="2">-</td><td rowspan="2">Documentación de la API y los repositorios</td><td>T416</td><td>Agregar la guía de uso de la API en Swagger</td><td>Guía separada en párrafos para que el código de una línea no se superponga con la siguiente.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td>T418</td><td>Completar los README de los repositorios</td><td>Enlaces desplegados, cuentas de prueba, planes de suscripción y equipo.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td rowspan="3">-</td><td rowspan="3">Actualización del framework y de la base de datos</td><td>T411</td><td>Actualizar el backend a Java 27 y Spring Boot 4.1.2</td><td>Actualización del runtime y de la configuración de compilación.</td><td>4h</td><td>Castillo, Mauricio</td><td>Done</td></tr>
+    <tr><td>T412</td><td>Actualizar el frontend a Angular 22</td><td>Actualización del framework y de las herramientas del proyecto Angular.</td><td>4h</td><td>Castillo, Mauricio</td><td>Done</td></tr>
+    <tr><td>T417</td><td>Corregir las foreign keys de la base de datos</td><td>Corrección de las claves foráneas en la base de datos MySQL de producción.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td rowspan="4">-</td><td rowspan="4">Interfaz de la Web Application y datos de demostración</td><td>T410</td><td>Alinear los íconos de los botones y el botón de posición del dispositivo</td><td>Íconos centrados en los botones de acción y secundarios.</td><td>4h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td>T413</td><td>Actualizar los integrantes del equipo en la home de la app</td><td>Fotos y nombres de los cinco integrantes en la home pública.</td><td>4h</td><td>Castillo, Mauricio</td><td>Done</td></tr>
+    <tr><td>T414</td><td>Usar el mismo footer de la landing en la home de la app</td><td>Columnas de producto, proyecto, contacto y legal, en inglés y español.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td>T419</td><td>Cargar datos de demostración para el video</td><td>Regla de alerta, discrepancia de inventario, despacho e incidencia para la navegación del producto.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td rowspan="2">-</td><td rowspan="2">Ajustes de la Landing Page</td><td>T420</td><td>Ajustar la landing con los 3 perfiles de persona</td><td>Presentar en la Landing Page los perfiles de los segmentos objetivo.</td><td>4h</td><td>-</td><td>To-do</td></tr>
+    <tr><td>T421</td><td>Cambiar el texto del botón Try BevTrace</td><td>Texto del botón principal según la observación del profesor.</td><td>4h</td><td>-</td><td>To-do</td></tr>
+  </tbody>
+</table>
