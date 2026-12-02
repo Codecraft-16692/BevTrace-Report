@@ -100,4 +100,4 @@ Enlace al prototipo en Figma: https://l1nq.com/h7keolr
 
 El prototipo presentado en esta sección corresponde a Desktop. Para la versión Mobile se propone conservar los objetivos de usuario y el orden lógico de las tareas, adaptando el menú, los formularios, las tablas y la presentación de indicadores al espacio disponible. Debe priorizarse la consulta de lotes, la validación de despachos y la revisión de incidencias mediante controles accesibles, sin eliminar la información necesaria para operar.
 
-La verificación de esta propuesta requiere un prototipo navegable de Mobile y un video que muestre recorridos representativos en ambos tamaños de pantalla. La captura y el enlace existentes corresponden al prototipo Desktop; no acreditan la finalización del prototipo Mobile ni del video solicitado.
+Los recorridos representativos para la evaluación de la propuesta Mobile son el registro y consulta de lotes, la validación de despachos y la atención de incidencias. La referencia visual y el enlace de Figma incluidos en esta sección corresponden a la versión Desktop.

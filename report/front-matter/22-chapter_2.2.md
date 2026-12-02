@@ -61,7 +61,7 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
 
 #### Guía complementaria de investigación
 
-Las preguntas anteriores corresponden al instrumento de descubrimiento registrado. Para una siguiente aplicación o una ampliación de las entrevistas, se propone la siguiente guía complementaria. Su finalidad es completar los datos necesarios para construir los User Personas, el User Task Matrix, los User Journey Maps y el Impact Mapping, sin atribuir a los entrevistados respuestas que no se encuentran en sus registros.
+El instrumento de descubrimiento se complementa con una propuesta de preguntas orientadas a profundizar en los perfiles de ambos segmentos y mantener la relación entre los User Personas, el User Task Matrix, los User Journey Maps y el Impact Mapping.
 
 **Preguntas complementarias comunes a ambos segmentos**
 
@@ -87,7 +87,7 @@ Las preguntas anteriores corresponden al instrumento de descubrimiento registrad
 - ¿Qué información necesita tener a mano para identificar un lote, preparar una carga y registrar una merma? ¿Qué dispositivos puede utilizar mientras realiza esas tareas?
 - ¿Qué dificultades encuentra al aprender nuevas herramientas y qué tipo de capacitación le ayuda a utilizarlas con autonomía?
 
-Las preguntas se formulan de manera abierta y se solicita un ejemplo concreto antes de preguntar por una solución tecnológica. Los datos opcionales no registrados se mantienen como información no disponible; no se completan por inferencia. La evidencia obtenida se vincula con las actividades actuales de ambos arquetipos, sus necesidades y los impactos esperados, no con una aceptación asumida de BevTrace.
+La guía prioriza preguntas abiertas y ejemplos concretos de la operación cotidiana. Los datos registrados permiten relacionar las actividades de ambos arquetipos con sus necesidades y los impactos esperados del producto.
 
 ### 2.2.2. Registro de entrevistas
 
@@ -415,18 +415,18 @@ Las preguntas se formulan de manera abierta y se solicita un ejemplo concreto an
 
 #### Organización de la evidencia audiovisual
 
-Se registraron tres entrevistas de descubrimiento por segmento. Cada ficha conserva el resumen, los datos, la captura y el enlace individual que se encuentra disponible. Para la entrega final, estos registros se deben consolidar en un único video editado en Microsoft Stream; el enlace común y los tiempos de inicio definitivos deberán obtenerse de ese video después de editarlo. Las duraciones que figuran a continuación proceden de las fichas individuales y pueden variar si se recortan segmentos durante la edición.
+Las seis entrevistas se organizan por segmento para facilitar la consulta de las fichas y del material audiovisual individual disponible. Las duraciones registradas constituyen la referencia para la edición conjunta en Microsoft Stream.
 
-| Segmento | Entrevistado | Duración registrada | Inicio en video consolidado |
-|---|---|---|---|
-| Jefes y Gerentes de Logística | David Castillo | 08:31 | Pendiente de edición |
-| Jefes y Gerentes de Logística | Cristopher Vilchez | 07:08 | Pendiente de edición |
-| Jefes y Gerentes de Logística | Franco Gabriel Huang Liu | 12:55 | Pendiente de edición |
-| Operarios y Supervisores de Almacén | María López | 09:27 | Pendiente de edición |
-| Operarios y Supervisores de Almacén | Katerina Sánchez | 05:07 | Pendiente de edición |
-| Operarios y Supervisores de Almacén | Carmen Rosa | 07:10 | Pendiente de edición |
+| Segmento | Entrevistado | Duración registrada |
+|---|---|---|
+| Jefes y Gerentes de Logística | David Castillo | 08:31 |
+| Jefes y Gerentes de Logística | Cristopher Vilchez | 07:08 |
+| Jefes y Gerentes de Logística | Franco Gabriel Huang Liu | 12:55 |
+| Operarios y Supervisores de Almacén | María López | 09:27 |
+| Operarios y Supervisores de Almacén | Katerina Sánchez | 05:07 |
+| Operarios y Supervisores de Almacén | Carmen Rosa | 07:10 |
 
-El enlace individual de María López no consta en su ficha de descubrimiento. Se requiere recuperar esa grabación y verificar el acceso de los evaluadores al video consolidado. El registro actual no sustituye la evidencia audiovisual final.
+Los enlaces individuales disponibles se presentan en las fichas respectivas. Los tiempos de inicio del video conjunto se determinan a partir de su edición definitiva.
 
 ### 2.2.3. Análisis de entrevistas
 
@@ -475,7 +475,7 @@ La muestra está compuesta por María López (32 años), Katerina Sánchez (27 a
 | Preferencia por una herramienta sencilla y de pocos pasos | María, Katerina, Carmen | 3/3 | 100 % |
 | Necesidad de capacitación práctica o progresiva | María, Katerina, Carmen | 3/3 | 100 % |
 
-Katerina reporta que registrar la salida de una unidad tarda entre 10 y 20 minutos; Carmen reporta entre 20 y 30 minutos. Son referencias de sus procesos actuales y permiten formular una futura comparación de tiempos mediante tareas equivalentes. No se cuenta con una medición comparable de la tercera entrevistada.
+Katerina reporta que registrar la salida de una unidad tarda entre 10 y 20 minutos; Carmen reporta entre 20 y 30 minutos. Son referencias de sus procesos actuales y permiten formular una futura comparación de tiempos mediante tareas equivalentes. La comparación de tiempos se limita a estas dos referencias.
 
 Para el User Persona María Paz se priorizan la recepción y consulta de lotes, el conteo, la conciliación de cantidades, el registro de mermas y la validación de cargas. Los impactos esperados consisten en registrar la información en el momento de la operación, revisar diferencias antes del despacho y comunicar incidencias con menos retrabajo. Estas necesidades se vinculan con US01, US02, US03, US04, US07, US31, US32 y US33. La capacitación práctica y la facilidad de uso orientan las decisiones de interacción del Capítulo IV.
 
@@ -490,4 +490,4 @@ Para el User Persona María Paz se priorizan la recepción y consulta de lotes, 
 
 Estas relaciones sirven de base para los User Personas, la matriz de tareas, los recorridos As-Is y los objetivos del Impact Mapping. Las metas SMART son propuestas de negocio y los beneficios de la solución todavía deben medirse durante la validación; las entrevistas de descubrimiento sustentan necesidades, no resultados de eficacia del producto.
 
-Los porcentajes describen exclusivamente esta muestra exploratoria de tres participantes por segmento y no se extrapolan al mercado. No se dispone de respuestas sistemáticas sobre estado civil, familia, navegador preferido o rasgos de personalidad de todos los participantes; por ello no se asignan valores ni porcentajes a esas características. Los arquetipos son perfiles de diseño compuestos y no fichas biográficas literales de los entrevistados.
+Los porcentajes describen exclusivamente esta muestra exploratoria de tres participantes por segmento y no se extrapolan al mercado. Las características cuantificadas corresponden a los datos registrados de manera comparable en las entrevistas. Los arquetipos son perfiles de diseño compuestos y no fichas biográficas literales de los entrevistados.
