@@ -21,7 +21,10 @@
 | Código     | Apellidos y Nombres                |
 |:-----------|:-----------------------------------|
 | u202113229 | Castillo Yataco, Mauricio Sebastian|
+| U202324461 | Lucas Córdova, Alvar               |
 | U202411222 | Ochoa Prado, Enrique Augusto       |
+| U20241E096 | Rojas Huaranga, Diego Rances       |
+| U20221C554 | Villanueva Rodríguez, Giuseppe Adrián |
 
 **Período:** 2026-20  
 **Fecha:** Noviembre 2026
