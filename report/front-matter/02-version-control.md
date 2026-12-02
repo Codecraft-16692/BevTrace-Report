@@ -3,6 +3,7 @@
 
 | Versión | Fecha | Autor | Descripción de modificación |
 | :--- | :--- | :--- | :--- |
+| 3.11.0 | 02/12/26 | AlvarLC | Capítulo I: revisión de Startup Profile, problemática, alcance, Lean UX y segmentos objetivo; README: índice navegable y referencias a las secciones vigentes. |
 | 3.10.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4: tareas T420 y T421 finalizadas, commits del 02/12/2026 y evidencias actualizadas de la Landing Page |
 | 3.9.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4.2: usuarios de GitHub de Alvar Lucas Córdova y Diego Rances Rojas Huaranga; Student Outcome: filas del TB2 para los cinco integrantes |
 | 3.8.1 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.2.5: enlace del video de navegación del Sprint 2 |
