@@ -4,7 +4,6 @@
 
 <p><strong>Product Backlog en Jira:</strong> <a href="https://acortar.link/3wP02w" target="_blank">https://acortar.link/3wP02w</a></p>
 
-<!-- Completar: captura del Product Backlog completo en Jira, guardar como report/assets/Chapter3/jira-product-backlog.png -->
 <p align="center">
   <img src="../assets/Chapter3/jira-product-backlog.png" alt="Product Backlog de BevTrace en Jira" width="100%">
 </p>
