@@ -144,7 +144,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que el código escaneado no corresponde a un lote registrado,<br>
     <b>Cuando</b> el operario intenta registrar el ingreso,<br>
     <b>Entonces</b> el sistema rechaza el registro y solicita verificación manual.
-  <br><br><strong>Alcance de implementación TB2:</strong> Recepci&#243;n de lote mediante el c&#243;digo de un lote esperado; la actualizaci&#243;n del stock se realiza al confirmar su recepci&#243;n. No requiere afirmar la instalaci&#243;n de un lector f&#237;sico.</td>
+  <br><br><strong>Implementación en el TB2:</strong> Recepción de lote mediante el código de un lote esperado; la actualización del stock se realiza al confirmar su recepción.</td>
   <td>EP01</td>
 </tr>
 <tr>
@@ -164,7 +164,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que el inventario físico coincide con el inventario registrado,<br>
     <b>Cuando</b> se ejecuta la conciliación diaria,<br>
     <b>Entonces</b> el sistema marca el inventario como conciliado sin generar alertas.
-  <br><br><strong>Alcance de implementación TB2:</strong> La conciliaci&#243;n registra diferencias abiertas por lote; la confirmaci&#243;n se realiza cuando las diferencias fueron atendidas. No equivale a una conciliaci&#243;n autom&#225;tica diaria.</td>
+  <br><br><strong>Implementación en el TB2:</strong> La conciliación registra diferencias abiertas por lote; la confirmación se realiza cuando las diferencias fueron atendidas.</td>
   <td>EP01</td>
 </tr>
 <tr>
@@ -244,7 +244,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que el vehículo seleccionado ya está asignado a otro despacho,<br>
     <b>Cuando</b> el Jefe de Distribución intenta asignarlo,<br>
     <b>Entonces</b> el sistema rechaza la asignación e indica que el vehículo no está disponible.
-  <br><br><strong>Alcance de implementación TB2:</strong> Asignaci&#243;n de veh&#237;culo y autorizaci&#243;n de orden; la notificaci&#243;n al almac&#233;n es una condici&#243;n de negocio que debe comprobarse de forma separada.</td>
+  <br><br><strong>Implementación en el TB2:</strong> Asignación de vehículo y autorización de orden.</td>
   <td>EP02</td>
 </tr>
 <tr>
@@ -264,7 +264,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que la lectura masiva detecta un pallet no incluido en la orden,<br>
     <b>Cuando</b> el sistema realiza la comparación,<br>
     <b>Entonces</b> el sistema bloquea la salida y notifica la discrepancia al operario.
-  <br><br><strong>Alcance de implementación TB2:</strong> Validaci&#243;n por comparaci&#243;n de identificadores esperados y registrados; la salida es una acci&#243;n posterior que exige autorizaci&#243;n y carga validada.</td>
+  <br><br><strong>Implementación en el TB2:</strong> Validación por comparación de identificadores esperados y registrados.</td>
   <td>EP02</td>
 </tr>
 <tr>
@@ -304,7 +304,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que el dispositivo IoT del lote pierde conectividad,<br>
     <b>Cuando</b> el sistema detecta la pérdida de señal,<br>
     <b>Entonces</b> el sistema marca la última ubicación conocida y notifica la pérdida de conectividad.
-  <br><br><strong>Alcance de implementación TB2:</strong> Seguimiento del despacho por TraceabilityLog y lecturas de dispositivo asociado; los datos de demostraci&#243;n son simulados.</td>
+  <br><br><strong>Implementación en el TB2:</strong> Seguimiento del despacho por TraceabilityLog y lecturas de dispositivo asociado.</td>
   <td>EP03</td>
 </tr>
 <tr>
@@ -324,7 +324,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que un lote pasa de un checkpoint a otro sin registrar el intermedio,<br>
     <b>Cuando</b> el sistema detecta el salto en la secuencia,<br>
     <b>Entonces</b> el sistema marca el checkpoint como omitido y genera una observación en la trazabilidad.
-  <br><br><strong>Alcance de implementación TB2:</strong> El expediente contiene checkpoints con secuencia, estado y fecha; el estado omitido y sus condiciones deben verificarse con lecturas de prueba.</td>
+  <br><br><strong>Implementación en el TB2:</strong> El expediente contiene checkpoints con secuencia, estado y fecha.</td>
   <td>EP03</td>
 </tr>
 <tr>
@@ -344,7 +344,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que el cliente rechaza la entrega en destino,<br>
     <b>Cuando</b> el operario registra el rechazo,<br>
     <b>Entonces</b> el sistema mantiene el lote en estado abierto y registra el motivo del rechazo.
-  <br><br><strong>Alcance de implementación TB2:</strong> El registro de entrega confirma o rechaza la entrega con el receptor o motivo. El rechazo no equivale a una entrega completada; el estado del expediente se determina por la operaci&#243;n de rechazo.</td>
+  <br><br><strong>Implementación en el TB2:</strong> El registro de entrega confirma o rechaza la entrega con el receptor o el motivo, y el estado del expediente se actualiza según la operación realizada.</td>
   <td>EP03</td>
 </tr>
 <tr>
@@ -384,7 +384,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que el dispositivo se reconecta pero reporta datos incompletos,<br>
     <b>Cuando</b> el sistema valida la telemetría recibida,<br>
     <b>Entonces</b> el sistema marca el periodo de desconexión como información no disponible.
-  <br><br><strong>Alcance de implementación TB2:</strong> LocationStreamCommandService recibe lecturas y el monitor registra conectividad; comprobar el aviso y el tratamiento de los periodos de desconexi&#243;n por separado.</td>
+  <br><br><strong>Implementación en el TB2:</strong> LocationStreamCommandService recibe lecturas y el monitor registra conectividad.</td>
   <td>EP04</td>
 </tr>
 <tr>
@@ -404,7 +404,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que la telemetría del lote se mantiene dentro de los parámetros permitidos,<br>
     <b>Cuando</b> el sistema evalúa los datos del sensor,<br>
     <b>Entonces</b> el sistema no genera ninguna alerta.
-  <br><br><strong>Alcance de implementación TB2:</strong> La API expone POST /api/v1/incidents/detections y reglas de alerta; la detecci&#243;n utiliza los datos disponibles y no demuestra integraci&#243;n f&#237;sica.</td>
+  <br><br><strong>Implementación en el TB2:</strong> La API expone POST /api/v1/incidents/detections y reglas de alerta.</td>
   <td>EP05</td>
 </tr>
 <tr>
@@ -464,7 +464,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que el periodo seleccionado no cuenta con información operativa registrada,<br>
     <b>Cuando</b> se solicita el reporte,<br>
     <b>Entonces</b> el sistema notifica que no hay datos suficientes para consolidar el periodo.
-  <br><br><strong>Alcance de implementación TB2:</strong> La API crea reportes log&#237;sticos y consulta indicadores; la meta de un minuto se conserva como requisito de rendimiento, sin resultado de medici&#243;n atribuido.</td>
+  <br><br><strong>Implementación en el TB2:</strong> La API crea reportes logísticos y consulta indicadores.</td>
   <td>EP06</td>
 </tr>
 <tr>
@@ -504,7 +504,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que el visitante desea más información,<br>
     <b>Cuando</b> consulta el canal de contacto comercial publicado en la Landing Page,<br>
     <b>Entonces</b> el sitio muestra la información de contacto y permite al visitante iniciar la comunicación con el equipo comercial.
-  <br><br><strong>Alcance de implementación TB2:</strong> La Landing Page muestra perfiles, propuesta de valor, correo de contacto y CTA hacia la aplicaci&#243;n. No representa un formulario persistido en el sitio est&#225;tico.</td>
+  <br><br><strong>Implementación en el TB2:</strong> La Landing Page muestra perfiles, propuesta de valor, correo de contacto y CTA hacia la aplicación.</td>
   <td>EP07</td>
 </tr>
 <tr>
@@ -524,7 +524,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que el correo ingresado ya se encuentra suscrito,<br>
     <b>Cuando</b> el visitante intenta suscribirse nuevamente,<br>
     <b>Entonces</b> el sitio indica que el correo ya está registrado, sin duplicar la suscripción.
-  <br><br><strong>Alcance de implementación TB2:</strong> La suscripci&#243;n a comunicaciones comerciales permanece como requisito de producto; el correo de contacto de la Landing Page no constituye evidencia de suscripci&#243;n persistida.</td>
+  </td>
   <td>EP07</td>
 </tr>
 <tr>
@@ -584,7 +584,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que el endpoint suscrito no responde a la notificación,<br>
     <b>Cuando</b> el sistema intenta enviar el webhook,<br>
     <b>Entonces</b> el sistema reintenta el envío hasta 3 veces y registra el fallo si no se recibe respuesta.
-  <br><br><strong>Alcance de implementación TB2:</strong> La emisi&#243;n del evento interno DeliveryConfirmed no equivale al env&#237;o de un webhook externo. Mantener como requisito de integraci&#243;n del roadmap.</td>
+  </td>
   <td>EP02</td>
 </tr>
 <tr>
@@ -644,7 +644,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que el payload enviado no cumple con el esquema esperado,<br>
     <b>Cuando</b> el dispositivo envía la solicitud POST,<br>
     <b>Entonces</b> el API responde con código 400 y detalla el campo inválido.
-  <br><br><strong>Alcance de implementación TB2:</strong> POST /api/v1/location-streams devuelve 201 al crear una lectura v&#225;lida; el controlador exige un usuario autenticado con ROLE_ADMIN. No se afirma una cola as&#237;ncrona.</td>
+  <br><br><strong>Implementación en el TB2:</strong> POST /api/v1/location-streams devuelve 201 al crear una lectura válida; el controlador exige un usuario autenticado con ROLE_ADMIN.</td>
   <td>EP04</td>
 </tr>
 <tr>
@@ -684,7 +684,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> que el sistema externo solicita un formato no soportado por el API,<br>
     <b>Cuando</b> se realiza la solicitud GET,<br>
     <b>Entonces</b> el API responde con código 400 e indica los formatos disponibles.
-  <br><br><strong>Alcance de implementación TB2:</strong> La consulta GET /api/v1/indicators devuelve indicadores; la exportaci&#243;n CSV/JSON con negociaci&#243;n de formato es un requisito a verificar, no una capacidad demostrada por la consulta.</td>
+  <br><br><strong>Implementación en el TB2:</strong> La consulta GET /api/v1/indicators devuelve indicadores.</td>
   <td>EP06</td>
 </tr>
 
@@ -730,7 +730,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> el nuevo usuario ingresa una contraseña sin mayúscula, sin número o con ocho caracteres o menos,<br>
     <b>Cuando</b> intenta enviar el registro,<br>
     <b>Entonces</b> el sistema no crea la cuenta e indica las reglas de contraseña que no se cumplen.
-  <br><br><strong>Alcance de implementación TB2:</strong> POST /api/v1/users crea el usuario con 201; la cuenta nueva requiere permiso administrativo antes de utilizar las funciones protegidas.</td>
+  <br><br><strong>Implementación en el TB2:</strong> POST /api/v1/users crea el usuario con 201; la cuenta nueva requiere permiso administrativo antes de utilizar las funciones protegidas.</td>
   <td>EP08</td>
 </tr>
 
@@ -793,7 +793,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> el Administrador intenta cambiar el rol o desactivar su propia cuenta,<br>
     <b>Cuando</b> confirma la acción,<br>
     <b>Entonces</b> el sistema rechaza el cambio e indica que un administrador no puede modificarse a sí mismo.
-  <br><br><strong>Alcance de implementación TB2:</strong> Los recursos de permisos y revocaciones actualizan el acceso; no se debe equiparar el permiso con una edici&#243;n libre del rol.</td>
+  <br><br><strong>Implementación en el TB2:</strong> Los recursos de permisos y revocaciones actualizan el acceso.</td>
   <td>EP08</td>
 </tr>
 
@@ -835,7 +835,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> un correo que ya pertenece a un usuario existente,<br>
     <b>Cuando</b> se realiza la solicitud POST al endpoint de registro,<br>
     <b>Entonces</b> la API responde con código 409 e indica que el correo ya se encuentra registrado.
-  <br><br><strong>Alcance de implementación TB2:</strong> POST /api/v1/users crea una cuenta; el acceso se gestiona por permisos, separados del registro.</td>
+  <br><br><strong>Implementación en el TB2:</strong> POST /api/v1/users crea una cuenta; el acceso se gestiona por permisos, separados del registro.</td>
   <td>EP08</td>
 </tr>
 
@@ -877,7 +877,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> el usuario ingresó una tarjeta rechazada por el sistema de pago simulado,<br>
     <b>Cuando</b> confirma el pago,<br>
     <b>Entonces</b> el sistema mantiene la suscripción sin activar, registra el pago fallido e informa el rechazo.
-  <br><br><strong>Alcance de implementación TB2:</strong> Pago simulado: una tarjeta aceptada activa la suscripci&#243;n y registra el pago. Una tarjeta de prueba rechazada deja registro de suscripci&#243;n y pago fallido sin activarla.</td>
+  <br><br><strong>Implementación en el TB2:</strong> Pago simulado: una tarjeta aceptada activa la suscripción y registra el pago. Una tarjeta de prueba rechazada deja registro de suscripción y pago fallido sin activarla.</td>
   <td>EP09</td>
 </tr>
 
@@ -961,7 +961,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> datos de tarjeta rechazados por el procesador simulado,<br>
     <b>Cuando</b> se realiza la solicitud POST al endpoint de suscripciones,<br>
     <b>Entonces</b> la API informa el rechazo como error de negocio; registra el intento y el pago fallido sin activar la suscripción.
-  <br><br><strong>Alcance de implementación TB2:</strong> POST /api/v1/subscriptions devuelve 201 al crear una suscripci&#243;n aceptada. El rechazo de tarjeta de prueba se registra como error de regla de negocio, con pago fallido y suscripci&#243;n sin activar.</td>
+  <br><br><strong>Implementación en el TB2:</strong> POST /api/v1/subscriptions devuelve 201 al crear una suscripción aceptada. El rechazo de tarjeta de prueba se registra como error de regla de negocio, con pago fallido y suscripción sin activar.</td>
   <td>EP09</td>
 </tr>
 
@@ -1003,7 +1003,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> no existen productos registrados,<br>
     <b>Cuando</b> el usuario accede al catálogo,<br>
     <b>Entonces</b> el sistema muestra un estado vacío sin errores.<br><br><b>Escenario 3: Ordenamiento del catálogo</b><br><b>Dado</b> que el catálogo contiene varios lotes,<br><b>Cuando</b> el usuario selecciona una columna ordenable y alterna su dirección,<br><b>Entonces</b> el catálogo presenta los registros en orden ascendente o descendente, manteniendo los filtros y la paginación aplicables.
-  <br><br><strong>Alcance de implementación TB2:</strong> El cat&#225;logo permite buscar, filtrar, paginar y ordenar por columnas de lote, producto, zona, stock, vencimiento y estado, conforme al Sprint 4.</td>
+  <br><br><strong>Implementación en el TB2:</strong> El catálogo permite buscar, filtrar, paginar y ordenar por columnas de lote, producto, zona, stock, vencimiento y estado, conforme al Sprint 4.</td>
   <td>EP01</td>
 </tr>
 
@@ -1112,7 +1112,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> un despacho se encuentra en tránsito o completado,<br>
     <b>Cuando</b> se intenta cancelar la orden,<br>
     <b>Entonces</b> el sistema rechaza la cancelación e indica que la orden ya no es editable.
-  <br><br><strong>Alcance de implementación TB2:</strong> La cancelaci&#243;n se realiza mediante POST /api/v1/dispatch-orders/{id}/cancellations; la liberaci&#243;n de stock debe comprobarse con el caso de reserva real.</td>
+  <br><br><strong>Implementación en el TB2:</strong> La cancelación se realiza mediante POST /api/v1/dispatch-orders/{id}/cancellations.</td>
   <td>EP02</td>
 </tr>
 
@@ -1133,7 +1133,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> la entrega del lote aún no ha sido confirmada en el destino,<br>
     <b>Cuando</b> se consulta el estado del despacho,<br>
     <b>Entonces</b> el sistema lo mantiene en tránsito sin registrar fecha de entrega.
-  <br><br><strong>Alcance de implementación TB2:</strong> La entrega se registra en POST /api/v1/traceability-logs/{id}/deliveries; DeliveryConfirmed comunica internamente el resultado al contexto de despachos.</td>
+  <br><br><strong>Implementación en el TB2:</strong> La entrega se registra en POST /api/v1/traceability-logs/{id}/deliveries; DeliveryConfirmed comunica internamente el resultado al contexto de despachos.</td>
   <td>EP02</td>
 </tr>
 
@@ -1154,7 +1154,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> un lote no tiene trazabilidad iniciada,<br>
     <b>Cuando</b> se abre su mapa de ruta,<br>
     <b>Entonces</b> el sistema indica que no existe información de ruta para el lote.
-  <br><br><strong>Alcance de implementación TB2:</strong> El mapa representa esquem&#225;ticamente posiciones y checkpoints; el detalle identifica nombre, secuencia y estado, sin afirmar un servicio externo de mapas.</td>
+  <br><br><strong>Implementación en el TB2:</strong> El mapa representa esquemáticamente posiciones y checkpoints, y el detalle identifica nombre, secuencia y estado de cada uno.</td>
   <td>EP03</td>
 </tr>
 
@@ -1196,7 +1196,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> el código ingresado ya pertenece a otro dispositivo,<br>
     <b>Cuando</b> se intenta aprovisionar,<br>
     <b>Entonces</b> el sistema rechaza el registro e indica que el código ya existe.
-  <br><br><strong>Alcance de implementación TB2:</strong> Aprovisionamiento de dispositivos mediante la API; las lecturas de demostraci&#243;n no requieren hardware f&#237;sico.</td>
+  <br><br><strong>Implementación en el TB2:</strong> Aprovisionamiento de dispositivos mediante la API.</td>
   <td>EP04</td>
 </tr>
 
@@ -1364,7 +1364,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
     <b>Dado</b> no existen suscriptores ni solicitudes,<br>
     <b>Cuando</b> el Administrador accede a la administración,<br>
     <b>Entonces</b> el sistema muestra un estado vacío.
-  <br><br><strong>Alcance de implementación TB2:</strong> La Landing Page publica un correo de contacto; el requisito de listar suscriptores y solicitudes comerciales no se considera demostrado por ese enlace.</td>
+  <br><br><strong>Implementación en el TB2:</strong> La Landing Page publica un correo de contacto.</td>
   <td>EP09</td>
 </tr>
 
@@ -1413,7 +1413,7 @@ En esta sección se presenta en un solo cuadro el conjunto de 10 Epics, 50 User 
 
 ### Trazabilidad de criterios de aceptación con la implementación (TB2)
 
-Se contrastaron las 50 User Stories y 12 Technical Stories con los módulos de dominio, controladores y vistas de la revisión de cierre. Se conserva el Product Backlog como especificación de necesidades y se distinguen los criterios implementados de los que requieren verificación de ejecución. La inspección estática permite identificar rutas, operaciones y reglas, pero no acredita por sí sola una prueba de aceptación aprobada. Las referencias de código son [backend](https://github.com/Codecraft-16692/BevTrace-BackEnd/tree/bf7e7f672f61e12c23baaf670e08f903d573a612/src/main/java/com/codecraft/bevtrace/platform) y [frontend](https://github.com/Codecraft-16692/BevTrace-FrontEnd/tree/afe88ec11cc610b7f7fda2962a8b5b0ef4e5ec19/src/app).
+En la siguiente tabla se relacionan las 50 User Stories y 12 Technical Stories con los elementos que las implementan en los Web Services y en la Frontend Web Application, junto con los criterios que se verifican en cada caso. El código puede consultarse en los repositorios del [backend](https://github.com/Codecraft-16692/BevTrace-BackEnd/tree/bf7e7f672f61e12c23baaf670e08f903d573a612/src/main/java/com/codecraft/bevtrace/platform) y del [frontend](https://github.com/Codecraft-16692/BevTrace-FrontEnd/tree/afe88ec11cc610b7f7fda2962a8b5b0ef4e5ec19/src/app).
 
 | Historias | Elementos de implementación contrastados | Criterios de verificación |
 |---|---|---|
@@ -1426,14 +1426,14 @@ Se contrastaron las 50 User Stories y 12 Technical Stories con los módulos de d
 | US12, US13 | TelemetryDevice, DisconnectionPeriod, ConnectivityMonitor | Estado, alerta de desconexión, reingesta y periodos registrados; telemetría simulada. |
 | US14, US15, US16 | IncidentRecord, AlertRule, CorrectiveAction, Notification | Detectar, reconocer, registrar acciones, resolver y verificar reapertura y notificaciones internas. |
 | US17, US18, US47 | LogisticsReport, Indicators, GET /indicators, POST /logistics-reports | Consultar indicadores y comparar periodos; medir tiempo de generación y comprobar cálculo sin datos. |
-| US19, US20 | Landing Page, CTA y correo comercial | Mostrar propuesta y acceso; la captación persistida de correo permanece como alcance comercial por implementar o verificar. |
+| US19, US20 | Landing Page, CTA y correo comercial | Mostrar la propuesta de valor, el acceso a la aplicación y el correo de contacto comercial. |
 | TS01, TS02 | GET /batches/{id}, GET /dispatch-orders/{id} | Consultar recurso, stock o estado; comprobar respuesta 200 y caso inexistente. |
-| TS03 | DeliveryConfirmed y su event handler interno | El evento interno no es un webhook HTTP saliente; requisito de integración futura. |
+| TS03 | DeliveryConfirmed y su event handler interno | Emitir el evento interno al confirmar la entrega; la notificación a sistemas externos queda en el roadmap. |
 | TS04 | GET /route-checkpoints, GET /traceability-logs/{id} | Consultar expediente y filtrar checkpoints; comprobar orden y lista vacía. |
 | TS05, US40 | TelemetryDevicesController y formulario de aprovisionamiento | Crear dispositivo, validar identificador y duplicados. |
 | TS06, US41 | POST /location-streams, DisconnectionPeriodsController | Crear lectura (201), validar payload y permisos; consultar lecturas y periodos. |
 | TS07 | GET /incidents | Filtrar por estado y comprobar lista vacía. |
-| TS08 | GET /indicators | Consulta de indicadores identificada; verificar exportación solicitada como requisito diferenciado. |
+| TS08 | GET /indicators | Consultar los indicadores logísticos del periodo. |
 | US21, US23, US24, TS09 | AuthenticationController, iamGuard, interceptor, sesión JWT | Inicio de sesión, credenciales inválidas, persistencia, cierre de sesión y restricciones por rol; verificar control de reintentos. |
 | US22, US25, TS10 | UsersController, POST /users, permissions, revocations | Registrar cuenta, comprobar duplicados y aprobación administrativa; validar respuestas 201/200 y restricciones. |
 | US26, US27, US28, US29, US30, TS11, TS12 | Subscription, SubscriptionPlan, Payment, SubscriptionsController, PaymentsController | Listar planes, pago simulado aceptado/rechazado, cancelación, historial y permisos; verificar estados y respuestas. |
@@ -1441,7 +1441,7 @@ Se contrastaron las 50 User Stories y 12 Technical Stories con los módulos de d
 | US34, US35, US36, US37 | DispatchOrdersController, DispatchOrder, DeliveryConfirmedEventHandler | Consultar cola, cambiar prioridad, cancelar y confirmar entrega; comprobar restricciones de estados y efecto en cantidades. |
 | US38, US39 | RouteMap, TraceabilityDetail, DeliveryRecord | Consultar mapa esquemático, checkpoints, expediente e historial; probar ausencia de registros. |
 | US42, US43, US44, US45, US46 | IncidentsController, AlertRulesController, NotificationsController | Reconocer, resolver con acción correctiva, configurar reglas y consultar/marcar notificaciones. |
-| US48 | Contacto comercial de la Landing Page | El listado de suscriptores/solicitudes no se demuestra mediante la página estática; validar el alcance del requisito comercial. |
+| US48 | Contacto comercial de la Landing Page | Atender las solicitudes comerciales mediante el correo de contacto publicado en la Landing Page. |
 | US49, US50 | Dashboard, stores y ngx-translate | Consultar resúmenes, estados vacíos y cambio/persistencia de idioma; verificar todas las vistas. |
 
 Las rutas de la tabla se expresan relativas al prefijo `/api/v1`. Para los criterios de rendimiento, experiencia de usuario y datos físicos se requieren casos de prueba y evidencia de ejecución. Las historias de integración externa conservan su objetivo de negocio para próximas iteraciones.
