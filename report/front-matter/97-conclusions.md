@@ -29,7 +29,7 @@
 ## Video About-the-Team.
 
 <p align="justify">
-El Video About-the-Team presenta al equipo CodeCraft y resume el proceso de trabajo realizado durante el desarrollo de BevTrace. Tras la introducción, cada uno de los cinco integrantes brinda su testimonio ante cámara, describiendo las actividades que realizó en el proyecto, el logro del Student Outcome del curso y las competencias que desarrolló. La versión publicada para el TB2 tiene una duración de 11:53 minutos.
+El Video About-the-Team presenta al equipo CodeCraft y resume el proceso de trabajo realizado durante el desarrollo de BevTrace. El equipo trabajó en cuatro sprints bajo Scrum, con el backlog gestionado en Jira y los repositorios organizados con GitFlow y Conventional Commits. Como resultado, el equipo construyó y desplegó la Landing Page bilingüe y la Frontend Web Application en Angular en Vercel, y los Web Services en Spring Boot en Railway, además de validar el producto con usuarios de ambos segmentos objetivo. Tras la introducción, cada uno de los cinco integrantes brinda su testimonio ante cámara, describiendo las actividades que realizó en el proyecto, el logro del Student Outcome del curso y las competencias que desarrolló. La versión publicada para el TB2 tiene una duración de 11:53 minutos.
 </p>
 
 | Sección | Inicio (hh:mm:ss) |
