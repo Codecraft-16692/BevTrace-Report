@@ -68,6 +68,12 @@ A continuación se presentan los registros detallados de las entrevistas semiest
 | E1 | Lorenzo Soto De la Cruz, 28 años, Gerente de Logística, Santiago de Surco <br> Fecha: 09/11/2026 <br> <br> <img src="../assets/Chapter5/entrevistalorenzo.png" alt="Interview 1 Screenshot" width="100%"> | Duración de video: 16:02 <br> [Enlace de entrevista](https://sl1nk.com/8vuc9ti) |
 
 **Resumen E1:** Lorenzo Soto De la Cruz, Gerente de Logística, revisó la Landing Page y la aplicación web de BevTrace. Su percepción general de la plataforma fue neutral.
+
+| N° de Entrevista | Datos del Entrevistado | Evidencia de Video |
+|:---:|:---|:---|
+| E2 | Mathias Romero Ruiz, 25 años, Gerente de Logística, Cercado de Lima <br> Fecha: 02/12/2026 <br> <br> <img src="../assets/Chapter5/entrevistamathias.png" alt="Interview 3 Screenshot" width="100%"> | Duración de video: 05:53 <br> [Enlace de entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e096_upc_edu_pe/IQApAyUEy5VWQ52Z66bQ79OYAaPPvZA8qzWgXQ47C8b2F0o?e=XmHPQF&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+
+**Resumen E2:** Mathias Romero Ruiz, Gerente de Logística en su empresa, analizo tanto el landing page como la aplicación web de BevTrace, de tal manera mostró una percepción favorable a plataforma, dando enfasis en la gestión operativa y la administración reunida en una misma interfaz clara y coherente.
  
 #### Entrevistados del segmento 2 (Operarios y Supervisores de Almacén)
  
@@ -76,6 +82,12 @@ A continuación se presentan los registros detallados de las entrevistas semiest
 | E1 | María López, 32 años, Operaria de almacén, Chorrillos <br> Fecha: 11/11/2026 <br> <br> <img src="../assets/Chapter5/EntrevistaOperador2.png" alt="Interview 2 Screenshot" width="100%"> | Duración de video: 18:04 <br>[Enlace de entrevista](https://l1nq.com/7nd4bqh) |
 
 **Resumen E1:** María López, operaria de almacén y también entrevistada en el Capítulo II, revisó la Landing Page y la aplicación web de BevTrace. Mostró una percepción favorable de la plataforma, en especial de las funcionalidades de distribución, asignación de lotes y registro de mermas.
+
+| N° de Entrevista | Datos del Entrevistado | Evidencia de Video |
+|:---:|:---|:---|
+| E2 | Anderson JeanPier Cabanillas del Águila, 22 años, Operario de almacén, San martin de Porres <br> Fecha: 02/12/2026 <br> <br> <img src="../assets/Chapter5/entrevistaanderson.png" alt="Interview 4 Screenshot" width="100%"> | Duración de video: 06:30 <br>[Enlace de entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e096_upc_edu_pe/IQCzmLzWNzPHSZrJI46VZOaZAcrfvcwo-lgMM9ZCRC1WQ_U?e=Up3PoZ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+
+**Resumen E2:** Anderson JeanPier Cabanillas del Águila, operario de almacen de su empresa, luego de analizar el landing page y la aplicación Web de BevTrace. Mostró una percepción muy a favor de la plataforma, en particular por el tener centralizado el control de stock, mermas, discrepancias, y facilitar el uso y trabajo. 
 
 ### 5.3.3. Evaluaciones según heurísticas
 
