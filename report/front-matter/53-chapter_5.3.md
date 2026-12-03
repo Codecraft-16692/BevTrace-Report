@@ -87,7 +87,7 @@ A continuación se presentan los registros detallados de las entrevistas semiest
 |:---:|:---|:---|
 | E2 | Anderson JeanPier Cabanillas del Águila, 22 años, Operario de almacén, San martin de Porres <br> Fecha: 02/12/2026 <br> <br> <img src="../assets/Chapter5/entrevistaanderson.png" alt="Interview 4 Screenshot" width="100%"> | Duración de video: 06:30 <br>[Enlace de entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e096_upc_edu_pe/IQCzmLzWNzPHSZrJI46VZOaZAcrfvcwo-lgMM9ZCRC1WQ_U?e=Up3PoZ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
-**Resumen E1:** Anderson JeanPier Cabanillas del Águila, operario de almacen, luego de analizar el landing page y la aplicación Web de BevTrace. Mostró una percepción muy a favor de la plataforma, en particular por el tener centralizado el control de stock, mermas, discrepancias, y facilitar el uso y trabajo. 
+**Resumen E2:** Anderson JeanPier Cabanillas del Águila, operario de almacen de su empresa, luego de analizar el landing page y la aplicación Web de BevTrace. Mostró una percepción muy a favor de la plataforma, en particular por el tener centralizado el control de stock, mermas, discrepancias, y facilitar el uso y trabajo. 
 
 ### 5.3.3. Evaluaciones según heurísticas
 
