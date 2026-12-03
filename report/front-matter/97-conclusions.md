@@ -41,10 +41,9 @@ El Video About-the-Team presenta al equipo CodeCraft y resume el proceso de trab
 | Testimonio de Villanueva Rodríguez, Giuseppe Adrián | 00:06:44 |
 | Testimonio de Ochoa Prado, Enrique Augusto | 00:10:11 |
 
-<!-- Completar: reemplazar report/assets/about-the-team.png por una captura del video del TB2 -->
 <div align="center">
-  <img src="../assets/about-the-team.png" alt="Video About-the-Team" width="90%">
-  <p><em>Figura: Video About-the-Team del equipo CodeCraft</em></p>
+  <img src="../assets/about-the-team-tb2.png" alt="Portada del video About-the-Team del TB2" width="90%">
+  <p><em>Figura: Portada del video About-the-Team del equipo CodeCraft</em></p>
 </div>
 
 | Plataforma | Enlace | Duración |
