@@ -71,7 +71,7 @@ A continuación se presentan los registros detallados de las entrevistas semiest
 
 | N° de Entrevista | Datos del Entrevistado | Evidencia de Video |
 |:---:|:---|:---|
-| E2 | Mathias Romero Ruiz, 25 años, Gerente de Logística, Cercado de Lima <br> Fecha: 02/12/2026 <br> <br> <img src="../assets/Chapter5/entrevistamathias.png" alt="Interview 3 Screenshot" width="100%"> | Duración de video: 05:53 <br> [Enlace de entrevista]((https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e096_upc_edu_pe/IQApAyUEy5VWQ52Z66bQ79OYAaPPvZA8qzWgXQ47C8b2F0o?e=XmHPQF&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)) |
+| E2 | Mathias Romero Ruiz, 25 años, Gerente de Logística, Cercado de Lima <br> Fecha: 02/12/2026 <br> <br> <img src="../assets/Chapter5/entrevistamathias.png" alt="Interview 3 Screenshot" width="100%"> | Duración de video: 05:53 <br> [Enlace de entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e096_upc_edu_pe/IQApAyUEy5VWQ52Z66bQ79OYAaPPvZA8qzWgXQ47C8b2F0o?e=XmHPQF&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 **Resumen E2:** Mathias Romero Ruiz, Gerente de Logística en su empresa, analizo tanto el landing page como la aplicación web de BevTrace, de tal manera mostró una percepción favorable a plataforma, dando enfasis en la gestión operativa y la administración reunida en una misma interfaz clara y coherente.
  
