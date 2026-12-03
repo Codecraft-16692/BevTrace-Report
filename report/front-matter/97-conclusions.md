@@ -29,26 +29,24 @@
 ## Video About-the-Team.
 
 <p align="justify">
-El Video About-the-Team presenta al equipo CodeCraft y el trabajo realizado en el desarrollo de BevTrace. El video inicia con una portada del equipo y escenas de operaciones de almacén que contextualizan el problema logístico que aborda el producto. A continuación, cada integrante brinda su testimonio ante cámara.
-</p>
-
-<p align="justify">
-Mauricio Castillo resume el concepto de BevTrace, describe sus aportes tanto en la Frontend Web Application como en los Web Services, y finaliza explicando lo que aprendió al desarrollar BevTrace y cómo lo ha implementado y lo seguirá implementando. Enrique Ochoa describe su trabajo en los bounded contexts de Telemetry y Traceability, en Angular y en Spring Boot, el despliegue de los Web Services en Railway, la documentación del Sprint 3 en el informe y las lecciones que preparó para el curso de Java; luego explica cómo el proyecto le permitió comunicarse de forma oral y escrita con distintas audiencias, y las competencias que desarrolló en diseño orientado al dominio, servicios RESTful con seguridad JWT, despliegue en la nube y trabajo colaborativo con GitFlow.
+El Video About-the-Team presenta al equipo CodeCraft y resume el proceso de trabajo realizado durante el desarrollo de BevTrace. El equipo trabajó en cuatro sprints bajo Scrum, con el backlog gestionado en Jira y los repositorios organizados con GitFlow y Conventional Commits. Como resultado, el equipo construyó y desplegó la Landing Page bilingüe y la Frontend Web Application en Angular en Vercel, y los Web Services en Spring Boot en Railway, además de validar el producto con usuarios de ambos segmentos objetivo. Tras la introducción, cada uno de los cinco integrantes brinda su testimonio ante cámara, describiendo las actividades que realizó en el proyecto, el logro del Student Outcome del curso y las competencias que desarrolló. La versión publicada para el TB2 tiene una duración de 11:53 minutos.
 </p>
 
 | Sección | Inicio (hh:mm:ss) |
 |:---|:---:|
-| Introducción | 00:00:07 |
-| Testimonio de Castillo Yataco, Mauricio Sebastian | 00:00:30 |
-| Testimonio de Ochoa Prado, Enrique Augusto | 00:01:25 |
-| Cierre | 00:02:39 |
+| Introducción | 00:00:00 |
+| Testimonio de Castillo Yataco, Mauricio Sebastian | 00:01:10 |
+| Testimonio de Rojas Huaranga, Diego Rances | 00:03:40 |
+| Testimonio de Lucas Córdova, Alvar | 00:05:57 |
+| Testimonio de Villanueva Rodríguez, Giuseppe Adrián | 00:06:44 |
+| Testimonio de Ochoa Prado, Enrique Augusto | 00:10:11 |
 
 <div align="center">
-  <img src="../assets/about-the-team.png" alt="Video About-the-Team" width="90%">
-  <p><em>Figura: Video About-the-Team del equipo CodeCraft</em></p>
+  <img src="../assets/about-the-team-tb2.png" alt="Portada del video About-the-Team del TB2" width="90%">
+  <p><em>Figura: Portada del video About-the-Team del equipo CodeCraft</em></p>
 </div>
 
 | Plataforma | Enlace | Duración |
 |:---|:---|:---:|
-| Microsoft Stream | [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411222_upc_edu_pe/IQCLLyXpAWxoQ7I5Sm77bKbzAamY75xbwK79PrkNYgiEvtw?e=Zfh0AS) | 2:51 |
-| YouTube, incrustado en la Landing Page | [Ver video en YouTube](https://youtu.be/MKmzsqJC4GI) | 2:51 |
+| Microsoft Stream | [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411222_upc_edu_pe/IQDmy39gplkgRoX30M05pYdiAYw6ptZroA1dNJ442afflXc?e=MvJvDG) | 11:53 |
+| YouTube, incrustado en la Landing Page | [Ver video en YouTube](https://youtu.be/g8J89FEoFGA) | 11:53 |
