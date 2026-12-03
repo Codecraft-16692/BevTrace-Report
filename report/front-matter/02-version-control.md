@@ -62,3 +62,4 @@
 | 3.18.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Video About-the-Team: versión del TB2 con resumen del proceso de trabajo, secuencia de testimonios, portada y enlaces de Microsoft Stream y YouTube |
 | 3.19.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 5.2.4.3: enlace del tablero del Sprint 4 en Jira; Sección 4.7: alineación con los ocho Bounded Contexts; Student Outcome, 1.2, 2.1, 2.5, 3.1, 5.3 y conclusiones: redacción directa de aportes, implementación y hallazgos |
 | 3.20.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Sección 3.3: captura del Product Backlog en Jira; Sección 5.1: versiones de Java 27 y Spring Boot 4.1.2 de los Web Services |
+| 3.21.0 | 02/12/26 | Ochoa Prado, Enrique Augusto | Anexo A: enlace del video de exposición del TB2 |
