@@ -65,8 +65,8 @@ La separación de contenido, estilos, comportamiento y recursos permitió manten
 El recorrido recuperable a partir de la versión histórica comienza con la presentación de BevTrace, continúa por la explicación del problema y la propuesta de solución, muestra los módulos previstos y los segmentos a los que se dirige el producto, y finaliza en las secciones de equipo y llamado a la acción. Los enlaces internos y controles de idioma incluidos en el código permiten identificar las rutas de navegación previstas. Para reproducir esta versión se puede clonar el repositorio, seleccionar el commit 356c0d6a y abrir el archivo index.html mediante un servidor web estático local. El recorrido descrito corresponde a la navegación prevista en esta versión del sitio.
 
 <div align="center">
-  <img src="../assets/Chapter5/sprint1/landing-historical-reconstruction.png" alt="Vista de la versión inicial de la Landing Page en el commit 356c0d6a" width="90%">
-  <p><em>Figura: vista de la versión histórica de la Landing Page (356c0d6a), obtenida al ejecutar el código el 02/12/2026.</em></p>
+  <img src="../assets/Chapter5/sprint1/landing-historical-reconstruction.png" alt="Landing Page del Sprint 1" width="90%">
+  <p><em>Figura: Landing Page del Sprint 1</em></p>
 </div>
 
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
@@ -1723,6 +1723,8 @@ En esta sección se presenta la matriz <strong>Leadership-and-Collaboration (LAC
 <p align="justify">
 El Sprint Backlog 4 reúne las User Stories del Product Backlog definido en el Capítulo III que se atendieron en este sprint, junto con las tareas técnicas que surgieron de las observaciones del profesor. Siguiendo la observación del AV2, cada historia se descompuso en tareas estimadas entre 4 y 8 horas, y el avance se registró en Jira con los estados To Do, In Process, To Review y Done.
 </p>
+
+<p><strong>Tablero del Sprint 4 en Jira:</strong> <a href="https://acortar.link/3wP02w" target="_blank">https://acortar.link/3wP02w</a></p>
 
 <div align="center">
   <img src="../assets/Chapter5/sprint4/jira-backlog.png" alt="Sprint 4 backlog in Jira" width="100%">
