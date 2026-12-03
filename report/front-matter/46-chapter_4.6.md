@@ -1,11 +1,13 @@
 ## 4.6. Domain-Driven Software Architecture.
 
+En esta sección se parte de lo obtenido en el Big Picture Event Storming para profundizar en el dominio de BevTrace desde la perspectiva de Domain-Driven Design. Primero se presenta el Design-Level Event Storming, con el que se identificaron los Commands, Policies, Read Models, sistemas externos, Aggregates y Bounded Contexts. Luego se presenta la arquitectura de software con C4 Model en sus niveles de contexto, contenedores y componentes.
+
 ### 4.6.1. Design-Level Event Storming.
 
 Para identificar los eventos de dominio, es recomendable realizar una sesión de Event Storming. Esta técnica permite visualizar y comprender el flujo de eventos dentro del dominio, facilitando la identificación de los *Bounded Contexts*.
 El desarrollo del proceso del Domain-Driven Design se realizó en la aplicación Miro: [https://sl1nk.com/17uavc5]
 
-### Paso 1: Timelines
+#### Paso 1: Timelines
 
 Posteriormente, organizamos los eventos en líneas de tiempo para visualizar el flujo de interacciones y secuencias entre eventos de negocio. Se identificaron los siguientes 6 flujos principales (Bounded Contexts):
 
@@ -107,7 +109,7 @@ En este paso identificamos los Aggregates, que representan los objetos de domini
 
 #### Paso 7: Bounded Contexts
 
-Finalmente, definimos los Bounded Contexts que agrupan los flujos relacionados en contextos delimitados con responsabilidades claras. Tras la abstracción de la arquitectura, se definieron un total de 6 contextos independientes:
+El Design-Level Event Storming inicial delimitó seis contextos vinculados al núcleo de la operación logística. Estas áreas representan el modelo de descubrimiento que se ilustra en las figuras siguientes. Estos son los seis contextos del modelado inicial:
 
 | Bounded Context | Descripción de Componentes Clave |
 |-----------------|----------------------------------|
@@ -124,6 +126,25 @@ Finalmente, definimos los Bounded Contexts que agrupan los flujos relacionados e
 <img src="../assets/Chapter4/event64.png" alt="Bounded Context Commands" width="80%"/>
 <img src="../assets/Chapter4/event65.png" alt="Bounded Context Commands" width="80%"/>
 <img src="../assets/Chapter4/event66.png" alt="Bounded Context Commands" width="80%"/>
+
+#### Evolución del modelo de dominio en la implementación
+
+Las seis áreas logísticas identificadas en el Event Storming constituyeron la primera división del problema. Durante la implementación se separaron las responsabilidades de identidad, autorización y contratación del servicio de las operaciones propias de distribución. De esta manera se consolidaron ocho Bounded Contexts funcionales, presentes en los módulos del backend y del frontend. IAM y Subscription no sustituyen ni duplican los seis contextos originales: resuelven necesidades distintas de acceso y de relación comercial.
+
+| Bounded Context | Responsabilidad y elementos del modelo implementado | Colaboración con otros contextos |
+|---|---|---|
+| Inventory Management (`inventory`) | Gestiona productos, lotes, zonas, disponibilidad, mermas y conciliaciones. `Product`, `ProductBatch`, `WasteRecord`, `InventoryReconciliation`, `InventoryDiscrepancy`. | Proporciona disponibilidad de lotes y datos para despachos e indicadores. |
+| Dispatch Management (`dispatch`) | Programa y controla órdenes de despacho, vehículos, destinos, asignación y validación de carga. `DispatchOrder`, `CargoAssignment`, `TransportVehicle`, `Driver`, `DeliveryDestination`. | Utiliza información de inventario y recibe el resultado de entrega mediante eventos internos. |
+| Product Traceability (`traceability`) | Mantiene el expediente del despacho, recorrido, checkpoints y resultado de entrega. `TraceabilityLog`, `RouteCheckpoint`, `DeliveryRecord`. | Se relaciona con despachos y con lecturas de dispositivos; publica `DeliveryConfirmed`. |
+| IoT Telemetry (`telemetry`) | Registra dispositivos, lecturas de ubicación, velocidad y temperatura, y periodos de desconexión. `TelemetryDevice`, `LocationStream`, `DisconnectionPeriod`, `DeviceModel`. | Las lecturas alimentan el seguimiento; la demostración usa datos simulados. |
+| Incident & Alert Management (`incident`) | Administra incidencias, reglas, acciones correctivas y avisos internos. `IncidentRecord`, `AlertRule`, `CorrectiveAction`, `Notification`. | Evalúa condiciones operativas y registra la atención a anomalías. |
+| Operations Analytics (`analytics`) | Consolida reportes e indicadores del desempeño logístico. `LogisticsReport`, `Indicators`, `KpiMetric`. | Consume información operativa de los contextos responsables de sus respectivos datos. |
+| Identity and Access Management (`iam`) | Administra identidad, roles, autenticación y permisos. `User`, `Role`, recursos de registro y autorización. | Permite identificar a los actores y restringir operaciones según sus permisos. |
+| Subscription Management (`subscription`) | Gestiona planes, suscripciones, pagos simulados, cancelaciones e historial de facturación. `Subscription`, `SubscriptionPlan`, `Payment`. | Identifica al cliente registrado y mantiene separadas las reglas comerciales de las reglas logísticas. |
+
+El módulo `shared` proporciona elementos técnicos reutilizables: clase base de agregados, resultados de aplicación, transformación de respuestas y soporte transversal. Su existencia como paquete no lo convierte automáticamente en un noveno Bounded Context del negocio. En el frontend también centraliza elementos comunes de presentación e infraestructura. La arquitectura de backend se organiza por contextos con capas domain, application, infrastructure e interfaces; el frontend utiliza domain, application, infrastructure y presentation. Los adaptadores de persistencia separan los modelos de dominio de las entidades JPA, y las ACL Facades y eventos internos facilitan la colaboración entre contextos. La clase base de agregados utiliza Spring Data Commons para registrar eventos, sin mezclar directamente el dominio con las entidades de persistencia JPA.
+
+La separación de IAM y Subscription se aprecia en el árbol de código, los recursos REST y los diagramas de base de datos de la sección 4.8. Las figuras de los seis contextos originales representan el descubrimiento logístico y no se presentan como diagramas nuevos de IAM y Subscription. Referencias: [backend](https://github.com/Codecraft-16692/BevTrace-BackEnd/tree/bf7e7f672f61e12c23baaf670e08f903d573a612/src/main/java/com/codecraft/bevtrace/platform), [frontend](https://github.com/Codecraft-16692/BevTrace-FrontEnd/tree/afe88ec11cc610b7f7fda2962a8b5b0ef4e5ec19/src/app), [ACL Facades](https://github.com/Codecraft-16692/BevTrace-BackEnd/commit/f39c7f3a) y Evans (2003).
 
 ## 4.6.2. Software Architecture Context Diagram
 

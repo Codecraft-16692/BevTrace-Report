@@ -65,17 +65,29 @@ A continuación se presentan los registros detallados de las entrevistas semiest
  
 | N° de Entrevista | Datos del Entrevistado | Evidencia de Video |
 |:---:|:---|:---|
-| E1 | Lorenzo Soto De la Cruz, 28 años, Gerente de Logística, Santiago de Surco <br> Fecha: 09/11/2026 <br> <br> <img src="../assets/Chapter5/entrevistalorenzo.png" alt="Interview 1 Screenshot" width="100%"> | Duración de video: 16:02 <br> [Enlace de entrevista](https://1drv.ms/v/c/bb1bb7d896cb1613/IQDiY4PUkCaGQ5prhe8CBrm4AaILpoHuvxOBMd0MtBMtqzU?e=PE974F) |
+| E1 | Lorenzo Soto De la Cruz, 28 años, Gerente de Logística, Santiago de Surco <br> Fecha: 09/11/2026 <br> <br> <img src="../assets/Chapter5/entrevistalorenzo.png" alt="Interview 1 Screenshot" width="100%"> | Duración de video: 16:02 <br> [Enlace de entrevista](https://sl1nk.com/8vuc9ti) |
 
 **Resumen E1:** Lorenzo Soto De la Cruz, Gerente de Logística, revisó la Landing Page y la aplicación web de BevTrace. Su percepción general de la plataforma fue neutral.
+
+| N° de Entrevista | Datos del Entrevistado | Evidencia de Video |
+|:---:|:---|:---|
+| E2 | Mathias Romero Ruiz, 25 años, Gerente de Logística, Cercado de Lima <br> Fecha: 02/12/2026 <br> <br> <img src="../assets/Chapter5/entrevistamathias.png" alt="Interview 3 Screenshot" width="100%"> | Duración de video: 05:53 <br> [Enlace de entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e096_upc_edu_pe/IQApAyUEy5VWQ52Z66bQ79OYAaPPvZA8qzWgXQ47C8b2F0o?e=XmHPQF&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+
+**Resumen E2:** Mathias Romero Ruiz, Gerente de Logística en su empresa, analizo tanto el landing page como la aplicación web de BevTrace, de tal manera mostró una percepción favorable a plataforma, dando enfasis en la gestión operativa y la administración reunida en una misma interfaz clara y coherente.
  
 #### Entrevistados del segmento 2 (Operarios y Supervisores de Almacén)
  
 | N° de Entrevista | Datos del Entrevistado | Evidencia de Video |
 |:---:|:---|:---|
-| E1 | María López, 32 años, Operaria de almacén, Chorrillos <br> Fecha: 11/11/2026 <br> <br> <img src="../assets/Chapter5/EntrevistaOperador2.png" alt="Interview 2 Screenshot" width="100%"> | Duración de video: 18:04 <br>[Enlace de entrevista](https://1drv.ms/v/c/bb1bb7d896cb1613/IQAhhWqtlsSVQ6owmpUTqNLPAVbU9gzV2gtHdNzNSaEMHDQ?e=4rCEQi) |
+| E1 | María López, 32 años, Operaria de almacén, Chorrillos <br> Fecha: 11/11/2026 <br> <br> <img src="../assets/Chapter5/EntrevistaOperador2.png" alt="Interview 2 Screenshot" width="100%"> | Duración de video: 18:04 <br>[Enlace de entrevista](https://l1nq.com/7nd4bqh) |
 
 **Resumen E1:** María López, operaria de almacén y también entrevistada en el Capítulo II, revisó la Landing Page y la aplicación web de BevTrace. Mostró una percepción favorable de la plataforma, en especial de las funcionalidades de distribución, asignación de lotes y registro de mermas.
+
+| N° de Entrevista | Datos del Entrevistado | Evidencia de Video |
+|:---:|:---|:---|
+| E2 | Anderson JeanPier Cabanillas del Águila, 22 años, Operario de almacén, San martin de Porres <br> Fecha: 02/12/2026 <br> <br> <img src="../assets/Chapter5/entrevistaanderson.png" alt="Interview 4 Screenshot" width="100%"> | Duración de video: 06:30 <br>[Enlace de entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e096_upc_edu_pe/IQCzmLzWNzPHSZrJI46VZOaZAcrfvcwo-lgMM9ZCRC1WQ_U?e=Up3PoZ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+
+**Resumen E2:** Anderson JeanPier Cabanillas del Águila, operario de almacen de su empresa, luego de analizar el landing page y la aplicación Web de BevTrace. Mostró una percepción muy a favor de la plataforma, en particular por el tener centralizado el control de stock, mermas, discrepancias, y facilitar el uso y trabajo. 
 
 ### 5.3.3. Evaluaciones según heurísticas
 
@@ -192,3 +204,19 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 * **Evidencia:** Figura "Inventory — Registro de mermas y alertas de discrepancia", sección 5.2.2.5.
 * **Recomendación:**
   Mostrar código y producto juntos en la tabla y en el selector ("LT-2609-003 · Gaseosa Cola 1.5 L"), y permitir buscar el lote por nombre de producto además de por código.
+
+#### Revisión de hallazgos al cierre del Sprint 4
+
+Al cierre del Sprint 4, el equipo revisó en la Frontend Web Application desplegada el estado de los cinco hallazgos de la evaluación heurística, aplicando las heurísticas de Nielsen y los criterios de accesibilidad WCAG 2.2. Se conserva la severidad original de cada hallazgo para mantener la trazabilidad de la evaluación.
+
+| # | Hallazgo previo | Situación al cierre del Sprint 4 | Acción recomendada |
+|---|---|---|---|
+| 1 | Identificación de lotes con discrepancia (3) | **Mejora parcial.** La pantalla de conciliación muestra una tabla de discrepancias con el código de lote, sus datos y su estado, y permite registrar notas de resolución. El aviso superior todavía indica solo el número de discrepancias abiertas. | Conectar el aviso con la tabla de diferencias, señalar de forma explícita el lote afectado y bloquear el cierre mientras existan diferencias abiertas. |
+| 2 | Visibilidad del plan vigente (3) | **Continúa.** La pantalla de planes muestra las tarjetas de suscripción con la opción de elegir, pero no identifica cuál es el plan contratado. La plataforma evita crear una segunda suscripción activa. | Indicar el plan vigente y su fecha de renovación, deshabilitar la acción redundante y explicar las condiciones de cambio. |
+| 3 | Duración sin señal en minutos (2) | **Continúa.** El panel de dispositivos sigue mostrando el tiempo sin señal en minutos acumulados. | Mostrar días, horas y minutos según la magnitud, junto con el instante de la última señal. |
+| 4 | Estados de checkpoints dependientes del color (2) | **Mejora parcial.** El mapa de ruta incorpora una leyenda con texto y el detalle de trazabilidad muestra el nombre, la secuencia, el estado y la hora de cada checkpoint. Los puntos del mapa aún se distinguen principalmente por color. | Añadir símbolos o etiquetas a los puntos del mapa y comprobar el contraste y el uso no exclusivo del color, según WCAG 2.2. |
+| 5 | Identificación de mermas solo por código (2) | **Mejora parcial.** El selector de lotes del registro de mermas muestra el código, el nombre del producto y la cantidad disponible, pero el historial todavía muestra solo el código del lote. | Incorporar el nombre del producto en el historial y permitir buscar el lote sin memorizar códigos. |
+
+**Mejoras transversales del Sprint 4.** El catálogo de inventario incorpora ordenamiento por columnas, búsqueda y paginación, lo que facilita localizar la información y mejora la eficiencia de uso. También se actualizaron el registro de usuarios, la navegación comercial y los enlaces legales, en línea con las heurísticas de visibilidad, consistencia y control del usuario. La próxima sesión de validación registrará el resultado de cada tarea con los usuarios.
+
+Referencias metodológicas: Nielsen (1994), Nielsen Norman Group, W3C (2023), WCAG 2.2 y criterio 1.4.1.

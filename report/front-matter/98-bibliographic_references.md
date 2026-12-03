@@ -1,31 +1,44 @@
 ## Bibliographic References
 
-- Angular. (s. f.). *Angular: The modern web developer's platform*. https://angular.dev/
 - Angular Material. (s. f.). *Angular Material: Modern UI components for Angular*. https://material.angular.dev/
+- Angular. (s. f.). *Angular: The modern web developer's platform*. https://angular.dev/
 - Apache Software Foundation. (s. f.). *Apache Maven*. https://maven.apache.org/
 - Atlassian. (s. f.). *Jira: Issue & project tracking software*. https://www.atlassian.com/software/jira
 - Brandolini, A. (2018). *Introducing EventStorming: An act of deliberate collective learning*. Leanpub. https://leanpub.com/introducing_eventstorming
-- Brown, S. (s. f.). *The C4 Model for visualising software architecture*. https://c4model.com/
 - Brown, S. (s. f.). *Structurizr DSL*. https://docs.structurizr.com/dsl/
+- Brown, S. (s. f.). *The C4 Model for visualising software architecture*. https://c4model.com/
 - Chart.js. (s. f.). *Chart.js: Open source HTML5 charts*. https://www.chartjs.org/
+- Codecraft. (2026). *BevTrace backend* [Código fuente]. GitHub. https://github.com/Codecraft-16692/BevTrace-BackEnd/tree/bf7e7f672f61e12c23baaf670e08f903d573a612
+- Codecraft. (2026). *BevTrace frontend* [Código fuente]. GitHub. https://github.com/Codecraft-16692/BevTrace-FrontEnd/tree/afe88ec11cc610b7f7fda2962a8b5b0ef4e5ec19
+- Codecraft. (2026). *BevTrace Landing Page* [Código fuente]. GitHub. https://github.com/Codecraft-16692/BevTrace-LandingPage/tree/ced400c9d5b5333d47ef58410f901d6315459801
+- Codecraft. (2026). *BevTrace Project Report, PR #47* [Informe y registro de cambios]. GitHub. https://github.com/Codecraft-16692/BevTrace-Report/pull/47
 - Conventional Commits. (s. f.). *Conventional Commits 1.0.0*. https://www.conventionalcommits.org/
 - Docker. (s. f.). *Docker documentation*. https://docs.docker.com/
 - Driessen, V. (2010). *A successful Git branching model*. https://nvie.com/posts/a-successful-git-branching-model/
 - Evans, E. (2003). *Domain-Driven Design: Tackling complexity in the heart of software*. Addison-Wesley.
+- Food and Agriculture Organization of the United Nations. (s. f.). *FLW database user guide*. https://www.fao.org/platform-food-loss-waste/flw-data/user-guide/en
+- Food and Agriculture Organization of the United Nations. (s. f.). *Food loss measurement*. https://www.fao.org/platform-food-loss-waste/food-loss/food-loss-measurement/en
 - GitHub. (s. f.). *GitHub: Where the world builds software*. https://github.com/
 - Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3rd ed.). O'Reilly Media. https://www.oreilly.com/library/view/lean-ux-3rd/9781492049588/
+- GS1. (s. f.). *What is the GS1 Traceability Standard?* https://support.gs1.org/support/solutions/articles/43000734535-what-is-the-gs1-traceability-standard-
+- GS1. (s. f.). *What is the scope of the GS1 Global Traceability Standard?* https://support.gs1.org/support/solutions/articles/43000734523-what-is-the-scope-of-the-gs1-global-traceability-standard-
 - JJWT. (s. f.). *JJWT: JSON Web Token for Java and Android*. https://github.com/jwtk/jjwt
 - JSON Server. (s. f.). *json-server: Get a full fake REST API with zero coding*. https://github.com/typicode/json-server
 - Markdown Guide. (s. f.). *The Markdown Guide*. https://www.markdownguide.org/
 - Microsoft. (s. f.). *TypeScript documentation*. https://www.typescriptlang.org/docs/
 - Miro. (s. f.). *Miro: The visual workspace for innovation*. https://miro.com/
 - NGX Translate. (s. f.). *@ngx-translate/core: Internationalization for Angular*. https://github.com/ngx-translate/core
+- Nielsen Norman Group. (s. f.). *How to conduct a heuristic evaluation*. https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/
+- Nielsen, J. (1994). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
 - Oracle. (s. f.). *MySQL documentation*. https://dev.mysql.com/doc/
 - PlantUML. (s. f.). *PlantUML: Open-source tool for drawing UML diagrams*. https://plantuml.com/
 - Preston-Werner, T. (2013). *Semantic Versioning 2.0.0*. https://semver.org/
 - Project Lombok. (s. f.). *Project Lombok*. https://projectlombok.org/
 - Railway. (s. f.). *Railway documentation*. https://docs.railway.com/
 - ReactiveX. (s. f.). *RxJS: Reactive extensions library for JavaScript*. https://rxjs.dev/
+- SAP. (s. f.). *Differentiating the SAP solutions for warehouse management*. SAP Learning. https://learning.sap.com/courses/processes-in-sap-s-4hana-ewm/differentiating-the-sap-solutions-for-warehouse-management
+- SAP. (s. f.). *Extended Warehouse Management (EWM)*. SAP Help Portal. https://help.sap.com/docs/PRODUCT_ID/9832125c23154a179bfa1784cdc9577a/4ecb88b8b2422afee10000000a42189e.html
+- SAP. (s. f.). *Extended Warehouse Management overview*. SAP Help Portal. https://help.sap.com/docs/r/9001f55ef4e84a3ba27538db204abb34/2505/en-US/61de93e36aae4a3a90b3c18eb292e2e1.html
 - Schwaber, K., & Sutherland, J. (2020). *The Scrum Guide: The definitive guide to Scrum*. https://scrumguides.org/
 - Spring. (s. f.). *Spring Boot*. https://spring.io/projects/spring-boot
 - Spring. (s. f.). *Spring Data JPA*. https://spring.io/projects/spring-data-jpa
@@ -34,3 +47,12 @@
 - Structurizr. (s. f.). *Structurizr: Software architecture visualisation*. https://structurizr.com/
 - UXPressia. (s. f.). *UXPressia: User persona, journey map and impact map tool*. https://uxpressia.com/
 - Vercel. (s. f.). *Vercel: The frontend cloud*. https://vercel.com/
+- Verial Soft. (s. f.). *Distribución mayorista*. https://www.verial.es/Soluciones-Complementarias/Distribuci%C3%B3n-mayorista.html
+- Verial Soft. (s. f.). *Gestión bebidas y alimentación*. https://verial.es/Soluciones-Complementarias/Gesti%C3%B3n-bebidas-y-alimentaci%C3%B3n.html
+- Verial Soft. (s. f.). *Gestión comercial*. https://www.verial.es/Soluciones-Principales/Gesti%C3%B3n-comercial.html
+- Webfleet. (s. f.). *Cadena de frío*. https://www.webfleet.com/es_es/webfleet/solutions/cold-chain/
+- Webfleet. (s. f.). *Fleet management*. https://www.webfleet.com/en_us/webfleet/fleet-management/
+- Webfleet. (s. f.). *Vehicle tracking*. https://www.webfleet.com/en_us/webfleet/fleet-management/vehicle-tracking/
+- World Wide Web Consortium. (2023). *Web Content Accessibility Guidelines (WCAG) 2.2*. https://www.w3.org/TR/2023/REC-WCAG22-20231005/
+- World Wide Web Consortium. (s. f.). *Designing for web accessibility*. https://www.w3.org/WAI/tips/designing/
+- World Wide Web Consortium. (s. f.). *Understanding Success Criterion 1.4.1: Use of color*. https://www.w3.org/WAI/WCAG22/Understanding/use-of-color

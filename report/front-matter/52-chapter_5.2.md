@@ -1,5 +1,88 @@
 ## 5.2. Landing Page, Services & Applications Implementation.
 
+### 5.2.1. Sprint 1
+
+El primer sprint constituyó el punto de partida de la implementación de BevTrace. En esta etapa el alcance se concentró en la Landing Page y en comunicar de forma comprensible la propuesta de valor dirigida a los jefes y gerentes de logística y a los operarios y supervisores de almacén. Se priorizó disponer de una presencia web que explicara la problemática del inventario, las mermas, los despachos y la trazabilidad de las bebidas en envases PET, antes de implementar los flujos operativos internos del producto. Esta decisión permitió separar el trabajo de comunicación comercial del desarrollo posterior de la aplicación.
+
+El aporte principal de este incremento fue establecer una primera estructura navegable, una identidad visual y una presentación de las capacidades previstas del sistema. La descripción se sustenta en la revisión y retrospectiva del Sprint 2 (sección 5.2.2.1), las historias del Capítulo III y el historial de la Landing Page.
+
+#### 5.2.1.1. Sprint Planning 1
+
+La prioridad recuperada de esta etapa fue trasladar la propuesta del Capítulo I al sitio web público, con énfasis en US19 (conocer la propuesta de valor de BevTrace) y US20 (suscripción a información comercial). El cuadro resume la información histórica disponible para esta etapa.
+
+| Sprint Planning 1 | Información histórica |
+|---|---|
+| Sprint Planning Background | Primera implementación del sitio web estático y comunicación de la propuesta a los segmentos objetivo. |
+| Date, Time, Location | Sin registro histórico disponible. |
+| Prepared By / Attendees | Registro de asistentes no disponible. |
+| Previous Sprint Review / Retrospective | No aplica como revisión de un sprint de implementación anterior. |
+| Sprint Goal | Objetivo identificado a partir de US19, US20 y la revisión del Sprint 1: presentar el valor del producto y orientar al visitante hacia el siguiente paso de interés comercial. |
+| Sprint Velocity / Sum of Story Points | Estimación histórica no registrada. |
+
+**Sprint Goal (síntesis retrospectiva):**
+
+- **Our focus is on** presenting BevTrace's value proposition through a navigable public landing page for the beverage distribution sector.
+- **We believe it delivers** a clearer understanding of inventory, dispatch and traceability needs **to** logistics managers and warehouse operators.
+- **This will be confirmed when** a visitor can identify the target audience, understand the proposed benefits and navigate to the relevant product and contact sections.
+
+El primer incremento se enfocó en comunicar la propuesta comercial. La operación de almacenes, los servicios REST y la telemetría corresponden al desarrollo funcional de las siguientes etapas.
+
+#### 5.2.1.2. Aspect Leaders and Collaborators
+
+En esta etapa los aspectos de trabajo pueden identificarse como contenido de la propuesta, diseño visual, implementación HTML/CSS/JavaScript y organización de los recursos del sitio. El historial inicial registra a Mauricio Castillo (M4uricioCastillo) como autor del primer commit verificable de la Landing Page. Su aporte registrado corresponde a la incorporación de los archivos iniciales del sitio. La distribución formal de liderazgo se describe en las matrices de los sprints posteriores.
+
+La retrospectiva recogida en el Sprint 2 indica que las contribuciones iniciales se concentraron en pocos integrantes y ramas. Esa experiencia motivó una separación más clara de responsabilidades por funcionalidad y bounded context, el uso de feature branches, Conventional Commits y Pull Requests. La composición del equipo evolucionó a lo largo de las entregas.
+
+#### 5.2.1.3. Sprint Backlog 1
+
+A partir de las historias identificadas en la revisión del Sprint 1 y de los archivos de la primera versión disponible, se presenta el alcance histórico del incremento y su relación con las actividades de implementación.
+
+| User Story | Actividad | Evidencia y alcance |
+|---|---|---|
+| US19 — Conocer la propuesta de valor | Presentar la problemática, la solución y sus beneficios para ambos segmentos. | Las secciones hero, problema, solución, funcionalidades y segmentos están presentes en el HTML inicial. |
+| US19 | Organizar la navegación y la identidad visual. | El HTML incluye enlaces internos, menú, selección de idioma y llamados a la acción; se conservan hojas de estilos y recursos de marca. |
+| US19 | Presentar información del equipo y el dominio del producto. | Secciones de equipo, dominios y pie de página de la revisión histórica. |
+| US20 — Suscripción a información comercial | Orientar al visitante hacia el contacto o solicitud de demostración. | Se verifica el llamado a la acción de solicitud de demo y los enlaces internos. La revisión posterior menciona un formulario; la versión inicial evidencia el llamado a la acción y la navegación comercial. |
+
+La relación del Product Backlog vigente puede consultarse en [3.3. Product Backlog](33-chapter_3.3.md). La tabla se centra en el alcance documentado de las historias y su relación con el código histórico.
+
+#### 5.2.1.4. Development Evidence for Sprint Review
+
+El primer commit verificable de [BevTrace-LandingPage](https://github.com/Codecraft-16692/BevTrace-LandingPage) es [356c0d6a](https://github.com/Codecraft-16692/BevTrace-LandingPage/commit/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7), registrado por Mauricio Castillo el 23/09/2026 (UTC). La planificación del Sprint 2 consigna el 22/09/2026. La revisión del 23/09/2026 constituye la primera publicación del código disponible en el historial del repositorio.
+
+| Recurso histórico | Aporte al incremento |
+|---|---|
+| [index.html](https://github.com/Codecraft-16692/BevTrace-LandingPage/blob/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7/index.html) | Estructura del sitio, navegación, textos, segmentos, propuesta de valor, equipo y CTA. |
+| [css/styles.css](https://github.com/Codecraft-16692/BevTrace-LandingPage/blob/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7/css/styles.css) | Presentación visual del sitio inicial. |
+| [js/main.js](https://github.com/Codecraft-16692/BevTrace-LandingPage/blob/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7/js/main.js) | Comportamientos de interacción del sitio. |
+| [assets](https://github.com/Codecraft-16692/BevTrace-LandingPage/tree/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7/assets) | Logos, fotografías de equipo y recursos audiovisuales de la versión. |
+| [README.md](https://github.com/Codecraft-16692/BevTrace-LandingPage/blob/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7/README.md) | Documentación del proyecto en su versión inicial. |
+
+La separación de contenido, estilos, comportamiento y recursos permitió mantener el sitio como un producto estático independiente de los Web Services. Esta base facilitó que la evolución de la Landing Page pudiera desarrollarse en paralelo con la implementación de la experiencia operativa de BevTrace.
+
+#### 5.2.1.5. Execution Evidence for Sprint Review
+
+El recorrido recuperable a partir de la versión histórica comienza con la presentación de BevTrace, continúa por la explicación del problema y la propuesta de solución, muestra los módulos previstos y los segmentos a los que se dirige el producto, y finaliza en las secciones de equipo y llamado a la acción. Los enlaces internos y controles de idioma incluidos en el código permiten identificar las rutas de navegación previstas. Para reproducir esta versión se puede clonar el repositorio, seleccionar el commit 356c0d6a y abrir el archivo index.html mediante un servidor web estático local. El recorrido descrito corresponde a la navegación prevista en esta versión del sitio.
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint1/landing-historical-reconstruction.png" alt="Landing Page del Sprint 1" width="90%">
+  <p><em>Figura: Landing Page del Sprint 1</em></p>
+</div>
+
+#### 5.2.1.6. Services Documentation Evidence for Sprint Review
+
+El producto de software de esta etapa corresponde a un sitio web estático. Su documentación técnica se concentra en el repositorio y en los archivos que definen su estructura y comportamiento. Estos aspectos se desarrollan en las etapas posteriores descritas en las secciones 5.2.2 y 5.2.3.
+
+#### 5.2.1.7. Software Deployment Evidence for Sprint Review
+
+El repositorio histórico permite obtener y reproducir el sitio estático sin requerir los servicios de negocio de la aplicación. La [Landing Page vigente](https://bev-trace-landing-page.vercel.app) se encuentra referenciada en las secciones de despliegue posteriores del informe. El enlace corresponde al despliegue vigente; la revisión histórica del sitio puede consultarse mediante el repositorio.
+
+#### 5.2.1.8. Team Collaboration Insights during Sprint
+
+El historial temprano del sitio muestra una incorporación inicial concentrada en un commit. La revisión del Sprint 1 consignada en el Sprint Planning 2 identifica la comunicación de la propuesta de valor como el resultado principal y la retrospectiva destaca oportunidades de mejora en la distribución del trabajo y el uso de ramas. La evidencia histórica se puede consultar en el [commit inicial y sus archivos](https://github.com/Codecraft-16692/BevTrace-LandingPage/commit/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7) y en el [historial del repositorio](https://github.com/Codecraft-16692/BevTrace-LandingPage/commits/main/). El historial de commits constituye la referencia disponible para la colaboración registrada en esta etapa.
+
+Como aprendizaje de la etapa inicial, el equipo identificó la necesidad de separar los aspectos de implementación, establecer responsables y registrar avances mediante ramas y tareas de seguimiento. En el Sprint 2, estas mejoras se reflejaron en la organización por contextos, la construcción de una aplicación navegable y la utilización de una Mock API para desarrollar los flujos antes de integrar los servicios reales. Así, el Sprint 1 aportó la base de comunicación del producto, mientras que los sprints posteriores concentraron el incremento funcional.
+
 ### 5.2.2. Sprint 2
 
 <p align="justify">
@@ -447,7 +530,7 @@ Durante el Sprint 2 se completó la primera versión funcional de la Frontend We
 </p>
 
 <p><strong>Frontend Web Application:</strong> <a href="https://bev-trace-front-end.vercel.app" target="_blank">https://bev-trace-front-end.vercel.app</a></p>
-<p><strong>Sprint 2 Demo Video:</strong> <strong></strong></p>
+<p><strong>Sprint 2 Demo Video:</strong> <a href="https://sl1nk.com/9hevegq" target="_blank">https://sl1nk.com/9hevegq</a></p>
 
 <div align="center">
   <img src="../assets/Chapter5/sign-in.png" alt="Sign In BevTrace" width="90%">
@@ -1518,3 +1601,403 @@ Durante el Sprint 3, el esfuerzo del equipo CodeCraft se centró en la implement
   <img src="../assets/Chapter5/sprint3/github-insights-report.png" alt="Insights Report" width="90%">
   <p><em>Figura: Contribuciones del equipo en el repositorio del informe según GitHub Insights</em></p>
 </div>
+
+### 5.2.4. Sprint 4
+
+<p align="justify">
+Durante el Sprint 4, el equipo CodeCraft, ya conformado por cinco integrantes, se enfocó en consolidar BevTrace a partir de las observaciones del profesor sobre el AV2 y de la revisión de avance del 27/11/2026. Se actualizaron las tecnologías a <strong>Angular 22</strong>, <strong>Java 27</strong> y <strong>Spring Boot 4.1.2</strong>, se renombraron las rutas de los Web Services con sustantivos semánticos y se completó su documentación en <strong>Swagger</strong>, se agregaron facades ACL entre bounded contexts y el registro de usuarios pasó a <code>POST /api/v1/users</code>.
+</p>
+
+<p align="justify">
+En la Frontend Web Application se incorporó el ordenamiento del catálogo de inventario por columna, el mismo footer de la Landing Page con los enlaces a los términos de servicio y la política de privacidad, y los cinco integrantes en la sección de equipo. En la Landing Page se agregó un llamado a la acción al final de la página, el botón principal pasó a "Get started", se incorporó a los Administradores de la plataforma como tercer perfil y se actualizó la sección de equipo.
+</p>
+
+<p><strong>Repositorio Web Services:</strong> <a href="https://github.com/Codecraft-16692/BevTrace-BackEnd" target="_blank">https://github.com/Codecraft-16692/BevTrace-BackEnd</a></p>
+<p><strong>Repositorio Frontend:</strong> <a href="https://github.com/Codecraft-16692/BevTrace-FrontEnd" target="_blank">https://github.com/Codecraft-16692/BevTrace-FrontEnd</a></p>
+<p><strong>Repositorio Landing Page:</strong> <a href="https://github.com/Codecraft-16692/BevTrace-LandingPage" target="_blank">https://github.com/Codecraft-16692/BevTrace-LandingPage</a></p>
+<p><strong>Web Services desplegados en Railway:</strong> <a href="https://bevtrace-backend-production-fcb0f88f.up.railway.app/api/v1" target="_blank">https://bevtrace-backend-production-fcb0f88f.up.railway.app/api/v1</a></p>
+<p><strong>Documentación OpenAPI en Swagger UI:</strong> <a href="https://bevtrace-backend-production-fcb0f88f.up.railway.app/swagger-ui/index.html" target="_blank">https://bevtrace-backend-production-fcb0f88f.up.railway.app/swagger-ui/index.html</a></p>
+<p><strong>Frontend Web Application en Vercel:</strong> <a href="https://bev-trace-front-end.vercel.app" target="_blank">https://bev-trace-front-end.vercel.app</a></p>
+<p><strong>Landing Page en Vercel:</strong> <a href="https://bev-trace-landing-page.vercel.app" target="_blank">https://bev-trace-landing-page.vercel.app</a></p>
+
+#### 5.2.4.1. Sprint Planning 4
+
+<p align="justify">
+La reunión de planificación del Sprint 4 se realizó por WhatsApp el 26/11/2026, luego de recibir la calificación del AV2. En ella se repartió el trabajo entre los cinco integrantes y se definió el Sprint Goal a partir de las observaciones del profesor. A continuación se presenta el resumen de la reunión.
+</p>
+
+<table border="1" cellpadding="4" cellspacing="0">
+  <thead>
+    <tr><th colspan="2" style="text-align:center;">Sprint Planning Sprint 4</th></tr>
+  </thead>
+  <tbody>
+    <tr><td colspan="2" style="text-align:center;"><strong>Sprint Planning Background</strong></td></tr>
+    <tr><td>Date</td><td>26/11/2026</td></tr>
+    <tr><td>Time</td><td>2:30 p.m.</td></tr>
+    <tr><td>Location</td><td>WhatsApp</td></tr>
+    <tr><td>Prepared By</td><td>Ochoa Prado, Enrique Augusto</td></tr>
+    <tr>
+      <td>Attendees (to planning meeting)</td>
+      <td>
+        Castillo Yataco, Mauricio Sebastian<br>
+        Lucas Córdova, Alvar<br>
+        Ochoa Prado, Enrique Augusto<br>
+        Rojas Huaranga, Diego Rances<br>
+        Villanueva Rodríguez, Giuseppe Adrián
+      </td>
+    </tr>
+    <tr><td>Sprint 4 Period</td><td>26/11/2026 - 02/12/2026</td></tr>
+    <tr><td colspan="2" style="text-align:center;"><strong>Sprint 3 Review Summary</strong></td></tr>
+    <tr>
+      <td colspan="2" align="justify">
+        Se completó la primera versión de los Web Services de BevTrace, documentados con OpenAPI y desplegados en Railway con una base de datos MySQL, y la Frontend Web Application pasó a consumirlos con autenticación JWT en lugar de la Mock API. En la revisión del AV2, el profesor observó que las User Stories del Sprint Backlog no se habían descompuesto en tareas de 4 a 8 horas como máximo, aunque se evidenciaba el seguimiento de los estados To Do, In Process, To Review y Done en la herramienta ágil, y que el video About-the-Team evidenciaba solo parcialmente el registro de las sesiones de trabajo del equipo.
+      </td>
+    </tr>
+    <tr><td colspan="2" style="text-align:center;"><strong>Sprint 3 Retrospective Summary</strong></td></tr>
+    <tr>
+      <td colspan="2" align="justify">
+        El equipo identificó que el desarrollo del Sprint 3 se concentró en dos integrantes, que algunas rutas de la API todavía no seguían una convención uniforme, que la documentación en Swagger no incluía una guía de uso de la API y que la compilación del backend dependía de la configuración local de cada integrante. Con la incorporación de Alvar Lucas Córdova, Giuseppe Adrián Villanueva Rodríguez y Diego Rances Rojas Huaranga, se acordó repartir el trabajo entre los cinco integrantes, renombrar las rutas con sustantivos en plural, completar la documentación de la API en Swagger, agregar el Maven Wrapper para compilar el backend sin configuración previa y actualizar las versiones del framework, manteniendo GitFlow y los Pull Requests hacia <code>develop</code>, con cada cambio en una rama propia en lugar de trabajar directamente sobre <code>main</code>.
+      </td>
+    </tr>
+    <tr><td colspan="2" style="text-align:center;"><strong>Sprint Goal &amp; User Stories</strong></td></tr>
+    <tr>
+      <td colspan="2" align="justify">
+        <strong>Sprint 4 Goal (Outcome-Impact-Customer-Confirmation):</strong><br><br>
+        <em>Our focus is on consolidating BevTrace as a stable platform updated to Angular 22 and Spring Boot 4.1.2, with a stock catalog that can be sorted by any column, clear and documented API routes, and direct access to the terms of service and privacy policy from the application.</em><br><br>
+        <em>We believe it delivers to Warehouse Operators and Logistics Managers less time looking for stock information, to new users a clear view of the service terms and of the team behind the product before they sign up, and to the companies that integrate with BevTrace an API that is easier to understand and consume.</em><br><br>
+        <em>This will be confirmed when a user can sort the stock catalog by any column, the application footer links to the terms of service and privacy policy, a new user can create an account through <code>POST /api/v1/users</code>, every endpoint can be executed from the deployed Swagger documentation through its semantic route, and the deployed application keeps working after the framework update.</em>
+      </td>
+    </tr>
+    <tr><td>Sprint 4 Velocity</td><td>9 Story Points</td></tr>
+    <tr>
+      <td>Sum of Story Points</td>
+      <td>9 SP (US19: 3 · US31: 3 · US22: 3)</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+<p align="justify">
+En esta sección se presenta la matriz <strong>Leadership-and-Collaboration (LACX)</strong> del Sprint 4. Los aspectos se derivan del Sprint 4 Goal y de la división del trabajo acordada en la planificación:
+</p>
+
+<ul>
+  <li><strong>Web Services: rutas semánticas, Swagger y ACL:</strong> renombrado de rutas, guía de uso de la API, respuestas documentadas, facades entre bounded contexts y compilación con Maven Wrapper.</li>
+  <li><strong>Web Services: IAM:</strong> registro de usuarios con <code>POST /api/v1/users</code> y respuestas de los permisos y revocaciones.</li>
+  <li><strong>Web Application:</strong> ordenamiento del catálogo, footer, sección de equipo y consumo de las rutas semánticas.</li>
+  <li><strong>Landing Page:</strong> llamado a la acción final, menú móvil y sección de equipo.</li>
+  <li><strong>Framework Update &amp; Deployment:</strong> actualización a Angular 22, Java 27 y Spring Boot 4.1.2, y despliegue en Railway y Vercel.</li>
+  <li><strong>Project Report:</strong> secciones del informe, diagramas C4, Sprint Goal y entrevistas.</li>
+</ul>
+
+<table border="1" cellpadding="4" cellspacing="0" align="center">
+  <thead>
+    <tr>
+      <th>Team Member (Last Name, First Name)</th>
+      <th>GitHub Username</th>
+      <th>Web Services: rutas semánticas, Swagger y ACL</th>
+      <th>Web Services: IAM</th>
+      <th>Web Application</th>
+      <th>Landing Page</th>
+      <th>Framework Update &amp; Deployment</th>
+      <th>Project Report</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Castillo Yataco, Mauricio Sebastian</td><td>M4uricioCastillo</td><td>-</td><td>-</td><td>C</td><td>-</td><td>L</td><td>C</td></tr>
+    <tr><td>Lucas Córdova, Alvar</td><td>AlvarLC</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td></tr>
+    <tr><td>Ochoa Prado, Enrique Augusto</td><td>EnriqueO-18</td><td>C</td><td>L</td><td>L</td><td>C</td><td>C</td><td>L</td></tr>
+    <tr><td>Rojas Huaranga, Diego Rances</td><td>diego27-16</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td></tr>
+    <tr><td>Villanueva Rodríguez, Giuseppe Adrián</td><td>Giuseppe152004</td><td>L</td><td>-</td><td>C</td><td>L</td><td>C</td><td>C</td></tr>
+  </tbody>
+</table>
+
+<ul>
+  <li><strong>L</strong> = Líder del aspecto</li>
+  <li><strong>C</strong> = Colaborador en el aspecto</li>
+</ul>
+
+#### 5.2.4.3. Sprint Backlog 4
+
+<p align="justify">
+El Sprint Backlog 4 reúne las User Stories del Product Backlog definido en el Capítulo III que se atendieron en este sprint, junto con las tareas técnicas que surgieron de las observaciones del profesor. Siguiendo la observación del AV2, cada historia se descompuso en tareas estimadas entre 4 y 8 horas, y el avance se registró en Jira con los estados To Do, In Process, To Review y Done.
+</p>
+
+<p><strong>Tablero del Sprint 4 en Jira:</strong> <a href="https://acortar.link/3wP02w" target="_blank">https://acortar.link/3wP02w</a></p>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/jira-backlog.png" alt="Sprint 4 backlog in Jira" width="100%">
+  <p><em>Figura: Historias y tareas del Sprint 4 en el backlog de Jira</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/jira-board.jpg" alt="Sprint 4 board in Jira" width="100%">
+  <p><em>Figura: Tablero del Sprint 4 en Jira</em></p>
+</div>
+
+<table border="1" cellpadding="4" cellspacing="0">
+  <thead>
+    <tr><th colspan="8" style="text-align:center;">Sprint # 4</th></tr>
+    <tr><th colspan="2">User Story</th><th colspan="6">Work-Item / Task</th></tr>
+    <tr><th>Id</th><th>Title</th><th>Id</th><th>Title</th><th>Description</th><th>Estimation (Hours)</th><th>Assigned To</th><th>Status (To-do / In-Process / To-Review / Done)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td rowspan="2">US19</td><td rowspan="2">Conocer la propuesta de valor de BevTrace</td><td>T401</td><td>Agregar el call to action final y el menú móvil adaptable</td><td>Sección final con los botones "Try BevTrace" y "See plans", y menú móvil que cambia el color de sus letras según el fondo.</td><td>4h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td>T402</td><td>Agregar a Alvar, Giuseppe y Diego en la sección de equipo</td><td>Fotos, nombres y descripción de los nuevos integrantes en la Landing Page.</td><td>4h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td rowspan="1">US31</td><td rowspan="1">Consulta del catálogo de inventario</td><td>T403</td><td>Ordenar la tabla del catálogo por columna</td><td>Encabezados ordenables por lote, producto, zona, stock y vencimiento.</td><td>4h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td rowspan="2">US22</td><td rowspan="2">Registro de nueva cuenta de usuario</td><td>T404</td><td>Registrar usuarios con <code>POST /api/v1/users</code> en los Web Services</td><td>El registro pasa del recurso de autenticación al recurso de usuarios.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td>T405</td><td>Usar <code>POST /users</code> en el formulario de registro</td><td>La Frontend Web Application envía el registro al nuevo endpoint.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td rowspan="5">-</td><td rowspan="5">Refinamiento de los Web Services</td><td>T406</td><td>Renombrar las rutas a rutas semánticas y documentarlas en Swagger</td><td>Rutas como <code>/traceability-logs</code>, <code>/alert-rules</code> y <code>/device-models</code>, con guía de uso y respuestas de error documentadas.</td><td>8h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td>T407</td><td>Usar las rutas semánticas en la Frontend Web Application</td><td>Actualización de los endpoints que consume la aplicación Angular.</td><td>4h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td>T408</td><td>Agregar las facades ACL de analytics, incident y subscription</td><td>Facades para que otros bounded contexts consulten estos contextos sin acceder a sus repositorios.</td><td>6h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td>T409</td><td>Agregar el Maven Wrapper y configurar Lombok</td><td>Compilación del backend sin configuración previa y prueba de contexto con H2.</td><td>4h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td>T415</td><td>Corregir las respuestas de permisos y los textos de Swagger</td><td>Conceder un permiso y revocar el acceso responden 200, y se corrigen las descripciones de Swagger.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td rowspan="2">-</td><td rowspan="2">Documentación de la API y los repositorios</td><td>T416</td><td>Agregar la guía de uso de la API en Swagger</td><td>Guía separada en párrafos para que el código de una línea no se superponga con la siguiente.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td>T418</td><td>Completar los README de los repositorios</td><td>Enlaces desplegados, cuentas de prueba, planes de suscripción y equipo.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td rowspan="3">-</td><td rowspan="3">Actualización del framework y de la base de datos</td><td>T411</td><td>Actualizar el backend a Java 27 y Spring Boot 4.1.2</td><td>Actualización del runtime y de la configuración de compilación.</td><td>4h</td><td>Castillo, Mauricio</td><td>Done</td></tr>
+    <tr><td>T412</td><td>Actualizar el frontend a Angular 22</td><td>Actualización del framework y de las herramientas del proyecto Angular.</td><td>4h</td><td>Castillo, Mauricio</td><td>Done</td></tr>
+    <tr><td>T417</td><td>Corregir las foreign keys de la base de datos</td><td>Corrección de las claves foráneas en la base de datos MySQL de producción.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td rowspan="4">-</td><td rowspan="4">Interfaz de la Web Application y datos de demostración</td><td>T410</td><td>Alinear los íconos de los botones y el botón de posición del dispositivo</td><td>Íconos centrados en los botones de acción y secundarios.</td><td>4h</td><td>Villanueva, Giuseppe</td><td>Done</td></tr>
+    <tr><td>T413</td><td>Actualizar los integrantes del equipo en la home de la app</td><td>Fotos y nombres de los cinco integrantes en la home pública.</td><td>4h</td><td>Castillo, Mauricio</td><td>Done</td></tr>
+    <tr><td>T414</td><td>Usar el mismo footer de la landing en la home de la app</td><td>Columnas de producto, proyecto, contacto y legal, en inglés y español.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td>T419</td><td>Cargar datos de demostración para el video</td><td>Regla de alerta, discrepancia de inventario, despacho e incidencia para la navegación del producto.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td rowspan="2">-</td><td rowspan="2">Ajustes de la Landing Page</td><td>T420</td><td>Ajustar la landing con los 3 perfiles de persona</td><td>Agregar a los Administradores de la plataforma como tercer perfil, junto a los Jefes de Logística y los Operarios de Almacén.</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+    <tr><td>T421</td><td>Cambiar el texto del botón Try BevTrace</td><td>El botón principal pasa a "Get started / Comenzar" y la sección final deja un solo botón "Go to the application / Ir a la aplicación".</td><td>4h</td><td>Ochoa, Enrique</td><td>Done</td></tr>
+  </tbody>
+</table>
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+<p align="justify">
+En el Sprint 4 se trabajó en los tres repositorios de software siguiendo GitFlow: cada cambio se desarrolló en una rama <code>feature/*</code>, <code>fix/*</code> o <code>docs/*</code>, se integró a <code>develop</code> mediante Pull Requests y luego se publicó en <code>main</code> con un Pull Request de release. La siguiente tabla presenta los commits del sprint, del 26/11/2026 al 02/12/2026.
+</p>
+
+<p><strong>Repositorios:</strong> <a href="https://github.com/Codecraft-16692/BevTrace-BackEnd" target="_blank">Codecraft-16692/BevTrace-BackEnd</a> (180 commits), <a href="https://github.com/Codecraft-16692/BevTrace-FrontEnd" target="_blank">Codecraft-16692/BevTrace-FrontEnd</a> (240 commits) y <a href="https://github.com/Codecraft-16692/BevTrace-LandingPage" target="_blank">Codecraft-16692/BevTrace-LandingPage</a> (44 commits)</p>
+
+<table border="1" cellpadding="4" cellspacing="0">
+  <thead><tr><th>Repository</th><th>Branch</th><th>Commit Id</th><th>Commit Message</th><th>Commit Message Body</th><th>Committed on (Date)</th></tr></thead>
+  <tbody>
+    <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>docs/readme-badges</td><td>0e765fa</td><td>docs(readme): add technology badges</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>fix/swagger-usage-guide</td><td>16b0cd0</td><td>docs(api): space out the usage guide shown in Swagger</td><td>Each item of the guide is a separate paragraph so the inline code of one line no longer overlaps the next one, and the POST and PATCH conventions are split into two items.</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>feature/user-registration</td><td>d528e08</td><td>docs: update the route references to the semantic routes</td><td>The frontend guide and the architecture notes still used the previous routes and listed the newsletter and contact endpoints, which no longer exist.</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>feature/user-registration</td><td>f7810fd</td><td>fix(api): return 200 on permission changes and correct the Swagger texts</td><td>Granting a permission and revoking access update an existing user, so they answer 200 instead of 201 (Swagger no longer lists a 409 for them). Also fixes the sign-in response description, the article of four summaries and the convention about PATCH actions in the usage guide.</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>feature/user-registration</td><td>67c7ffa</td><td>docs(iam): describe the permission and revocation responses</td><td>-</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>feature/user-registration</td><td>cef7ac5</td><td>refactor(iam): register users with POST /users</td><td>The sign-up creates a user, so it moves from POST /authentication/registrations to POST /users. The authentication resource keeps only the token endpoint.</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>feature/swagger-refinement</td><td>652ec74</td><td>refactor(api): use semantic routes and document the API in Swagger</td><td>Routes renamed to the resource they expose: - /logs -&gt; /traceability-logs - /models -&gt; /device-models - /rules -&gt; /alert-rules - /zones -&gt; /warehouse-zones - /destinations -&gt; /delivery-destinations - /discrepancies -&gt; /inventory-discrepancies - /reconciliations -&gt; /inventory-reconciliations - /analytics/indicators -&gt; /indicators Swagger: - Usage guide (authentication, conventions, roles and errors) and ErrorResource schema. - Tags grouped by bounded context. - Typed success responses on every endpoint and standard error responses (400, 401, 403, 404, 409, 422) added by an OperationCustomizer. - Documented list parameters (_sort, _order, _limit) and path ids. - Descriptions and examples for every request body field. Interface layer: - The indicators endpoint returns an IndicatorsResource instead of the domain value object.</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>feature/swagger-refinement</td><td>f39c7f3</td><td>feat(acl): add context facades for analytics, incident and subscription</td><td>-</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>fix/maven-build</td><td>8e64cdd</td><td>test: use the H2 driver in the context test</td><td>-</td><td>29/11/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>fix/maven-build</td><td>d7ea53f</td><td>build: add Maven Wrapper</td><td>-</td><td>29/11/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>fix/maven-build</td><td>fc5fbd1</td><td>fix(build): configure Lombok annotation processing and use an existing Maven image</td><td>-</td><td>29/11/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-BackEnd</td><td>develop</td><td>5f720b6</td><td>build: update runtime and build configuration</td><td>-</td><td>26/11/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>docs/readme-badges</td><td>f98b05c</td><td>docs(readme): add technology badges</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>feature/web-app-footer</td><td>d830b30</td><td>feat(home): use the same footer as the landing page</td><td>The footer now has the product, project, contact and legal columns of the landing page, with the same texts in English and Spanish and links to its sections, terms of service and privacy policy.</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>docs/readme-overview</td><td>0108641</td><td>docs(readme): add the deployed links, related repositories and team</td><td>Also lists the technologies, the deployment and the branching model, and drops the generic Angular CLI sections.</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>docs/readme-accounts</td><td>86babf3</td><td>docs(readme): list the working accounts of the deployed application</td><td>The previous accounts depended on a seed option the backend does not have. The subscription context no longer has newsletter or contact.</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>feature/user-registration</td><td>bfa758f</td><td>refactor(iam): sign up with POST /users</td><td>-</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>feature/semantic-routes</td><td>edddb64</td><td>refactor(api): use the semantic backend routes</td><td>-</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>develop</td><td>250bb12</td><td>style(home): center team grid for five members</td><td>-</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>develop</td><td>015c9bd</td><td>feat(home): update team member photos</td><td>Replace photos with the ones from the landing page and add the new members. Remove the photo of Danitza.</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>develop</td><td>2fc02c6</td><td>feat(home): update CodeCraft team members in landing page</td><td>Remove Danitza Heredia Hoyos and add Alvar Lucas Córdova, Giuseppe Adrián Villanueva Rodríguez and Diego Rances Rojas Huaranga, using the full names shown in the BevTrace landing page. Update es/en translations.</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>feature/inventory-sort-device-button</td><td>7efc4e7</td><td>fix(styles): align icons inside action and secondary buttons</td><td>-</td><td>29/11/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>feature/inventory-sort-device-button</td><td>ec94fa3</td><td>feat(inventory): sort the catalog table by column</td><td>-</td><td>29/11/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>develop</td><td>27c2f23</td><td>build: modernize frontend framework and tooling</td><td>-</td><td>26/11/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-FrontEnd</td><td>develop</td><td>1c55be1</td><td>build: update framework core and tooling</td><td>-</td><td>26/11/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>docs/readme-landing</td><td>faf102d</td><td>docs(readme): add the legal pages, local run and repository structure</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>docs/readme-landing</td><td>55af642</td><td>docs(readme): list the interactions and icons the page really uses</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>docs/readme-landing</td><td>5102f5e</td><td>docs(readme): add the platform administrators to the target roles</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>docs/readme-badges</td><td>b9c7c6b</td><td>docs(readme): add technology badges</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>feature/admin-profile</td><td>cbf759b</td><td>feat(segments): add the platform administrator as a third profile</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>feature/cta-wording</td><td>2a5bce6</td><td>feat(landing): leave a single go to the application button in the final call to action</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>feature/cta-wording</td><td>ceb99b3</td><td>feat(landing): rename the main call to action to get started</td><td>-</td><td>02/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>docs/readme-plans</td><td>54944c7</td><td>docs(readme): fill in the subscription plans, team codes and live links</td><td>The plans table kept template placeholders; it now shows the three plans of the page. Also adds the codes of Alvar and Diego and the links of the deployed site.</td><td>01/12/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>feature/team-members</td><td>ca0b813</td><td>feat(team): add Alvar, Giuseppe and Diego to the team section</td><td>-</td><td>29/11/2026</td></tr>
+    <tr><td>Codecraft-16692/BevTrace-LandingPage</td><td>feature/final-cta-mobile-menu</td><td>5e280ef</td><td>feat(landing): add final CTA and adaptive transparent mobile menu</td><td>- Final section (#cierre): add &quot;Probar BevTrace&quot; and &quot;Ver planes&quot; buttons reusing the hero CTA styles, reveal and magnetic effects (ES/EN). - Mobile menu: move the drawer out of the header. The header&#x27;s backdrop-filter (when scrolled) clipped the fixed drawer to the header height, so the links spilled over the page. - Mobile menu is now transparent; each link, the close button and the language switch turn dark over light backgrounds and white over dark ones, updating on open and while scrolling. - Menu &quot;Probar BevTrace&quot; button sits under the links, hidden at the top of the page (the hero already shows it) and shown after scrolling.</td><td>27/11/2026</td></tr>
+  </tbody>
+</table>
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+<p align="justify">
+Al cierre del Sprint 4, BevTrace cuenta con la Landing Page, la Frontend Web Application y los Web Services desplegados y conectados, con las mejoras solicitadas en la revisión de avance. Las siguientes capturas muestran las principales vistas implementadas o modificadas en este sprint.
+</p>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/landing-final-cta.png" alt="Landing final call to action" width="90%">
+  <p><em>Figura: Llamado a la acción al final de la Landing Page con un solo botón Go to the application</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/landing-admin-profile.png" alt="Landing administrator profile" width="90%">
+  <p><em>Figura: Administradores de la plataforma como tercer perfil en la sección Who it's for de la Landing Page</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/landing-team.png" alt="Landing team section" width="90%">
+  <p><em>Figura: Sección de equipo de la Landing Page con los cinco integrantes</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/webapp-home-team.png" alt="Web application team section" width="90%">
+  <p><em>Figura: Sección de equipo en la home pública de la Frontend Web Application</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/webapp-footer.png" alt="Web application footer" width="90%">
+  <p><em>Figura: Footer de la Frontend Web Application, igual al de la Landing Page, con los enlaces a los términos de servicio y la política de privacidad</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/webapp-sign-up.png" alt="Sign up form" width="70%">
+  <p><em>Figura: Formulario de registro que envía la cuenta nueva a POST /api/v1/users</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/webapp-access-permissions.png" alt="Access and permissions" width="90%">
+  <p><em>Figura: Vista de accesos del administrador, con cuentas activas y cuentas pendientes de permiso</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/webapp-inventory-sorted.png" alt="Inventory catalog sorted by stock" width="90%">
+  <p><em>Figura: Catálogo de inventario ordenado por stock de menor a mayor</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/webapp-devices.png" alt="Device connectivity" width="90%">
+  <p><em>Figura: Conectividad de dispositivos IoT con los íconos alineados en los botones de acción</em></p>
+</div>
+
+<p align="justify">
+El video de navegación del Sprint 4, con una duración de 3:31 minutos, presenta el recorrido previsto para las mejoras de BevTrace: actualización de la Landing Page (US19), registro de usuarios y administración de permisos (US22), consulta y ordenamiento del catálogo de inventario (US31), enlaces a las páginas legales y documentación de los Web Services en Swagger.
+</p>
+
+<div align="center">
+  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQAwMqJkrUSvS6uXH1tltK0tAYq58Cl742JWm86reT5QJj0?e=8hmBR8&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D"><img src="../assets/Chapter5/sprint4/navigation-video.png" alt="Video de navegación del Sprint 4" width="90%"></a>
+  <p><em>Figura: Reproductor del video de navegación del Sprint 4 en Microsoft Stream (captura de duración).</em></p>
+</div>
+
+<p><strong>Video de navegación del Sprint 4:</strong> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324461_upc_edu_pe/IQAwMqJkrUSvS6uXH1tltK0tAYq58Cl742JWm86reT5QJj0?e=8hmBR8&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver video en Microsoft Stream</a> (3:31 min).</p>
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+<p align="justify">
+En este sprint se refinó la documentación OpenAPI de los Web Services. Se renombraron las rutas con sustantivos semánticos, se agregó al inicio de Swagger una guía de uso con la autenticación, las convenciones, los roles y los errores, y cada endpoint documenta su respuesta exitosa y las respuestas de error 400, 401, 403, 404, 409 y 422. Además, el registro de usuarios pasó a <code>POST /api/v1/users</code>, y conceder un permiso o revocar el acceso ahora responden 200.
+</p>
+
+<p><strong>Documentación desplegada:</strong> <a href="https://bevtrace-backend-production-fcb0f88f.up.railway.app/swagger-ui/index.html" target="_blank">https://bevtrace-backend-production-fcb0f88f.up.railway.app/swagger-ui/index.html</a></p>
+<p><strong>Especificación OpenAPI en formato JSON:</strong> <a href="https://bevtrace-backend-production-fcb0f88f.up.railway.app/v3/api-docs" target="_blank">https://bevtrace-backend-production-fcb0f88f.up.railway.app/v3/api-docs</a></p>
+
+<table border="1" cellpadding="4" cellspacing="0">
+  <thead><tr><th>Resource</th><th>HTTP Verb</th><th>Endpoint</th><th>Action</th><th>Parameters</th><th>Request Body</th><th>Response</th></tr></thead>
+  <tbody>
+    <tr><td>Users</td><td>POST</td><td><code>/api/v1/users</code></td><td>Register a user</td><td>-</td><td><code>SignUpResource</code>: roleId, name, email, phone, password</td><td>201: usuario creado; la cuenta queda pendiente hasta que se le conceda un permiso</td></tr>
+    <tr><td>Users</td><td>POST</td><td><code>/api/v1/users/{id}/permissions</code></td><td>Grant a permission to a user</td><td>id (path)</td><td><code>GrantPermissionResource</code>: roleId</td><td>200: usuario actualizado y habilitado</td></tr>
+    <tr><td>Users</td><td>POST</td><td><code>/api/v1/users/{id}/revocations</code></td><td>Revoke the access of a user</td><td>id (path)</td><td>-</td><td>200: usuario actualizado y deshabilitado</td></tr>
+    <tr><td>Traceability Logs</td><td>GET</td><td><code>/api/v1/traceability-logs</code></td><td>List traceability logs</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/logs</code></td></tr>
+    <tr><td>Device Models</td><td>GET</td><td><code>/api/v1/device-models</code></td><td>List device models</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/models</code></td></tr>
+    <tr><td>Alert Rules</td><td>GET</td><td><code>/api/v1/alert-rules</code></td><td>List alert rules</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/rules</code></td></tr>
+    <tr><td>Warehouse Zones</td><td>GET</td><td><code>/api/v1/warehouse-zones</code></td><td>List warehouse zones</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/zones</code></td></tr>
+    <tr><td>Delivery Destinations</td><td>GET</td><td><code>/api/v1/delivery-destinations</code></td><td>List delivery destinations</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/destinations</code></td></tr>
+    <tr><td>Inventory Discrepancies</td><td>GET</td><td><code>/api/v1/inventory-discrepancies</code></td><td>List inventory discrepancies</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/discrepancies</code></td></tr>
+    <tr><td>Inventory Reconciliations</td><td>GET</td><td><code>/api/v1/inventory-reconciliations</code></td><td>List inventory reconciliations</td><td>_sort, _order, _limit (query)</td><td>-</td><td>200: lista de recursos; antes <code>/api/v1/reconciliations</code></td></tr>
+    <tr><td>Indicators</td><td>GET</td><td><code>/api/v1/indicators</code></td><td>Get the logistics indicators</td><td>-</td><td>-</td><td>200: <code>IndicatorsResource</code>; antes <code>/api/v1/analytics/indicators</code></td></tr>
+  </tbody>
+</table>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/swagger-home.png" alt="Swagger usage guide" width="90%">
+  <p><em>Figura: Guía de uso de la API al inicio de Swagger, con la autenticación, las convenciones, los roles y los errores</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/swagger-post-users.png" alt="POST users responses" width="90%">
+  <p><em>Figura: Respuestas documentadas del endpoint POST /api/v1/users</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/swagger-permissions.png" alt="Grant permission responses" width="90%">
+  <p><em>Figura: Respuestas del endpoint POST /api/v1/users/{id}/permissions, con 200 para el permiso concedido</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/swagger-semantic-routes.png" alt="Semantic routes in Swagger" width="90%">
+  <p><em>Figura: Rutas semánticas de traceability-logs, alert-rules y device-models agrupadas por bounded context</em></p>
+</div>
+
+<p><strong>Commits relacionados con documentación en este sprint:</strong></p>
+<table border="1" cellpadding="4" cellspacing="0">
+  <thead><tr><th>Commit Id</th><th>Commit Message</th><th>Committed on (Date)</th></tr></thead>
+  <tbody>
+    <tr><td>16b0cd0</td><td>docs(api): space out the usage guide shown in Swagger</td><td>01/12/2026</td></tr>
+    <tr><td>d528e08</td><td>docs: update the route references to the semantic routes</td><td>01/12/2026</td></tr>
+    <tr><td>f7810fd</td><td>fix(api): return 200 on permission changes and correct the Swagger texts</td><td>01/12/2026</td></tr>
+    <tr><td>67c7ffa</td><td>docs(iam): describe the permission and revocation responses</td><td>01/12/2026</td></tr>
+    <tr><td>652ec74</td><td>refactor(api): use semantic routes and document the API in Swagger</td><td>01/12/2026</td></tr>
+  </tbody>
+</table>
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+<p align="justify">
+En el Sprint 4 no se crearon servicios nuevos: los Web Services siguen desplegados en Railway, y la Frontend Web Application y la Landing Page en Vercel. Cada Pull Request de release hacia <code>main</code> generó un nuevo despliegue automático. Durante el sprint, un despliegue de los Web Services falló después de la actualización del runtime, y se corrigió configurando Lombok y una imagen de Maven existente en la rama <code>fix/maven-build</code>.
+</p>
+
+<p><strong>Despliegue de los Web Services en Railway:</strong></p>
+
+<ol>
+  <li>Railway desplegó automáticamente cada release integrado en la rama <code>main</code> del repositorio <code>Codecraft-16692/BevTrace-BackEnd</code>.</li>
+  <li>El despliegue del release de la actualización del runtime falló; tras la corrección de la compilación, el release siguiente se desplegó correctamente.</li>
+  <li>Se mantuvieron las variables de entorno del servicio, con sus valores ocultos, incluidas las del administrador inicial <code>ADMIN_EMAIL</code> y <code>ADMIN_PASSWORD</code>.</li>
+  <li>El último despliegue activo corresponde al release del Pull Request #23, con el espaciado de la guía de uso de Swagger.</li>
+</ol>
+
+<p><strong>URL de los Web Services:</strong> <a href="https://bevtrace-backend-production-fcb0f88f.up.railway.app/api/v1" target="_blank">https://bevtrace-backend-production-fcb0f88f.up.railway.app/api/v1</a></p>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/railway-deployments.png" alt="Railway deployments" width="90%">
+  <p><em>Figura: Historial de despliegues de los Web Services en Railway durante el Sprint 4</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/railway-variables.png" alt="Railway variables" width="80%">
+  <p><em>Figura: Variables de entorno del servicio con sus valores ocultos</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/railway-networking.png" alt="Railway networking" width="60%">
+  <p><em>Figura: Dominio público y red privada del servicio BevTrace-BackEnd</em></p>
+</div>
+
+<p><strong>Despliegue de la Frontend Web Application y la Landing Page en Vercel:</strong></p>
+
+<ol>
+  <li>Vercel desplegó automáticamente cada release integrado en la rama <code>main</code> de los repositorios <code>Codecraft-16692/BevTrace-FrontEnd</code> y <code>Codecraft-16692/BevTrace-LandingPage</code>.</li>
+  <li>El último despliegue de producción de la Frontend Web Application corresponde al Pull Request #40, que incluye el nuevo footer.</li>
+  <li>El último despliegue de producción de la Landing Page corresponde al Pull Request #7, con el README actualizado.</li>
+</ol>
+
+<p><strong>URL de producción del Frontend:</strong> <a href="https://bev-trace-front-end.vercel.app" target="_blank">https://bev-trace-front-end.vercel.app</a></p>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/vercel-frontend.png" alt="Frontend production deployment" width="90%">
+  <p><em>Figura: Despliegue de producción de la Frontend Web Application en Vercel desde la rama main</em></p>
+</div>
+
+<p><strong>URL de producción de la Landing Page:</strong> <a href="https://bev-trace-landing-page.vercel.app" target="_blank">https://bev-trace-landing-page.vercel.app</a></p>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/vercel-landing.png" alt="Landing Page production deployment" width="90%">
+  <p><em>Figura: Despliegue de producción de la Landing Page en Vercel desde la rama main</em></p>
+</div>
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+<p align="justify">
+Durante el Sprint 4, el equipo trabajó con cinco integrantes y repartió las tareas en la planificación del 26/11/2026. <strong>Giuseppe Villanueva</strong> (<code>Giuseppe152004</code>) lideró el refinamiento de los Web Services con las rutas semánticas, la documentación en Swagger, las facades ACL y la compilación con Maven Wrapper, además del ordenamiento del catálogo y los cambios de la Landing Page. <strong>Enrique Ochoa</strong> (<code>EnriqueO-18</code>) se encargó del registro con <code>POST /api/v1/users</code>, las respuestas de permisos, el footer de la aplicación, los README, los datos de demostración, el Sprint Goal y la mayor parte del informe. <strong>Mauricio Castillo</strong> (<code>M4uricioCastillo</code>) actualizó el framework del backend y del frontend, la sección de equipo de la aplicación y los diagramas C4. <strong>Diego Rojas</strong> apoyó en las entrevistas.
+</p>
+
+<p align="justify"><strong>Alvar Lucas Córdova</strong> (<code>AlvarLC</code>) revisó el informe, reformuló el análisis de entrevistas y el lenguaje del dominio, unificó la matriz de tareas, documentó el alcance del Sprint 1 e integró los cambios del equipo mediante el <a href="https://github.com/Codecraft-16692/BevTrace-Report/pull/47">PR #47</a>. Diego Rojas apoyó las entrevistas de acuerdo con el registro del equipo. La atribución de trabajo técnico se fundamenta en los commits de implementación, y la contribución de documentación en los commits del informe. La actualización de las rutas y la integración de los módulos permitieron explicar el incremento desde la perspectiva del negocio y de la implementación.</p>
+
+Para el detalle de aportes y referencias a commits, consultar [Project Report Collaboration Insights](03-project-report-collaboration-insights.md#tb2--colaboración-y-trazabilidad-del-informe).
+
+<!-- Completar: capturas de GitHub Insights > Contributors de los cuatro repositorios, tomadas después del último release -->

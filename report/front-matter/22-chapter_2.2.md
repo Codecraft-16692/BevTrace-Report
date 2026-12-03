@@ -59,6 +59,36 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
 *   ¿Qué información necesitas consultar con mayor frecuencia para realizar tu trabajo?
 
 
+#### Guía complementaria de investigación
+
+El instrumento de descubrimiento se complementa con una propuesta de preguntas orientadas a profundizar en los perfiles de ambos segmentos y mantener la relación entre los User Personas, el User Task Matrix, los User Journey Maps y el Impact Mapping.
+
+**Preguntas complementarias comunes a ambos segmentos**
+
+| Dimensión | Preguntas propuestas | Uso en el análisis |
+|---|---|---|
+| Perfil demográfico | ¿En qué distrito reside y cuánto tiempo lleva desempeñando su cargo? ¿Cómo describe su formación y experiencia? De manera opcional, ¿cuál es su género, situación familiar o estado civil, si considera pertinente compartirlo? | Contexto del arquetipo; no se utilizarán datos personales que no aporten a las tareas laborales. |
+| Personalidad y habilidades | ¿Cómo describe su manera de organizar el trabajo? ¿Qué tareas realiza con mayor facilidad y cuáles le resultan difíciles? ¿Cómo aprende a utilizar una herramienta nueva? | Habilidades, autonomía y necesidades de capacitación. |
+| Marcas e influencias | ¿Qué herramientas utiliza o recomienda? ¿Quién participa en la elección de una solución? ¿En qué fuentes, colegas o proveedores confía para informarse? | Influencias en la decisión de compra o adopción. |
+| Preferencias tecnológicas | ¿Qué dispositivos y navegadores utiliza durante su jornada? ¿Qué canales emplea para coordinar y consultar información? ¿En qué situaciones tiene problemas de conectividad? | Diseño responsive, navegación y restricciones de uso. |
+| Objetivos y frustraciones | ¿Qué resultados necesita alcanzar en una jornada habitual? Cuénteme una situación reciente en la que una tarea le tomó más tiempo de lo esperado. ¿Con qué frecuencia ocurre y cómo la resuelve? | Priorización de necesidades y descripción de los recorridos actuales. |
+
+**Preguntas complementarias para Jefes y Gerentes de Logística**
+
+- ¿Qué indicadores consulta para evaluar la exactitud del inventario, el cumplimiento de los despachos y las pérdidas de producto? ¿Cómo los calcula actualmente?
+- Cuénteme cómo actúa cuando recibe información contradictoria sobre una entrega o cuando un vehículo presenta una incidencia durante el recorrido.
+- ¿Cuánto tiempo dedica a consolidar información de inventario, despachos e incidencias? ¿Qué decisiones dependen de esos datos?
+- ¿Qué condiciones de costo, soporte, capacitación e integración evalúa antes de recomendar o contratar una herramienta? ¿Quién autoriza la adquisición?
+
+**Preguntas complementarias para Operarios y Supervisores de Almacén**
+
+- Describa el recorrido de un pedido desde la recepción del lote hasta la verificación y salida de la carga. ¿Qué pasos repite con mayor frecuencia?
+- ¿Qué hace cuando la cantidad contada no coincide con la registrada o cuando encuentra productos dañados? ¿A quién comunica el hallazgo?
+- ¿Qué información necesita tener a mano para identificar un lote, preparar una carga y registrar una merma? ¿Qué dispositivos puede utilizar mientras realiza esas tareas?
+- ¿Qué dificultades encuentra al aprender nuevas herramientas y qué tipo de capacitación le ayuda a utilizarlas con autonomía?
+
+La guía prioriza preguntas abiertas y ejemplos concretos de la operación cotidiana. Los datos registrados permiten relacionar las actividades de ambos arquetipos con sus necesidades y los impactos esperados del producto.
+
 ### 2.2.2. Registro de entrevistas
 
 **Segmento objetivo: Jefes y Gerentes de Logística**
@@ -93,11 +123,11 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Link</td>
-            <td>https://sl1nk.com/qgqi6qh</td>
+            <td>https://sl1nk.com/yqqogbz</td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td></td>
+            <td>0:00 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
@@ -142,20 +172,20 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Evidencia</td>
-            <td><div align="center"><img src="../assets/Chapter2/cristopher.png" alt="Entrevista"></div></td>
+            <td><div align="center"><img src="../assets/Chapter2/cristopher.png" alt="Entrevista" width="500"></div></td>
         </tr>
         <tr>
             <td>Link</td>
-            <td></td>
+            <td>https://sl1nk.com/yqqogbz</td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td></td>
+            <td>8:31 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
             <td>7:08 min</td>
-</tr>
+        </tr>
         <tr>
             <td>Resumen</td>
             <td>
@@ -195,20 +225,20 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Evidencia</td>
-            <td><div align="center"><img src="../assets/Chapter2/franco.png" alt="Entrevista"></div></td>
+            <td><div align="center"><img src="../assets/Chapter2/franco.png" alt="Entrevista" width="500"></div></td>
         </tr>
         <tr>
             <td>Link</td>
-            <td></td>
+            <td>https://sl1nk.com/yqqogbz</td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td></td>
+            <td>15:39 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
             <td>12:55 min</td>
-</tr>
+        </tr>
         <tr>
             <td>Resumen</td>
             <td>
@@ -254,11 +284,11 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Link</td>
-            <td></td>
+            <td>https://sl1nk.com/yqqogbz</td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td></td>
+            <td>28:34 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
@@ -303,20 +333,20 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Evidencia</td>
-            <td><div align="center"><img src="../assets/Chapter2/katerina.png" alt="Entrevista"></div></td>
+            <td><div align="center"><img src="../assets/Chapter2/katerina.png" alt="Entrevista" width="500"></div></td>
         </tr>
         <tr>
             <td>Link</td>
-            <td></td>
+            <td>https://sl1nk.com/yqqogbz</td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td></td>
+            <td>38:01 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
             <td>5:07 min</td>
-</tr>
+        </tr>
         <tr>
             <td>Resumen</td>
             <td>
@@ -356,30 +386,108 @@ Teniendo en cuenta la importancia en la información que nos pueden proveer los 
         </tr>
         <tr>
             <td>Evidencia</td>
-            <td><div align="center"><img src="../assets/Chapter2/carmen.png" alt="Entrevista"></div></td>
+            <td><div align="center"><img src="../assets/Chapter2/carmen.png" alt="Entrevista" width="500"></div></td>
         </tr>
         <tr>
             <td>Link</td>
-            <td></td>
+            <td>https://sl1nk.com/yqqogbz</td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td></td>
+            <td>43:08 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
             <td>7:10 min</td>
-</tr>
+        </tr>
         <tr>
             <td>Resumen</td>
             <td>
-           La Sra. Carmen Rosa, de 23 años, es Supervisora de almacén y tiene estudios técnicos completos en administración logística, con experiencia en gestión de almacenes. Se encarga de coordinar al personal, supervisar el ingreso diario de mercadería, controlar los inventarios y verificar que los pedidos se preparen y despachen correctamente. Hoy gestiona el inventario con un sistema de registro y hojas de Excel. Los principales cuellos de botella están en el picking, la verificación de cantidades y el registro de salidas, que todavía dependen de formatos impresos que luego se pasan a Excel o al sistema. Esto duplica el trabajo y genera errores. La validación de pallets de envases PET antes de su salida se hace con conteos manuales y lectura individual de códigos de barras, lo que genera demoras cuando hay varios vehículos esperando para cargar. Además, el registro de salida de cada unidad de transporte le toma entre 20 y 30 minutos.
+            La Sra. Carmen Rosa, de 23 años, es Supervisora de almacén y tiene estudios técnicos completos en administración logística, con experiencia en gestión de almacenes. Se encarga de coordinar al personal, supervisar el ingreso diario de mercadería, controlar los inventarios y verificar que los pedidos se preparen y despachen correctamente. Hoy gestiona el inventario con un sistema de registro y hojas de Excel. Los principales cuellos de botella están en el picking, la verificación de cantidades y el registro de salidas, que todavía dependen de formatos impresos que luego se pasan a Excel o al sistema. Esto duplica el trabajo y genera errores. La validación de pallets de envases PET antes de su salida se hace con conteos manuales y lectura individual de códigos de barras, lo que genera demoras cuando hay varios vehículos esperando para cargar. Además, el registro de salida de cada unidad de transporte le toma entre 20 y 30 minutos.
             <br> <br>
             <b>Comportamiento y Necesidades:</b> Es una profesional operativa, enfocada en el control físico y la precisión de los despachos. Ha tenido diferencias entre el stock físico y el registrado en el sistema, errores al contar grandes volúmenes y registros duplicados o incompletos. Reconoce que el proceso depende mucho de la atención del personal, así que un solo error de conteo puede afectar todo el despacho. No cuenta con alertas tempranas: los daños o discrepancias se detectan solo en la inspección física o cuando un trabajador los reporta. Necesita una herramienta que controle el inventario en tiempo real, haga lectura masiva de productos, registre automáticamente entradas y salidas, verifique pedidos y genere alertas ante diferencias de cantidad o mercadería dañada. También quiere reportes de inventario y despachos. La información que más consulta es el stock disponible, la ubicación de productos, los pedidos pendientes, los movimientos de mercadería, el estado de los despachos y las unidades de transporte programadas.
             <br> <br>
             <b>Tecnología, Marcas y Canales:</b> Usa principalmente una computadora con Excel para el inventario, el celular para comunicarse con el personal y lectores de código de barras para verificar productos. Su entorno tecnológico es básico y poco integrado, por eso su disposición a adoptar una plataforma SaaS depende de que tenga una interfaz sencilla e intuitiva. También tiene que funcionar en computadora, celular y dispositivos de lectura, dar información en tiempo real y reducir el registro manual sin agregar pasos complicados. Para migrar del conteo manual a la lectura masiva con IoT, su equipo necesitaría capacitaciones prácticas sobre los dispositivos y la plataforma, y soporte técnico cercano durante las primeras semanas para adaptarse poco a poco.
+            </td>
         </tr>
     </tbody>
 </table>
 
+#### Organización de la evidencia audiovisual
+
+Las seis entrevistas se organizan por segmento para facilitar la consulta de las fichas y del material audiovisual individual disponible. Las duraciones registradas constituyen la referencia para la edición conjunta en Microsoft Stream.
+
+| Segmento | Entrevistado | Duración registrada |
+|---|---|---|
+| Jefes y Gerentes de Logística | David Castillo | 08:31 |
+| Jefes y Gerentes de Logística | Cristopher Vilchez | 07:08 |
+| Jefes y Gerentes de Logística | Franco Gabriel Huang Liu | 12:55 |
+| Operarios y Supervisores de Almacén | María López | 09:27 |
+| Operarios y Supervisores de Almacén | Katerina Sánchez | 05:07 |
+| Operarios y Supervisores de Almacén | Carmen Rosa | 07:10 |
+
+Los enlaces individuales disponibles se presentan en las fichas respectivas. Los tiempos de inicio del video conjunto se determinan a partir de su edición definitiva.
+
 ### 2.2.3. Análisis de entrevistas
+
+El análisis se basa en las seis entrevistas de descubrimiento registradas en la sección 2.2.2. Se agruparon las respuestas por segmento y se identificaron características demográficas, herramientas de trabajo, actividades, dificultades y necesidades que aparecen expresamente en los resúmenes. El porcentaje se calcula como la cantidad de entrevistados que presenta una característica dividida entre los tres integrantes de su segmento, multiplicada por 100. Las categorías pueden coincidir entre sí. Una característica no mencionada no se interpreta como una respuesta negativa.
+
+#### Segmento 1: Jefes y Gerentes de Logística
+
+La muestra está compuesta por David Castillo (45 años), Cristopher Vilchez (21 años) y Franco Gabriel Huang Liu (24 años). La edad promedio es de 30 años y el rango observado es de 21 a 45 años. Se desempeñan en puestos de responsabilidad de distribución, logística u operaciones.
+
+| Característica observada | Entrevistados que la sustentan | Frecuencia | Porcentaje |
+|---|---|---:|---:|
+| Edad entre 21 y 29 años | Cristopher, Franco | 2/3 | 66,7 % |
+| Edad entre 30 y 49 años | David | 1/3 | 33,3 % |
+| Formación en administración | David, Cristopher | 2/3 | 66,7 % |
+| Formación en ingeniería industrial | Franco | 1/3 | 33,3 % |
+| Uso de computadora o laptop y celular en su trabajo | David, Cristopher, Franco | 3/3 | 100 % |
+| Uso de Excel en el registro o consolidación de información | Cristopher, Franco | 2/3 | 66,7 % |
+| Uso de ERP o SAP | David, Franco | 2/3 | 66,7 % |
+| Uso de GPS o herramientas de rastreo | David, Cristopher, Franco | 3/3 | 100 % |
+| Errores de registro, calidad de datos o discrepancias de inventario | David, Cristopher, Franco | 3/3 | 100 % |
+| Información insuficiente sobre despachos en ruta | Cristopher, Franco | 2/3 | 66,7 % |
+| Coordinación por WhatsApp con participantes de la distribución | Cristopher, Franco | 2/3 | 66,7 % |
+| Costo de implementación identificado como barrera | Cristopher, Franco | 2/3 | 66,7 % |
+| Necesidad de adaptar o integrar la solución a los procesos actuales | David, Cristopher, Franco | 3/3 | 100 % |
+
+Los responsables logísticos consultan distintas fuentes para controlar las operaciones. Cristopher indica que las discrepancias se presentan unas dos o tres veces al mes y que consolidar los reportes le toma dos o tres días hábiles. Franco señala que los reportes semanales demandan cuatro a seis horas y que el cierre mensual requiere al menos dos días. Estos datos son experiencias individuales, no un promedio sectorial ni resultados obtenidos con BevTrace.
+
+Para el User Persona José Pérez se priorizan el seguimiento de despachos, la consulta de indicadores, la revisión de discrepancias y la coordinación ante incidencias. La necesidad de centralizar la información se traduce en impactos esperados como consultar el estado del despacho antes de solicitar reportes manuales y revisar las incidencias desde una fuente común. Se relaciona con las historias US09, US14, US17, US34, US39 y US49, que forman parte del Product Backlog. La facilidad de adopción, integración y costo orienta la estrategia comercial, sin demostrar todavía una decisión de compra o una tasa de retención.
+
+#### Segmento 2: Operarios y Supervisores de Almacén
+
+La muestra está compuesta por María López (32 años), Katerina Sánchez (27 años) y Carmen Rosa (23 años). La edad promedio es de aproximadamente 27,3 años, con un rango de 23 a 32 años. Dos participantes desempeñan funciones de supervisión y una realiza actividades operativas de almacén.
+
+| Característica observada | Entrevistadas que la sustentan | Frecuencia | Porcentaje |
+|---|---|---:|---:|
+| Edad entre 20 y 29 años | Katerina, Carmen | 2/3 | 66,7 % |
+| Edad entre 30 y 39 años | María | 1/3 | 33,3 % |
+| Funciones de supervisión | Katerina, Carmen | 2/3 | 66,7 % |
+| Funciones operativas de almacén | María | 1/3 | 33,3 % |
+| Uso de computadora y celular | María, Katerina, Carmen | 3/3 | 100 % |
+| Uso de Excel mencionado en el resumen | Katerina, Carmen | 2/3 | 66,7 % |
+| Uso de lectores de códigos de barras mencionado | María, Carmen | 2/3 | 66,7 % |
+| Conteo, verificación o registros manuales | María, Katerina, Carmen | 3/3 | 100 % |
+| Errores o discrepancias vinculados al registro manual | María, Katerina, Carmen | 3/3 | 100 % |
+| Detección tardía o manual de daños y discrepancias | María, Katerina, Carmen | 3/3 | 100 % |
+| Preferencia por una herramienta sencilla y de pocos pasos | María, Katerina, Carmen | 3/3 | 100 % |
+| Necesidad de capacitación práctica o progresiva | María, Katerina, Carmen | 3/3 | 100 % |
+
+Katerina reporta que registrar la salida de una unidad tarda entre 10 y 20 minutos; Carmen reporta entre 20 y 30 minutos. Son referencias de sus procesos actuales y permiten formular una futura comparación de tiempos mediante tareas equivalentes. La comparación de tiempos se limita a estas dos referencias.
+
+Para el User Persona María Paz se priorizan la recepción y consulta de lotes, el conteo, la conciliación de cantidades, el registro de mermas y la validación de cargas. Los impactos esperados consisten en registrar la información en el momento de la operación, revisar diferencias antes del despacho y comunicar incidencias con menos retrabajo. Estas necesidades se vinculan con US01, US02, US03, US04, US07, US31, US32 y US33. La capacitación práctica y la facilidad de uso orientan las decisiones de interacción del Capítulo IV.
+
+#### Síntesis y relación con el Impact Mapping
+
+| Necesidad observada | Actor representativo | Comportamiento esperado | Entregable / historias relacionadas |
+|---|---|---|---|
+| Datos de inventario confiables | María Paz y José Pérez | Registrar y resolver diferencias antes de preparar o autorizar cargas | Inventario y conciliación (US01, US02, US04, US33) |
+| Menor demora en la verificación de despachos | María Paz y José Pérez | Contrastar la carga con la orden y registrar la salida | Gestión de despachos (US05, US07, US08) |
+| Visibilidad del estado de la distribución | José Pérez | Consultar el seguimiento y reconocer incidencias oportunamente | Trazabilidad y alertas (US09, US10, US14, US42) |
+| Información para decisiones operativas | José Pérez | Consultar indicadores y reportes consolidados | Analítica (US17, US18, US47, US49) |
+
+Estas relaciones sirven de base para los User Personas, la matriz de tareas, los recorridos As-Is y los objetivos del Impact Mapping. Las metas SMART son propuestas de negocio y los beneficios de la solución todavía deben medirse durante la validación; las entrevistas de descubrimiento sustentan necesidades, no resultados de eficacia del producto.
+
+Los porcentajes describen exclusivamente esta muestra exploratoria de tres participantes por segmento y no se extrapolan al mercado. Las características cuantificadas corresponden a los datos registrados de manera comparable en las entrevistas. Los arquetipos son perfiles de diseño compuestos y no fichas biográficas literales de los entrevistados.
