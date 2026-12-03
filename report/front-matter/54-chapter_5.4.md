@@ -1,7 +1,7 @@
 ## 5.4. Video About-the-Product.
 
 <p align="justify">
-El Video About-the-Product presenta BevTrace a los visitantes de la Landing Page y a los usuarios de la aplicación, con un tono promocional y cercano, consistente con el del producto. El video inicia planteando el problema del segmento: hasta el 15% de la producción de bebidas se pierde en la cadena de distribución por mermas no detectadas y controles manuales en papel, y las embotelladoras y distribuidoras de envases PET que operan con planillas dispersas descubren estas pérdidas demasiado tarde.
+El Video About-the-Product presenta BevTrace a los visitantes de la Landing Page y a los usuarios de la aplicación, con un tono promocional y cercano, consistente con el del producto. El video introduce el problema del segmento: los controles manuales y la información dispersa pueden dificultar la identificación de diferencias de inventario, daños y mermas durante la distribución. Las entrevistas de descubrimiento registraron experiencias de discrepancias recurrentes y demoras en la consolidación de reportes. Por ejemplo, uno de los responsables logísticos señaló entre dos y tres discrepancias mensuales y entre dos y tres días hábiles para consolidar reportes (sección 2.2.3). Estas referencias corresponden a la experiencia de la muestra, no a una tasa sectorial de pérdidas. La metodología de medición de pérdidas de FAO destaca la importancia de establecer una línea base y observar variaciones por etapa de la cadena (FAO, s. f.).
 </p>
 
 <p align="justify">
@@ -9,7 +9,7 @@ A continuación, el video explica el modelo de negocio de BevTrace, basado en un
 </p>
 
 <p align="justify">
-El video incluye además la opinión de un participante de las entrevistas de validación por cada segmento objetivo. Lorenzo Soto, Gerente de Logística, destaca que antes dependían de reportes manuales dispersos y descubrían las pérdidas demasiado tarde, y que con el panel de KPIs en tiempo real de BevTrace toman decisiones informadas y controlan las mermas de inmediato. María López, del segmento de Operarios y Supervisores de Almacén, señala que el sistema de lectura masiva y los escáneres facilitan el trabajo diario en el almacén, permitiendo despachar los camiones más rápido y eliminar el conteo manual repetitivo.
+La propuesta promocional se vincula con las entrevistas de validación registradas en la sección 5.3.2. María López, del segmento de almacén, manifestó una percepción favorable de la distribución, asignación de lotes y registro de mermas; Lorenzo Soto, del segmento de logística, presentó una percepción general neutral. La comunicación comercial destaca beneficios esperados y funcionalidades disponibles, diferenciando las opiniones registradas de los resultados cuantitativos que requieren medición. Para mantener coherencia con esta descripción, el contenido audiovisual y sus testimonios deben corresponder a las declaraciones efectivamente grabadas.
 </p>
 
 <div align="center">

@@ -204,3 +204,19 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 * **Evidencia:** Figura "Inventory — Registro de mermas y alertas de discrepancia", sección 5.2.2.5.
 * **Recomendación:**
   Mostrar código y producto juntos en la tabla y en el selector ("LT-2609-003 · Gaseosa Cola 1.5 L"), y permitir buscar el lote por nombre de producto además de por código.
+
+#### Revisión de hallazgos al cierre del Sprint 4
+
+Al cierre del Sprint 4, el equipo revisó en la Frontend Web Application desplegada el estado de los cinco hallazgos de la evaluación heurística, aplicando las heurísticas de Nielsen y los criterios de accesibilidad WCAG 2.2. Se conserva la severidad original de cada hallazgo para mantener la trazabilidad de la evaluación.
+
+| # | Hallazgo previo | Situación al cierre del Sprint 4 | Acción recomendada |
+|---|---|---|---|
+| 1 | Identificación de lotes con discrepancia (3) | **Mejora parcial.** La pantalla de conciliación muestra una tabla de discrepancias con el código de lote, sus datos y su estado, y permite registrar notas de resolución. El aviso superior todavía indica solo el número de discrepancias abiertas. | Conectar el aviso con la tabla de diferencias, señalar de forma explícita el lote afectado y bloquear el cierre mientras existan diferencias abiertas. |
+| 2 | Visibilidad del plan vigente (3) | **Continúa.** La pantalla de planes muestra las tarjetas de suscripción con la opción de elegir, pero no identifica cuál es el plan contratado. La plataforma evita crear una segunda suscripción activa. | Indicar el plan vigente y su fecha de renovación, deshabilitar la acción redundante y explicar las condiciones de cambio. |
+| 3 | Duración sin señal en minutos (2) | **Continúa.** El panel de dispositivos sigue mostrando el tiempo sin señal en minutos acumulados. | Mostrar días, horas y minutos según la magnitud, junto con el instante de la última señal. |
+| 4 | Estados de checkpoints dependientes del color (2) | **Mejora parcial.** El mapa de ruta incorpora una leyenda con texto y el detalle de trazabilidad muestra el nombre, la secuencia, el estado y la hora de cada checkpoint. Los puntos del mapa aún se distinguen principalmente por color. | Añadir símbolos o etiquetas a los puntos del mapa y comprobar el contraste y el uso no exclusivo del color, según WCAG 2.2. |
+| 5 | Identificación de mermas solo por código (2) | **Mejora parcial.** El selector de lotes del registro de mermas muestra el código, el nombre del producto y la cantidad disponible, pero el historial todavía muestra solo el código del lote. | Incorporar el nombre del producto en el historial y permitir buscar el lote sin memorizar códigos. |
+
+**Mejoras transversales del Sprint 4.** El catálogo de inventario incorpora ordenamiento por columnas, búsqueda y paginación, lo que facilita localizar la información y mejora la eficiencia de uso. También se actualizaron el registro de usuarios, la navegación comercial y los enlaces legales, en línea con las heurísticas de visibilidad, consistencia y control del usuario. La próxima sesión de validación registrará el resultado de cada tarea con los usuarios.
+
+Referencias metodológicas: Nielsen (1994), Nielsen Norman Group, W3C (2023), WCAG 2.2 y criterio 1.4.1.

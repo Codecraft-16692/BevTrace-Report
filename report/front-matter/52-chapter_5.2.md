@@ -1,5 +1,88 @@
 ## 5.2. Landing Page, Services & Applications Implementation.
 
+### 5.2.1. Sprint 1
+
+El primer sprint constituyó el punto de partida de la implementación de BevTrace. En esta etapa el alcance se concentró en la Landing Page y en comunicar de forma comprensible la propuesta de valor dirigida a los jefes y gerentes de logística y a los operarios y supervisores de almacén. Se priorizó disponer de una presencia web que explicara la problemática del inventario, las mermas, los despachos y la trazabilidad de las bebidas en envases PET, antes de implementar los flujos operativos internos del producto. Esta decisión permitió separar el trabajo de comunicación comercial del desarrollo posterior de la aplicación.
+
+El aporte principal de este incremento fue establecer una primera estructura navegable, una identidad visual y una presentación de las capacidades previstas del sistema. La descripción se sustenta en la revisión y retrospectiva del Sprint 2 (sección 5.2.2.1), las historias del Capítulo III y el historial de la Landing Page.
+
+#### 5.2.1.1. Sprint Planning 1
+
+La prioridad recuperada de esta etapa fue trasladar la propuesta del Capítulo I al sitio web público, con énfasis en US19 (conocer la propuesta de valor de BevTrace) y US20 (suscripción a información comercial). El cuadro resume la información histórica disponible para esta etapa.
+
+| Sprint Planning 1 | Información histórica |
+|---|---|
+| Sprint Planning Background | Primera implementación del sitio web estático y comunicación de la propuesta a los segmentos objetivo. |
+| Date, Time, Location | Sin registro histórico disponible. |
+| Prepared By / Attendees | Registro de asistentes no disponible. |
+| Previous Sprint Review / Retrospective | No aplica como revisión de un sprint de implementación anterior. |
+| Sprint Goal | Objetivo identificado a partir de US19, US20 y la revisión del Sprint 1: presentar el valor del producto y orientar al visitante hacia el siguiente paso de interés comercial. |
+| Sprint Velocity / Sum of Story Points | Estimación histórica no registrada. |
+
+**Sprint Goal (síntesis retrospectiva):**
+
+- **Our focus is on** presenting BevTrace's value proposition through a navigable public landing page for the beverage distribution sector.
+- **We believe it delivers** a clearer understanding of inventory, dispatch and traceability needs **to** logistics managers and warehouse operators.
+- **This will be confirmed when** a visitor can identify the target audience, understand the proposed benefits and navigate to the relevant product and contact sections.
+
+El primer incremento se enfocó en comunicar la propuesta comercial. La operación de almacenes, los servicios REST y la telemetría corresponden al desarrollo funcional de las siguientes etapas.
+
+#### 5.2.1.2. Aspect Leaders and Collaborators
+
+En esta etapa los aspectos de trabajo pueden identificarse como contenido de la propuesta, diseño visual, implementación HTML/CSS/JavaScript y organización de los recursos del sitio. El historial inicial registra a Mauricio Castillo (M4uricioCastillo) como autor del primer commit verificable de la Landing Page. Su aporte registrado corresponde a la incorporación de los archivos iniciales del sitio. La distribución formal de liderazgo se describe en las matrices de los sprints posteriores.
+
+La retrospectiva recogida en el Sprint 2 indica que las contribuciones iniciales se concentraron en pocos integrantes y ramas. Esa experiencia motivó una separación más clara de responsabilidades por funcionalidad y bounded context, el uso de feature branches, Conventional Commits y Pull Requests. La composición del equipo evolucionó a lo largo de las entregas.
+
+#### 5.2.1.3. Sprint Backlog 1
+
+A partir de las historias identificadas en la revisión del Sprint 1 y de los archivos de la primera versión disponible, se presenta el alcance histórico del incremento y su relación con las actividades de implementación.
+
+| User Story | Actividad | Evidencia y alcance |
+|---|---|---|
+| US19 — Conocer la propuesta de valor | Presentar la problemática, la solución y sus beneficios para ambos segmentos. | Las secciones hero, problema, solución, funcionalidades y segmentos están presentes en el HTML inicial. |
+| US19 | Organizar la navegación y la identidad visual. | El HTML incluye enlaces internos, menú, selección de idioma y llamados a la acción; se conservan hojas de estilos y recursos de marca. |
+| US19 | Presentar información del equipo y el dominio del producto. | Secciones de equipo, dominios y pie de página de la revisión histórica. |
+| US20 — Suscripción a información comercial | Orientar al visitante hacia el contacto o solicitud de demostración. | Se verifica el llamado a la acción de solicitud de demo y los enlaces internos. La revisión posterior menciona un formulario; la versión inicial evidencia el llamado a la acción y la navegación comercial. |
+
+La relación del Product Backlog vigente puede consultarse en [3.3. Product Backlog](33-chapter_3.3.md). La tabla se centra en el alcance documentado de las historias y su relación con el código histórico.
+
+#### 5.2.1.4. Development Evidence for Sprint Review
+
+El primer commit verificable de [BevTrace-LandingPage](https://github.com/Codecraft-16692/BevTrace-LandingPage) es [356c0d6a](https://github.com/Codecraft-16692/BevTrace-LandingPage/commit/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7), registrado por Mauricio Castillo el 23/09/2026 (UTC). La planificación del Sprint 2 consigna el 22/09/2026. La revisión del 23/09/2026 constituye la primera publicación del código disponible en el historial del repositorio.
+
+| Recurso histórico | Aporte al incremento |
+|---|---|
+| [index.html](https://github.com/Codecraft-16692/BevTrace-LandingPage/blob/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7/index.html) | Estructura del sitio, navegación, textos, segmentos, propuesta de valor, equipo y CTA. |
+| [css/styles.css](https://github.com/Codecraft-16692/BevTrace-LandingPage/blob/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7/css/styles.css) | Presentación visual del sitio inicial. |
+| [js/main.js](https://github.com/Codecraft-16692/BevTrace-LandingPage/blob/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7/js/main.js) | Comportamientos de interacción del sitio. |
+| [assets](https://github.com/Codecraft-16692/BevTrace-LandingPage/tree/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7/assets) | Logos, fotografías de equipo y recursos audiovisuales de la versión. |
+| [README.md](https://github.com/Codecraft-16692/BevTrace-LandingPage/blob/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7/README.md) | Documentación del proyecto en su versión inicial. |
+
+La separación de contenido, estilos, comportamiento y recursos permitió mantener el sitio como un producto estático independiente de los Web Services. Esta base facilitó que la evolución de la Landing Page pudiera desarrollarse en paralelo con la implementación de la experiencia operativa de BevTrace.
+
+#### 5.2.1.5. Execution Evidence for Sprint Review
+
+El recorrido recuperable a partir de la versión histórica comienza con la presentación de BevTrace, continúa por la explicación del problema y la propuesta de solución, muestra los módulos previstos y los segmentos a los que se dirige el producto, y finaliza en las secciones de equipo y llamado a la acción. Los enlaces internos y controles de idioma incluidos en el código permiten identificar las rutas de navegación previstas. Para reproducir esta versión se puede clonar el repositorio, seleccionar el commit 356c0d6a y abrir el archivo index.html mediante un servidor web estático local. El recorrido descrito corresponde a la navegación prevista en esta versión del sitio.
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint1/landing-historical-reconstruction.png" alt="Landing Page del Sprint 1" width="90%">
+  <p><em>Figura: Landing Page del Sprint 1</em></p>
+</div>
+
+#### 5.2.1.6. Services Documentation Evidence for Sprint Review
+
+El producto de software de esta etapa corresponde a un sitio web estático. Su documentación técnica se concentra en el repositorio y en los archivos que definen su estructura y comportamiento. Estos aspectos se desarrollan en las etapas posteriores descritas en las secciones 5.2.2 y 5.2.3.
+
+#### 5.2.1.7. Software Deployment Evidence for Sprint Review
+
+El repositorio histórico permite obtener y reproducir el sitio estático sin requerir los servicios de negocio de la aplicación. La [Landing Page vigente](https://bev-trace-landing-page.vercel.app) se encuentra referenciada en las secciones de despliegue posteriores del informe. El enlace corresponde al despliegue vigente; la revisión histórica del sitio puede consultarse mediante el repositorio.
+
+#### 5.2.1.8. Team Collaboration Insights during Sprint
+
+El historial temprano del sitio muestra una incorporación inicial concentrada en un commit. La revisión del Sprint 1 consignada en el Sprint Planning 2 identifica la comunicación de la propuesta de valor como el resultado principal y la retrospectiva destaca oportunidades de mejora en la distribución del trabajo y el uso de ramas. La evidencia histórica se puede consultar en el [commit inicial y sus archivos](https://github.com/Codecraft-16692/BevTrace-LandingPage/commit/356c0d6a0f3932d0f0bd7fe1f473c05f989164f7) y en el [historial del repositorio](https://github.com/Codecraft-16692/BevTrace-LandingPage/commits/main/). El historial de commits constituye la referencia disponible para la colaboración registrada en esta etapa.
+
+Como aprendizaje de la etapa inicial, el equipo identificó la necesidad de separar los aspectos de implementación, establecer responsables y registrar avances mediante ramas y tareas de seguimiento. En el Sprint 2, estas mejoras se reflejaron en la organización por contextos, la construcción de una aplicación navegable y la utilización de una Mock API para desarrollar los flujos antes de integrar los servicios reales. Así, el Sprint 1 aportó la base de comunicación del producto, mientras que los sprints posteriores concentraron el incremento funcional.
+
 ### 5.2.2. Sprint 2
 
 <p align="justify">
@@ -1641,6 +1724,8 @@ En esta sección se presenta la matriz <strong>Leadership-and-Collaboration (LAC
 El Sprint Backlog 4 reúne las User Stories del Product Backlog definido en el Capítulo III que se atendieron en este sprint, junto con las tareas técnicas que surgieron de las observaciones del profesor. Siguiendo la observación del AV2, cada historia se descompuso en tareas estimadas entre 4 y 8 horas, y el avance se registró en Jira con los estados To Do, In Process, To Review y Done.
 </p>
 
+<p><strong>Tablero del Sprint 4 en Jira:</strong> <a href="https://acortar.link/3wP02w" target="_blank">https://acortar.link/3wP02w</a></p>
+
 <div align="center">
   <img src="../assets/Chapter5/sprint4/jira-backlog.png" alt="Sprint 4 backlog in Jira" width="100%">
   <p><em>Figura: Historias y tareas del Sprint 4 en el backlog de Jira</em></p>
@@ -1910,5 +1995,9 @@ En el Sprint 4 no se crearon servicios nuevos: los Web Services siguen desplegad
 <p align="justify">
 Durante el Sprint 4, el equipo trabajó con cinco integrantes y repartió las tareas en la planificación del 26/11/2026. <strong>Giuseppe Villanueva</strong> (<code>Giuseppe152004</code>) lideró el refinamiento de los Web Services con las rutas semánticas, la documentación en Swagger, las facades ACL y la compilación con Maven Wrapper, además del ordenamiento del catálogo y los cambios de la Landing Page. <strong>Enrique Ochoa</strong> (<code>EnriqueO-18</code>) se encargó del registro con <code>POST /api/v1/users</code>, las respuestas de permisos, el footer de la aplicación, los README, los datos de demostración, el Sprint Goal y la mayor parte del informe. <strong>Mauricio Castillo</strong> (<code>M4uricioCastillo</code>) actualizó el framework del backend y del frontend, la sección de equipo de la aplicación y los diagramas C4. <strong>Diego Rojas</strong> apoyó en las entrevistas.
 </p>
+
+<p align="justify"><strong>Alvar Lucas Córdova</strong> (<code>AlvarLC</code>) revisó el informe, reformuló el análisis de entrevistas y el lenguaje del dominio, unificó la matriz de tareas, documentó el alcance del Sprint 1 e integró los cambios del equipo mediante el <a href="https://github.com/Codecraft-16692/BevTrace-Report/pull/47">PR #47</a>. Diego Rojas apoyó las entrevistas de acuerdo con el registro del equipo. La atribución de trabajo técnico se fundamenta en los commits de implementación, y la contribución de documentación en los commits del informe. La actualización de las rutas y la integración de los módulos permitieron explicar el incremento desde la perspectiva del negocio y de la implementación.</p>
+
+Para el detalle de aportes y referencias a commits, consultar [Project Report Collaboration Insights](03-project-report-collaboration-insights.md#tb2--colaboración-y-trazabilidad-del-informe).
 
 <!-- Completar: capturas de GitHub Insights > Contributors de los cuatro repositorios, tomadas después del último release -->
