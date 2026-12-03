@@ -23,39 +23,31 @@ Las fichas de User Persona representan a cada segmento objetivo como un arquetip
 
 ### 2.3.2. User Task Matrix
 
-El User Task Matrix presenta las tareas que realizan los User Persona para cumplir sus objetivos en su día a día, independientemente de si usan nuestro software o no. Se evalúa la frecuencia y la importancia de cada tarea para identificar dónde aportar valor.
+La matriz compara las actividades habituales de José Pérez (Jefe de Logística) y María Paz (Operaria de Almacén), los arquetipos de la sección 2.3.1. Se consideran tareas del proceso actual, antes de la incorporación de BevTrace, y se conserva la valoración cualitativa de frecuencia e importancia de las matrices previas. Las valoraciones no constituyen una medición estadística de frecuencia: representan la síntesis de los perfiles y entrevistas. El símbolo — indica que la tarea no se identificó como responsabilidad principal de ese arquetipo o que no se cuenta con una valoración suficiente. Often, Occasionally y Monthly indican frecuencia habitual, ocasional y mensual, respectivamente; High y Medium representan importancia alta y media.
 
-#### 2.3.2.1. Segmento: Jefes y Gerentes de Logística
+<table>
+  <thead>
+    <tr><th rowspan="2">Tarea (Task)</th><th colspan="2">José Pérez — Jefe de Logística</th><th colspan="2">María Paz — Operaria de Almacén</th></tr>
+    <tr><th>Frecuencia</th><th>Importancia</th><th>Frecuencia</th><th>Importancia</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Dar seguimiento a órdenes de compra y recepción de materiales.</td><td>Often</td><td>High</td><td>—</td><td>—</td></tr>
+    <tr><td>Recibir y contar la mercadería que ingresa al almacén.</td><td>—</td><td>—</td><td>Often</td><td>High</td></tr>
+    <tr><td>Registrar los parámetros de la carga al ingreso (peso, altura y unidad de medida).</td><td>Often</td><td>High</td><td>—</td><td>—</td></tr>
+    <tr><td>Registrar las cantidades de inventario después del conteo.</td><td>—</td><td>—</td><td>Often</td><td>High</td></tr>
+    <tr><td>Verificar la documentación y la carga asociada a las operaciones.</td><td>Often</td><td>High</td><td>Often</td><td>High</td></tr>
+    <tr><td>Supervisar el cumplimiento del plan de abastecimiento.</td><td>Often</td><td>High</td><td>—</td><td>—</td></tr>
+    <tr><td>Preparar los pedidos (picking).</td><td>—</td><td>—</td><td>Often</td><td>High</td></tr>
+    <tr><td>Validar las cantidades y pallets contra la orden de despacho.</td><td>—</td><td>—</td><td>Often</td><td>High</td></tr>
+    <tr><td>Registrar la salida de las unidades de transporte.</td><td>—</td><td>—</td><td>Often</td><td>Medium</td></tr>
+    <tr><td>Revisar el indicador de exactitud de inventario (ERI).</td><td>Often</td><td>High</td><td>—</td><td>—</td></tr>
+    <tr><td>Atender o comunicar incidencias y desviaciones de la operación.</td><td>Occasionally</td><td>High</td><td>Occasionally</td><td>High</td></tr>
+    <tr><td>Contrastar los registros con las existencias físicas y revisar diferencias.</td><td>Monthly</td><td>High</td><td>Occasionally</td><td>Medium</td></tr>
+    <tr><td>Consolidar reportes de indicadores logísticos (OTIF, Fill Rate y otros).</td><td>Monthly</td><td>Medium</td><td>—</td><td>—</td></tr>
+  </tbody>
+</table>
 
-|Tarea (Task)|Jefe de Distribución (David)<br>Frecuencia|Jefe de Distribución (David)<br>Importancia|
-|:----|:----:|:----:|
-|Seguimiento de la orden de compra y recepción de materiales en SAP|Often|High|
-|Registro de parámetros de carga (peso, altura, unidad de medida) al ingreso|Often|High|
-|Verificación de guías de remisión, facturas y certificados de calidad|Often|High|
-|Monitoreo del cumplimiento del plan de abastecimiento|Often|High|
-|Seguimiento del indicador ERI (exactitud de inventario)|Often|High|
-|Coordinación con proveedores ante retrasos o incumplimientos|Occasionally|High|
-|Auditorías internas de inventario|Monthly|High|
-|Consolidación de reportes de indicadores logísticos (OTIF, Fill Rate, etc.)|Monthly|Medium|
-
-**Análisis del Task Matrix:** Se observa que las tareas *Seguimiento de la orden de compra*, *Registro de parámetros de carga* y *Monitoreo del cumplimiento del plan de abastecimiento* tienen una Importancia **High** y Frecuencia **Often**, lo cual confirma que estas tareas son el **Core** del negocio y deben ser priorizadas mediante automatización e integración con SAP. Además, la tarea *Coordinación con proveedores ante retrasos*, aunque es **Occasionally**, tiene una importancia **High**, validando la necesidad de mecanismos de alerta temprana ante desviaciones del plan. Por su parte, las *Auditorías internas* y la *Consolidación de reportes*, si bien son de frecuencia **Monthly**, concentran una carga operativa considerable (hasta dos días por consolidación), lo que las convierte en candidatas claras para automatización de reportería.
-
-<br>
-
-#### 2.3.2.2. Segmento: Operarios y Supervisores de Almacén
-
-|Tarea (Task)|Operaria de Almacén (María)<br>Frecuencia|Operaria de Almacén (María)<br>Importancia|
-|:----|:----:|:----:|
-|Recepción y conteo de mercadería|Often|High|
-|Registro de información de inventario tras el conteo|Often|High|
-|Preparación de pedidos (picking)|Often|High|
-|Verificación de la carga antes del despacho|Often|High|
-|Validación manual de pallets contra la orden de despacho|Often|High|
-|Detección de daños o discrepancias en la mercadería|Occasionally|High|
-|Registro manual de salida de unidades de transporte|Often|Medium|
-|Conciliación de información entre documentos en papel y sistema|Occasionally|Medium|
-
-**Análisis del Task Matrix:** Las tareas de *Recepción y conteo de mercadería*, *Preparación de pedidos* y *Verificación de la carga* presentan Frecuencia **Often** e Importancia **High**, confirmando que constituyen el **Core operativo** del almacén y deben priorizarse mediante lectura masiva y automatización (ej. códigos de barras). La *Detección de daños o discrepancias*, aunque es **Occasionally**, mantiene una importancia **High**, evidenciando la necesidad de alertas automáticas que hoy no existen y que dependen únicamente de la revisión visual del personal. Asimismo, la *Conciliación entre papel y sistema* refleja un problema estructural: procesos no integrados que generan doble verificación y retrasos, siendo un punto clave a resolver con una plataforma digital unificada.
+**Análisis comparativo.** Ambos arquetipos participan en la verificación de la información de la carga, el tratamiento de incidencias y el control de diferencias de inventario, pero con responsabilidades distintas. José supervisa el cumplimiento del plan, coordina acciones ante desviaciones y revisa los indicadores; María realiza el conteo, registra cantidades, prepara pedidos y contrasta la carga con la orden. La diferencia explica por qué el primero necesita información consolidada para decidir y la segunda requiere flujos de registro simples y verificaciones oportunas. Las tareas frecuentes y de alta importancia del almacén se relacionan con las historias US01, US02, US04, US07, US31, US32 y US33; las actividades de supervisión y respuesta a desviaciones se relacionan con US05, US09, US14, US16 y US17. Las tareas de conciliación y reporte se mantienen en la matriz aunque su frecuencia sea menor, por su influencia en la exactitud de inventario y las decisiones de distribución. Las referencias a historias describen la respuesta propuesta por BevTrace; no convierten las tareas actuales en opciones de la interfaz ni demuestran una mejora medida.
 
 ### 2.3.3. User Journey Mapping
 

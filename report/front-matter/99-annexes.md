@@ -8,3 +8,4 @@ A continuación se presenta la relación de videos de exposición del equipo Cod
 |---|---|---|
 | TB1 | Exposición del Trabajo Parcial 1 — Proyecto BevTrace (CodeCraft — 1ASI0729) | [Video de Exposición TB1](https://shorturl.at/rDIdz) |
 | AV2 | Exposición del Avance 2 — Proyecto BevTrace (CodeCraft — 1ASI0729) | [Video de Exposición AV2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411222_upc_edu_pe/IQBuOw7511y4QL1Cbbhku3bNAQGokWNE2WmRRTUMMJr6jlA?e=5KpJ71) |
+| TB2 | Exposición del Trabajo Final — Proyecto BevTrace (Codecraft — 1ASI0729) | Pendiente de incorporar el enlace del video de exposición en Microsoft Stream y verificar los permisos de acceso. |
