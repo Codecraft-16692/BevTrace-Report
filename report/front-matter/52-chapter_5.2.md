@@ -1993,11 +1993,30 @@ En el Sprint 4 no se crearon servicios nuevos: los Web Services siguen desplegad
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
 <p align="justify">
-Durante el Sprint 4, el equipo trabajó con cinco integrantes y repartió las tareas en la planificación del 26/11/2026. <strong>Giuseppe Villanueva</strong> (<code>Giuseppe152004</code>) lideró el refinamiento de los Web Services con las rutas semánticas, la documentación en Swagger, las facades ACL y la compilación con Maven Wrapper, además del ordenamiento del catálogo y los cambios de la Landing Page. <strong>Enrique Ochoa</strong> (<code>EnriqueO-18</code>) se encargó del registro con <code>POST /api/v1/users</code>, las respuestas de permisos, el footer de la aplicación, los README, los datos de demostración, el Sprint Goal y la mayor parte del informe. <strong>Mauricio Castillo</strong> (<code>M4uricioCastillo</code>) actualizó el framework del backend y del frontend, la sección de equipo de la aplicación y los diagramas C4. <strong>Diego Rojas</strong> apoyó en las entrevistas.
+Durante el Sprint 4, el equipo trabajó con cinco integrantes y repartió las tareas en la planificación del 26/11/2026. <strong>Giuseppe Villanueva</strong> (<code>Giuseppe152004</code>) lideró el refinamiento de los Web Services con las rutas semánticas, la documentación en Swagger, las facades ACL y la compilación con Maven Wrapper, además del ordenamiento del catálogo y los cambios de la Landing Page. <strong>Enrique Ochoa</strong> (<code>EnriqueO-18</code>) se encargó del registro con <code>POST /api/v1/users</code>, las respuestas de permisos, el footer de la aplicación, los README, los datos de demostración, el Sprint Goal y la mayor parte del informe. <strong>Mauricio Castillo</strong> (<code>M4uricioCastillo</code>) actualizó el framework del backend y del frontend, la sección de equipo de la aplicación y los diagramas C4. <strong>Diego Rojas</strong> (<code>diego27-16</code>) realizó y registró las entrevistas de validación de la sección 5.3.
 </p>
 
-<p align="justify"><strong>Alvar Lucas Córdova</strong> (<code>AlvarLC</code>) revisó el informe, reformuló el análisis de entrevistas y el lenguaje del dominio, unificó la matriz de tareas, documentó el alcance del Sprint 1 e integró los cambios del equipo mediante el <a href="https://github.com/Codecraft-16692/BevTrace-Report/pull/47">PR #47</a>. Diego Rojas apoyó las entrevistas de acuerdo con el registro del equipo. La atribución de trabajo técnico se fundamenta en los commits de implementación, y la contribución de documentación en los commits del informe. La actualización de las rutas y la integración de los módulos permitieron explicar el incremento desde la perspectiva del negocio y de la implementación.</p>
+<p align="justify"><strong>Alvar Lucas Córdova</strong> (<code>AlvarLC</code>) revisó el informe, reformuló el análisis de entrevistas y el lenguaje del dominio, unificó la matriz de tareas, documentó el alcance del Sprint 1 e integró los cambios del equipo mediante el <a href="https://github.com/Codecraft-16692/BevTrace-Report/pull/47">PR #47</a>. La actualización de las rutas y la integración de los módulos permitieron explicar el incremento desde la perspectiva del negocio y de la implementación.</p>
 
 Para el detalle de aportes y referencias a commits, consultar [Project Report Collaboration Insights](03-project-report-collaboration-insights.md#tb2--colaboración-y-trazabilidad-del-informe).
 
-<!-- Completar: capturas de GitHub Insights > Contributors de los cuatro repositorios, tomadas después del último release -->
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/github-insights-backend.png" alt="Insights BackEnd" width="90%">
+  <p><em>Figura: Contribuciones del equipo en el repositorio Web Services durante el Sprint 4 según GitHub Insights</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/github-insights-frontend.png" alt="Insights FrontEnd" width="90%">
+  <p><em>Figura: Contribuciones del equipo en el repositorio Frontend durante el Sprint 4 según GitHub Insights</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/github-insights-landing.png" alt="Insights Landing Page" width="90%">
+  <p><em>Figura: Contribuciones del equipo en el repositorio de la Landing Page durante el Sprint 4 según GitHub Insights</em></p>
+</div>
+
+<div align="center">
+  <img src="../assets/Chapter5/sprint4/github-insights-report.png" alt="Insights Report" width="90%">
+  <p><em>Figura: Contribuciones del equipo en el repositorio del informe durante el Sprint 4 según GitHub Insights</em></p>
+</div>
+
