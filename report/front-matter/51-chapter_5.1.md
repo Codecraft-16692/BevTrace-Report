@@ -163,7 +163,7 @@ La Frontend Web Application es una aplicación Angular que consume los Web Servi
 
 ##### Web Services
 
-Los Web Services son una aplicación Spring Boot con Java 21 que utiliza una base de datos MySQL y se despliega mediante el `Dockerfile` multi-etapa del repositorio.
+Los Web Services son una aplicación Spring Boot 4.1.2 con Java 27 que utiliza una base de datos MySQL y se despliega mediante el `Dockerfile` multi-etapa del repositorio.
 
 1. En Railway, crear un nuevo proyecto y agregar un servicio conectado al repositorio `Codecraft-16692/BevTrace-BackEnd`, rama `main`, con despliegue automático en cada push.
 2. Railway construye la imagen a partir del `Dockerfile`: la etapa de build compila el proyecto con Maven y JDK 21, y la etapa de ejecución corre el archivo `.jar` con JRE 21 en el puerto 8080.
