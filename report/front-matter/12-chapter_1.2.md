@@ -99,7 +99,7 @@ Cada hipótesis corresponde a un Feature Assumption y relaciona un resultado esp
 
 En las sesiones de validación se debe registrar, para cada escenario, el segmento del participante, la tarea asignada, el resultado esperado y si la tarea fue completada correctamente sin ayuda. El porcentaje de éxito se calcula dividiendo el número de participantes que cumplen el criterio entre el número de participantes que ejecutaron ese escenario, multiplicado por 100. Se debe reportar también el tamaño de la muestra y las dificultades observadas. Los porcentajes anteriores constituyen metas de usabilidad propuestas para el proyecto.
 
-La activación, el uso recurrente, la retención y la conversión comercial requieren seguimiento de cuentas durante una operación posterior al despliegue. Las pruebas de usabilidad no demuestran por sí solas esos resultados comerciales ni una reducción efectiva de mermas o costos empresariales. La sección 5.3 y las conclusiones deben contrastar los criterios con las evidencias disponibles.
+La activación, el uso recurrente, la retención y la conversión comercial se medirán mediante el seguimiento de las cuentas una vez que la plataforma esté en operación, ya que las pruebas de usabilidad miden principalmente la comprensión y el cumplimiento de las tareas. La sección 5.3 y las conclusiones contrastan estos criterios con los resultados de las validaciones.
 
 #### 1.2.2.4. Lean UX Canvas
 

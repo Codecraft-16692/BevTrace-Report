@@ -47,7 +47,7 @@ El lenguaje ubicuo de BevTrace reúne los términos del negocio que emplean los 
 | **Administrator (Administrador)** | Usuario responsable de gestionar accesos y funciones administrativas de la plataforma según sus permisos. No constituye por sí mismo un tercer segmento de investigación. |
 | **Subscription Plan (Plan de suscripción)** | Oferta comercial que establece las condiciones de acceso al servicio y su modalidad de cobro. |
 | **Subscription (Suscripción)** | Relación comercial que vincula una cuenta y una empresa con un plan, un ciclo de facturación y un periodo de servicio. |
-| **Payment (Pago)** | Registro de una operación de cobro relacionada con la suscripción y de su resultado. El flujo de demostración no acredita un cobro comercial real. |
+| **Payment (Pago)** | Registro de una operación de cobro relacionada con la suscripción y de su resultado. En la versión actual el pago se procesa de forma simulada. |
 
 Los términos Product Batch, Inventory Discrepancy, Inventory Reconciliation, Waste Record, Dispatch Order, Cargo Assignment, Route Checkpoint, Traceability Log, Delivery Record, Location Stream, Disconnection Period, Incident Record, Alert Rule y Corrective Action corresponden a conceptos explícitos en los modelos de negocio de BevTrace. Otros términos, como Distribution Hub o Proof of Delivery, describen conceptos del sector y no presuponen una funcionalidad independiente.
 
